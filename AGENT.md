@@ -15,6 +15,10 @@ The page (`index.html`) never changes on a routine run. Only `jobs.json` does.
    - A role whose closing date has passed moves to `recently_closed`, never `roles`.
    - Only URLs that came from search or fetch results. Never construct a link.
    - Briefs in your own words, never pasted job-description text.
+   - Keep each role's `title` and `employer` wording the same as in the previous file when it is the same
+     role: the site keys the user's Interested / Applied tags on title + employer.
+   - Give every `closing_soon` and `recently_closed` entry a `sector`. Junior or adjacent roles are not shown
+     on the site; leave them out.
 3. Run `python3 scripts/validate_jobs.py jobs.json /tmp/prev_jobs.json`. If it fails, fix the file;
    if it still fails, restore the previous file and stop without pushing.
 4. If the sweep clearly failed (most sources unreachable, or almost nothing found where the previous
@@ -37,9 +41,8 @@ The page (`index.html`) never changes on a routine run. Only `jobs.json` does.
     "first_seen": "ISO 8601"
   }],
   "empty_notes": { "Sport": "Nothing confirmed live in London. Searched ..." },
-  "closing_soon":    [{"label": "role, employer", "date": "", "note": ""}],
-  "recently_closed": [{"label": "", "date": "", "note": ""}],
-  "adjacent":        [{"label": "", "date": "", "note": ""}],
+  "closing_soon":    [{"label": "role, employer", "date": "", "note": "", "sector": "Sport | Government | Other sectors"}],
+  "recently_closed": [{"label": "", "date": "", "note": "", "sector": "Sport | Government | Other sectors"}],
   "checked":         [{"label": "Sport | Government | Other sectors | Could not open", "note": ""}]
 }
 ```

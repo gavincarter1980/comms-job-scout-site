@@ -11,7 +11,7 @@ SECTORS = {"Sport", "Government", "Other sectors"}
 STATUSES = {"live", "unconfirmed"}
 ROLE_FIELDS = ["sector", "status", "title", "employer", "location", "brief",
                "salary", "closes", "link", "link_label", "note", "first_seen"]
-LIST_KEYS = ["closing_soon", "recently_closed", "adjacent", "checked"]
+LIST_KEYS = ["closing_soon", "recently_closed", "checked"]
 
 def iso(s):
     return datetime.fromisoformat(s.replace("Z", "+00:00"))
@@ -48,6 +48,10 @@ def main():
         v = d.get(k, [])
         if not isinstance(v, list) or any(not isinstance(x, dict) or "label" not in x for x in v):
             errs.append(f"{k}: must be a list of objects with a label")
+    for k in ["closing_soon", "recently_closed"]:
+        for i, x in enumerate(d.get(k, [])):
+            if isinstance(x, dict) and x.get("sector") not in SECTORS:
+                errs.append(f"{k}[{i}]: missing or bad sector")
     if not d.get("checked"):
         errs.append("checked: must say what was searched")
     if len(sys.argv) > 2:

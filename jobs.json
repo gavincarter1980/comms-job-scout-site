@@ -94,71 +94,64 @@
   {
    "label": "Communications Lead (Grade 6), DHSC",
    "date": "About 11 Dec",
-   "note": "£77,960 London"
+   "note": "£77,960 London",
+   "sector": "Government"
   },
   {
    "label": "Principal Policy and Comms Officer x2, Greater London Authority",
    "date": "Sun 13 Dec",
-   "note": "£58,217"
+   "note": "£58,217",
+   "sector": "Government"
   },
   {
    "label": "Director, public affairs (employer unknown)",
    "date": "Sun 13 Dec",
-   "note": "Hybrid London"
+   "note": "Hybrid London",
+   "sector": "Other sectors"
   },
   {
    "label": "Risk Communications Specialist, UKHSA",
    "date": "Wed 16 Dec",
-   "note": "£62,430 to £72,825"
+   "note": "£62,430 to £72,825",
+   "sector": "Government"
   }
  ],
  "recently_closed": [
   {
    "label": "Director of Communications, Crown Prosecution Service",
    "date": "Closed 7 Dec",
-   "note": "£105,000 to £120,000"
+   "note": "£105,000 to £120,000",
+   "sector": "Government"
   },
   {
    "label": "Head of Communications and Public Affairs, JUSTICE",
    "date": "Closed 3 Dec",
-   "note": ""
+   "note": "",
+   "sector": "Other sectors"
   },
   {
    "label": "Director of Communications, DfT",
    "date": "Closed 23 Nov",
-   "note": "£120,000"
+   "note": "£120,000",
+   "sector": "Government"
   },
   {
    "label": "Head of Corporate Communications, World Rugby",
    "date": "Closed 23 Nov",
-   "note": ""
+   "note": "",
+   "sector": "Sport"
   },
   {
    "label": "Head of Communications, Team GB",
    "date": "Closed 16 Oct",
-   "note": "LA28, fixed term to Sept 2028"
+   "note": "LA28, fixed term to Sept 2028",
+   "sector": "Sport"
   },
   {
    "label": "Head of Communications, Paul Hamlyn Foundation",
    "date": "Filled",
-   "note": "Appointment announced"
-  }
- ],
- "adjacent": [
-  {
-   "label": "Senior Social Media Manager, West Ham",
-   "date": "Closes 18 Dec",
-   "note": "£46,000 to £50,000"
-  },
-  {
-   "label": "Content Strategist and Senior Creative Producer, The FA",
-   "date": "Closes 13 Dec",
-   "note": ""
-  },
-  {
-   "label": "Senior Communications Manager, Cabinet Office",
-   "date": "About 5 days left",
-   "note": "£45,292+"
+   "note": "Appointment announced",
+   "sector": "Other sectors"
   }
  ],
  "checked": [
