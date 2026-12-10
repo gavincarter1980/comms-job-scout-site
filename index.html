@@ -84,6 +84,19 @@ ul.plain .n{display:block;color:var(--muted);font-size:13px;font-weight:400}
 [data-tag="not"]{opacity:.55}
 [data-tag="interested"][data-applied="1"]{box-shadow:0 0 0 2px var(--ok)}
 #tagStatus{min-height:1.4em}
+.acct{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:0 0 12px;font-size:14px}
+.acct-row{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.btn{font:600 14px var(--body);border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:7px 14px;border-radius:6px;cursor:pointer;min-height:36px}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn[disabled]{opacity:.6;cursor:default}
+.linkbtn{font:500 14px var(--body);background:none;border:0;color:var(--accent);text-decoration:underline;cursor:pointer;padding:6px 2px}
+.authform{margin-top:12px}
+.authform label{display:block;font-weight:500;margin:0 0 10px}
+.authform input{display:block;width:100%;margin-top:4px;font:16px var(--body);padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.authbtns{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.hint{color:var(--muted);font-size:13px;margin:8px 0 0}
+.autherr{color:var(--warn);font-size:14px;margin:8px 0 0;min-height:0}
+.autherr:empty{display:none}
 </style>
 </head>
 <body>
@@ -108,6 +121,28 @@ ul.plain .n{display:block;color:var(--muted);font-size:13px;font-weight:400}
 </nav>
 
 <main class="wrap">
+ <div class="acct" id="acct">
+  <div class="acct-row"><span id="acctText">Checking sign-in…</span><button class="btn" id="acctBtn" type="button" hidden></button></div>
+  <form id="authForm" class="authform" hidden novalidate>
+   <div id="authStepCreds">
+    <label>Email<input type="email" id="authEmail" autocomplete="username" required></label>
+    <label>Password<input type="password" id="authPass" autocomplete="current-password" required minlength="8"></label>
+    <div class="authbtns">
+     <button class="btn primary" type="submit" data-act="signin">Sign in</button>
+     <button class="btn" type="button" data-act="signup">Create account</button>
+     <button class="linkbtn" type="button" data-act="forgot">Forgot password</button>
+    </div>
+    <p class="hint">A password needs at least 8 characters with upper and lower case letters, a number and a symbol.</p>
+   </div>
+   <div id="authStepCode" hidden>
+    <p class="hint" id="codeHint">We emailed you a code.</p>
+    <label>Code<input type="text" id="authCode" inputmode="numeric" autocomplete="one-time-code"></label>
+    <label id="newPassWrap" hidden>New password<input type="password" id="authNewPass" autocomplete="new-password" minlength="8"></label>
+    <div class="authbtns"><button class="btn primary" type="button" data-act="confirm">Confirm</button><button class="linkbtn" type="button" data-act="back">Back</button></div>
+   </div>
+   <p class="autherr" id="authErr" role="alert"></p>
+  </form>
+ </div>
  <p class="sub" id="tagStatus" role="status"></p>
  <div id="roles"></div>
 
@@ -129,113 +164,6 @@ ul.plain .n{display:block;color:var(--muted);font-size:13px;font-weight:400}
  </section>
 </main>
 
-<script>
-var DATA=null, ROLES=[], secFilter="all", intOnly=false;
-var SECTORS=["Sport","Government","Other sectors"];
-var STORE_KEY="cjs-tags-v1", STATE={}, canStore=true;
-function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
-function safeUrl(u){return /^https?:\/\//i.test(u||"")?u:"#"}
-// Stable id from title + employer, so tags survive the twice-daily refresh
-function rid(r){return (r.title+"|"+r.employer).toLowerCase().replace(/[^a-z0-9|]+/g,"-")}
-function isNew(r){return r.first_seen&&DATA.updated&&(new Date(DATA.updated)-new Date(r.first_seen))<=36*3600*1000}
-function fmtUpdated(iso){
-  try{return new Date(iso).toLocaleString("en-GB",{timeZone:"Europe/London",weekday:"short",day:"numeric",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"})+" London time"}catch(e){return iso}
-}
-function loadTags(){try{STATE=JSON.parse(localStorage.getItem(STORE_KEY)||"{}")||{}}catch(e){STATE={};canStore=false}}
-function setStatus(t){document.getElementById("tagStatus").textContent=t}
-function summary(){
-  var i=0,a=0;
-  ROLES.forEach(function(r){var s=STATE[r.id];if(s&&s.tag==="interested"){i++;if(s.applied)a++}});
-  return i+" interested, "+a+" applied";
-}
-function save(){
-  try{localStorage.setItem(STORE_KEY,JSON.stringify(STATE));setStatus("Saved in this browser. "+summary())}
-  catch(e){setStatus("Could not save. Your tags are only in this tab. "+summary())}
-}
-function ctl(id){
-  var s=STATE[id]||{};
-  return '<div class="tagrow" data-id="'+id+'"><label class="sr" for="tag-'+id+'">Tag this role</label>'
-   +'<select class="tagsel" id="tag-'+id+'"><option value="">Tag this role</option>'
-   +'<option value="interested"'+(s.tag==="interested"?' selected':'')+'>Interested</option>'
-   +'<option value="not"'+(s.tag==="not"?' selected':'')+'>Not Interested</option></select>'
-   +'<label class="applied"'+(s.tag==="interested"?'':' hidden')+'><input type="checkbox" class="appchk"'+(s.applied?' checked':'')+'> I have applied</label></div>';
-}
-function paint(box){
-  var s=STATE[box.dataset.id]||{};
-  var host=box.closest(".card");
-  if(host){host.dataset.tag=s.tag||"";host.dataset.applied=s.applied?"1":"0"}
-  box.querySelector(".tagsel").value=s.tag||"";
-  box.querySelector(".applied").hidden=s.tag!=="interested";
-  box.querySelector(".appchk").checked=!!s.applied;
-}
-function paintAll(){document.querySelectorAll(".tagrow").forEach(paint)}
-document.addEventListener("change",function(e){
-  var box=e.target.closest&&e.target.closest(".tagrow");
-  if(!box)return;
-  var id=box.dataset.id,s=STATE[id]||(STATE[id]={tag:"",applied:false});
-  if(e.target.classList.contains("tagsel")){s.tag=e.target.value;if(s.tag!=="interested")s.applied=false}
-  else if(e.target.classList.contains("appchk")){s.applied=e.target.checked}
-  paint(box);save();
-});
-function renderRoles(){
-  var out="";
-  SECTORS.forEach(function(sec){
-    if(secFilter!=="all"&&secFilter!==sec)return;
-    var rs=ROLES.filter(function(r){return r.sector===sec&&(!intOnly||(STATE[r.id]||{}).tag==="interested")});
-    out+='<section><h2>'+sec+'</h2>';
-    if(!rs.length){
-      var msg=intOnly?'No role in this sector is tagged Interested.':((DATA.empty_notes&&DATA.empty_notes[sec])||'Nothing listed in London.');
-      out+='<div class="empty">'+esc(msg)+'</div>';
-    }
-    rs.forEach(function(r){
-      out+='<article class="card" data-id="'+esc(r.id)+'">'
-        +(isNew(r)?'<span class="pill new">New</span>':'')
-        +'<h3>'+esc(r.title)+'</h3><div class="emp">'+esc(r.employer)+' · '+esc(r.location)+'</div>'
-        +'<p>'+esc(r.brief)+'</p>'
-        +'<dl><dt>Salary</dt><dd>'+esc(r.salary)+'</dd><dt>Closes</dt><dd>'+esc(r.closes)+'</dd></dl>'
-        +(r.note?'<p class="note">'+esc(r.note)+'</p>':'')
-        +(r.link?'<a class="go" href="'+esc(safeUrl(r.link))+'" target="_blank" rel="noopener">'+esc(r.link_label||"View posting")+' &rarr;</a>':'<p class="note">No usable link found.</p>')
-        +ctl(r.id)+'</article>';
-    });
-    out+='</section>';
-  });
-  document.getElementById("roles").innerHTML=out;
-  renderLists();paintAll();
-}
-function list(id,rows,bySector){
-  var rs=(rows||[]).filter(function(r){return !bySector||!r.sector||secFilter==="all"||r.sector===secFilter});
-  document.getElementById(id).innerHTML=rs.length?rs.map(function(r){
-    return '<li><span class="t">'+esc(r.label)+(r.note?'<span class="n">'+esc(r.note)+'</span>':'')+'</span><span class="d">'+esc(r.date||"")+'</span></li>';
-  }).join(""):'<li><span class="t">'+(bySector&&secFilter!=="all"?'Nothing in this sector.':'None this run.')+'</span></li>';
-}
-function renderLists(){list("soonList",DATA.closing_soon,true);list("closedList",DATA.recently_closed,true)}
-function tiles(){
-  var t=[[ROLES.length,"Roles listed"],[(DATA.closing_soon||[]).length,"Closing this week"],[(DATA.recently_closed||[]).length,"Stale or closed"]];
-  document.getElementById("tiles").innerHTML=t.map(function(x){return '<div class="tile"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join("");
-}
-document.querySelectorAll(".chip").forEach(function(b){
-  b.addEventListener("click",function(){
-    if(!DATA)return;
-    if(b.dataset.sec){
-      secFilter=b.dataset.sec;
-      document.querySelectorAll(".chip[data-sec]").forEach(function(c){c.setAttribute("aria-pressed",c===b?"true":"false")});
-    }else{intOnly=!intOnly;b.setAttribute("aria-pressed",String(intOnly))}
-    renderRoles();
-  });
-});
-loadTags();
-fetch("jobs.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})
-.then(function(d){
-  DATA=d;ROLES=(d.roles||[]).map(function(r){r.id=rid(r);return r});
-  document.getElementById("kicker").textContent="Updated "+fmtUpdated(d.updated)+" · London only · Head, Director, Lead and senior Manager";
-  document.getElementById("lede").textContent="Senior communications, PR, media relations and corporate affairs roles based in London, plus senior fan engagement, brand and campaigns roles, which the brief marks as adjacent. Checked against the employer page or a full copy of the advert where possible. Tag each role Interested or Not Interested and tick it once you have applied.";
-  tiles();renderRoles();list("checkedList",d.checked,false);
-  setStatus(canStore?summary()+" · tags are saved in this browser":"Tags are kept in this tab only.");
-})
-.catch(function(){
-  document.getElementById("kicker").textContent="Could not load the latest list";
-  document.getElementById("roles").innerHTML='<div class="err">The job list could not be loaded. Refresh in a minute; if it persists, the last update may have failed.</div>';
-});
-</script>
+<script type="module" src="/src/main.js"></script>
 </body>
 </html>

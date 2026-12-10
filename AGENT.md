@@ -1,7 +1,11 @@
 # Comms Job Scout site — update runbook
 
-This repo is a static site hosted on AWS Amplify. Amplify redeploys automatically on every push to `main`.
-The page (`index.html`) never changes on a routine run. Only `jobs.json` does.
+This repo is a site hosted on AWS Amplify. Amplify rebuilds and redeploys automatically on every push to `main`.
+It has a small Amplify backend (`amplify/`: email sign-in and a RoleTag table holding each user's
+Interested / Applied tags) and a Vite front end (`index.html`, `src/main.js`).
+
+On a routine run, change ONLY `jobs.json` at the repo root. Never touch `amplify/`, `src/`, `index.html`,
+`package*.json` or `amplify.yml`, and do not run npm install or a build: Amplify does that.
 
 ## Each run
 
