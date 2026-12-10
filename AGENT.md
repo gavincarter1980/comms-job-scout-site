@@ -17,8 +17,9 @@ The page (`index.html`) never changes on a routine run. Only `jobs.json` does.
    - Briefs in your own words, never pasted job-description text.
    - Keep each role's `title` and `employer` wording the same as in the previous file when it is the same
      role: the site keys the user's Interested / Applied tags on title + employer.
-   - Give every `closing_soon` and `recently_closed` entry a `sector`. Junior or adjacent roles are not shown
-     on the site; leave them out.
+   - Give every `closing_soon` and `recently_closed` entry a `sector`. Senior adjacent roles (fan engagement, audience,
+     brand, marketing and campaigns) that the skill returns go in `roles` with the brief saying they are adjacent.
+     Junior roles are not shown on the site; leave them out.
 3. Run `python3 scripts/validate_jobs.py jobs.json /tmp/prev_jobs.json`. If it fails, fix the file;
    if it still fails, restore the previous file and stop without pushing.
 4. If the sweep clearly failed (most sources unreachable, or almost nothing found where the previous

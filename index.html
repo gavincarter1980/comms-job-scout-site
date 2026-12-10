@@ -184,7 +184,7 @@ function renderRoles(){
     var rs=ROLES.filter(function(r){return r.sector===sec&&(!intOnly||(STATE[r.id]||{}).tag==="interested")});
     out+='<section><h2>'+sec+'</h2>';
     if(!rs.length){
-      var msg=intOnly?'No role in this sector is tagged Interested.':((DATA.empty_notes&&DATA.empty_notes[sec])||'Nothing listed.');
+      var msg=intOnly?'No role in this sector is tagged Interested.':((DATA.empty_notes&&DATA.empty_notes[sec])||'Nothing listed in London.');
       out+='<div class="empty">'+esc(msg)+'</div>';
     }
     rs.forEach(function(r){
@@ -228,7 +228,7 @@ fetch("jobs.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(
 .then(function(d){
   DATA=d;ROLES=(d.roles||[]).map(function(r){r.id=rid(r);return r});
   document.getElementById("kicker").textContent="Updated "+fmtUpdated(d.updated)+" · London only · Head, Director, Lead and senior Manager";
-  document.getElementById("lede").textContent=(d.headline?d.headline+" ":"")+"Tag each role Interested or Not Interested and tick it once you have applied.";
+  document.getElementById("lede").textContent="Senior communications, PR, media relations and corporate affairs roles based in London, plus senior fan engagement, brand and campaigns roles, which the brief marks as adjacent. Checked against the employer page or a full copy of the advert where possible. Tag each role Interested or Not Interested and tick it once you have applied.";
   tiles();renderRoles();list("checkedList",d.checked,false);
   setStatus(canStore?summary()+" · tags are saved in this browser":"Tags are kept in this tab only.");
 })
