@@ -1,0 +1,178 @@
+{
+ "updated": "2026-12-10T13:00:00Z",
+ "headline": "One senior role confirmed live in London: MoD Director Communications. Most roles the boards still show are stale. (Seed data from the 10 Dec sweep; the scheduled agent replaces this on its first run.)",
+ "roles": [
+  {
+   "sector": "Government",
+   "status": "live",
+   "title": "Director Communications",
+   "employer": "Ministry of Defence",
+   "location": "London",
+   "brief": "Senior Civil Service Pay Band 2 director role leading MoD communications.",
+   "salary": "£150,000+",
+   "closes": "Noon, Fri 8 Jan 2027",
+   "link": "https://civiljobs.co.uk/jobs/director-communications-ref-490563/",
+   "link_label": "View advert copy",
+   "note": "Apply on Civil Service Jobs, reference 2024626. Needs DV clearance, UK nationals only.",
+   "first_seen": "2026-12-10T13:00:00Z"
+  },
+  {
+   "sector": "Government",
+   "status": "unconfirmed",
+   "title": "Head of Civil Service Communications",
+   "employer": "Cabinet Office",
+   "location": "Glasgow, London, Manchester or York (hybrid)",
+   "brief": "Grade 6 role running Civil Service-wide staff channels and coordinating heads of internal communications.",
+   "salary": "£71,734+ (Glassdoor shows £72k to £83k)",
+   "closes": "Not shown, about 14 days left",
+   "link": "https://civiljobs.co.uk/jobs/head-of-civil-service-communications-ref-494337/",
+   "link_label": "View advert copy",
+   "note": "Boards disagree on pay. Civil Service Jobs reference 2024591. Needs SC clearance.",
+   "first_seen": "2026-12-10T13:00:00Z"
+  },
+  {
+   "sector": "Government",
+   "status": "unconfirmed",
+   "title": "Media Relations Manager",
+   "employer": "The Electoral Commission",
+   "location": "London, also Belfast, Cardiff, Edinburgh",
+   "brief": "Manager-level press office role.",
+   "salary": "£52,420+",
+   "closes": "About 22 Dec",
+   "link": "https://civiljobs.co.uk/jobs/location/london/",
+   "link_label": "View London listings",
+   "note": "Seen only as a listing row. Search Civil Service Jobs for the title to confirm.",
+   "first_seen": "2026-12-10T13:00:00Z"
+  },
+  {
+   "sector": "Government",
+   "status": "unconfirmed",
+   "title": "Risk Communications and Community Engagement Specialist",
+   "employer": "UKHSA",
+   "location": "Canary Wharf, London (hybrid)",
+   "brief": "Grade 7 specialist communications role.",
+   "salary": "£62,430 to £72,825",
+   "closes": "Wed 16 Dec, 23:55",
+   "link": "https://civiljobs.co.uk/jobs/risk-communications-and-community-engagement-specialist-ref-493426/",
+   "link_label": "View advert copy",
+   "note": "Two boards agree on the date; employer page not opened.",
+   "first_seen": "2026-12-10T13:00:00Z"
+  },
+  {
+   "sector": "Other sectors",
+   "status": "unconfirmed",
+   "title": "Head of Media Relations",
+   "employer": "FTSE 250 professional services firm (unnamed)",
+   "location": "Central London",
+   "brief": "Media and issues management for a listed company.",
+   "salary": "£85,000 to £110,000 plus car allowance and bonus",
+   "closes": "Not stated",
+   "link": "https://jp.prweekjobs.co.uk/jobs/corporate-communications/managing-director-board-c-suite/",
+   "link_label": "View PRWeek Jobs listing",
+   "note": "Recruiter listing with no date.",
+   "first_seen": "2026-12-10T13:00:00Z"
+  },
+  {
+   "sector": "Other sectors",
+   "status": "unconfirmed",
+   "title": "Director, public affairs",
+   "employer": "Employer not identified",
+   "location": "London base (hybrid)",
+   "brief": "Senior public affairs role advising leaders and running stakeholder campaigns.",
+   "salary": "£69,704 to £96,798 plus £5,000 car allowance",
+   "closes": "Midnight, Sun 13 Dec",
+   "link": "https://uk.indeed.com/q-director-of-communications-l-london-jobs.html",
+   "link_label": "View Indeed search",
+   "note": "Indeed snippet only.",
+   "first_seen": "2026-12-10T13:00:00Z"
+  }
+ ],
+ "empty_notes": {
+  "Sport": "Nothing confirmed live in London. Searched Behind Sport round-ups, Jobs In Football, FA, Women in Football, EFL and London club pages."
+ },
+ "closing_soon": [
+  {
+   "label": "Communications Lead (Grade 6), DHSC",
+   "date": "About 11 Dec",
+   "note": "£77,960 London"
+  },
+  {
+   "label": "Principal Policy and Comms Officer x2, Greater London Authority",
+   "date": "Sun 13 Dec",
+   "note": "£58,217"
+  },
+  {
+   "label": "Director, public affairs (employer unknown)",
+   "date": "Sun 13 Dec",
+   "note": "Hybrid London"
+  },
+  {
+   "label": "Risk Communications Specialist, UKHSA",
+   "date": "Wed 16 Dec",
+   "note": "£62,430 to £72,825"
+  }
+ ],
+ "recently_closed": [
+  {
+   "label": "Director of Communications, Crown Prosecution Service",
+   "date": "Closed 7 Dec",
+   "note": "£105,000 to £120,000"
+  },
+  {
+   "label": "Head of Communications and Public Affairs, JUSTICE",
+   "date": "Closed 3 Dec",
+   "note": ""
+  },
+  {
+   "label": "Director of Communications, DfT",
+   "date": "Closed 23 Nov",
+   "note": "£120,000"
+  },
+  {
+   "label": "Head of Corporate Communications, World Rugby",
+   "date": "Closed 23 Nov",
+   "note": ""
+  },
+  {
+   "label": "Head of Communications, Team GB",
+   "date": "Closed 16 Oct",
+   "note": "LA28, fixed term to Sept 2028"
+  },
+  {
+   "label": "Head of Communications, Paul Hamlyn Foundation",
+   "date": "Filled",
+   "note": "Appointment announced"
+  }
+ ],
+ "adjacent": [
+  {
+   "label": "Senior Social Media Manager, West Ham",
+   "date": "Closes 18 Dec",
+   "note": "£46,000 to £50,000"
+  },
+  {
+   "label": "Content Strategist and Senior Creative Producer, The FA",
+   "date": "Closes 13 Dec",
+   "note": ""
+  },
+  {
+   "label": "Senior Communications Manager, Cabinet Office",
+   "date": "About 5 days left",
+   "note": "£45,292+"
+  }
+ ],
+ "checked": [
+  {
+   "label": "Sport",
+   "note": "Behind Sport round-ups, UK Sport job board (snippets), Jobs In Football, FA careers, Women in Football, EFL and club pages."
+  },
+  {
+   "label": "Government",
+   "note": "civiljobs.co.uk London (about half the page), londonpublic-jobs and GLA snippets."
+  },
+  {
+   "label": "Other sectors",
+   "note": "CharityJob, PRWeek Jobs, Indeed."
+  }
+ ]
+}
