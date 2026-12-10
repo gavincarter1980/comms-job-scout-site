@@ -1,22 +1,17 @@
 import { Amplify } from 'aws-amplify';
-import {
-  getCurrentUser, signIn, signUp, confirmSignUp, signOut,
-  resetPassword, confirmResetPassword, autoSignIn,
-} from 'aws-amplify/auth';
 import { generateClient } from 'aws-amplify/data';
-import { Hub } from 'aws-amplify/utils';
 import outputs from '../amplify_outputs.json';
 
 Amplify.configure(outputs);
-const client = generateClient({ authMode: 'userPool' });
+const client = generateClient({ authMode: 'identityPool' });
 
 /* ---------- state ---------- */
 let DATA = null, ROLES = [], secFilter = 'all', intOnly = false;
 const SECTORS = ['Sport', 'Government', 'Other sectors'];
 const STORE_KEY = 'cjs-tags-v1';
 let STATE = {};            // roleId -> {tag, applied}
-let REMOTE = {};           // roleId -> record id in the database
-let USER = null;           // signed-in user or null
+let KNOWN = {};            // roleIds that already have a record in the database
+let ONLINE = false;        // true once the shared tags have loaded
 const chains = {};         // roleId -> promise chain, so saves for one role run in order
 
 const $ = (id) => document.getElementById(id);
@@ -41,13 +36,13 @@ function summary() {
   ROLES.forEach((r) => { const s = STATE[r.id]; if (s && s.tag === 'interested') { i++; if (s.applied) a++; } });
   return i + ' interested, ' + a + ' applied';
 }
-function where() { return USER ? 'saved to your account' : 'saved in this browser only — sign in to keep them on every device'; }
+function where() { return ONLINE ? 'shared across your devices' : 'saved in this browser only for now'; }
 
 /* ---------- database sync ---------- */
 async function listAll() {
   const out = []; let nextToken = null;
   do {
-    const res = await client.models.RoleTag.list({ limit: 1000, nextToken });
+    const res = await client.models.SharedTag.list({ limit: 1000, nextToken });
     if (res.errors && res.errors.length) throw new Error(res.errors[0].message);
     out.push(...res.data); nextToken = res.nextToken;
   } while (nextToken);
@@ -57,40 +52,34 @@ async function listAll() {
 function pushOne(roleId) {
   const run = async () => {
     const s = STATE[roleId] || { tag: '', applied: false };
-    const body = { tag: s.tag || '', applied: !!s.applied };
-    let res;
-    if (REMOTE[roleId]) res = await client.models.RoleTag.update({ id: REMOTE[roleId], ...body });
-    else {
-      res = await client.models.RoleTag.create({ roleId, ...body });
-      if (res.data) REMOTE[roleId] = res.data.id;
+    const body = { roleId, tag: s.tag || '', applied: !!s.applied };
+    let res = KNOWN[roleId] ? await client.models.SharedTag.update(body) : await client.models.SharedTag.create(body);
+    if ((res.errors && res.errors.length) || !res.data) {
+      // another device may have created or removed it meanwhile; try the other operation once
+      res = KNOWN[roleId] ? await client.models.SharedTag.create(body) : await client.models.SharedTag.update(body);
     }
     if (res.errors && res.errors.length) throw new Error(res.errors[0].message);
+    KNOWN[roleId] = true;
   };
   chains[roleId] = (chains[roleId] || Promise.resolve()).then(run, run);
   return chains[roleId];
 }
 
-async function syncFromAccount() {
-  setStatus('Loading your saved tags…');
+async function syncShared() {
+  setStatus('Loading saved tags…');
   try {
     const rows = await listAll();
-    REMOTE = {};
-    const fromDb = {};
-    rows.forEach((r) => {
-      // keep the newest record if duplicates ever exist
-      if (!fromDb[r.roleId] || new Date(r.updatedAt) > new Date(fromDb[r.roleId].updatedAt)) fromDb[r.roleId] = r;
-    });
-    Object.values(fromDb).forEach((r) => { REMOTE[r.roleId] = r.id; });
-    // tags made in this browser before signing in, and not yet in the account, get uploaded
-    const toUpload = Object.keys(STATE).filter((k) => !fromDb[k] && (STATE[k].tag || STATE[k].applied));
-    const merged = {};
-    Object.values(fromDb).forEach((r) => { merged[r.roleId] = { tag: r.tag || '', applied: !!r.applied }; });
+    KNOWN = {}; const merged = {};
+    rows.forEach((r) => { KNOWN[r.roleId] = true; merged[r.roleId] = { tag: r.tag || '', applied: !!r.applied }; });
+    // tags set in this browser that the shared list doesn't have yet get uploaded
+    const toUpload = Object.keys(STATE).filter((k) => !KNOWN[k] && (STATE[k].tag || STATE[k].applied));
     toUpload.forEach((k) => { merged[k] = STATE[k]; });
-    STATE = merged; saveLocal(); paintAll();
+    STATE = merged; ONLINE = true; saveLocal(); paintAll();
     await Promise.all(toUpload.map(pushOne));
     setStatus(summary() + ' · ' + where());
   } catch (e) {
-    setStatus('Could not load your account tags (' + (e.message || 'error') + '). Showing this browser’s copy. ' + summary());
+    ONLINE = false;
+    setStatus('Could not load the shared tags (' + (e.message || 'error') + '). Showing this browser’s copy. ' + summary());
   }
 }
 
@@ -158,10 +147,9 @@ document.addEventListener('change', (e) => {
   if (e.target.classList.contains('tagsel')) { s.tag = e.target.value; if (s.tag !== 'interested') s.applied = false; }
   else if (e.target.classList.contains('appchk')) { s.applied = e.target.checked; }
   paint(box); saveLocal();
-  if (!USER) { setStatus('Saved. ' + summary() + ' · ' + where()); return; }
   setStatus('Saving… ' + summary());
-  pushOne(id).then(() => setStatus('Saved. ' + summary() + ' · ' + where()),
-    (err) => setStatus('Saved in this browser, but the account save failed (' + (err.message || 'error') + '). ' + summary()));
+  pushOne(id).then(() => { ONLINE = true; setStatus('Saved. ' + summary() + ' · ' + where()); },
+    (err) => setStatus('Saved in this browser, but the shared save failed (' + (err.message || 'error') + '). It will retry next time you change a tag. ' + summary()));
 });
 
 document.querySelectorAll('.chip').forEach((b) => {
@@ -174,84 +162,6 @@ document.querySelectorAll('.chip').forEach((b) => {
     renderRoles();
   });
 });
-
-/* ---------- account panel ---------- */
-let codeMode = null; // 'signup' | 'reset'
-function authErr(t) { $('authErr').textContent = t || ''; }
-function showCreds() { $('authStepCreds').hidden = false; $('authStepCode').hidden = true; codeMode = null; }
-function showCode(mode, hint) {
-  codeMode = mode; $('authStepCreds').hidden = true; $('authStepCode').hidden = false;
-  $('newPassWrap').hidden = mode !== 'reset'; $('codeHint').textContent = hint; $('authCode').value = ''; $('authCode').focus();
-}
-function renderAccount() {
-  const btn = $('acctBtn'); btn.hidden = false;
-  if (USER) {
-    $('acctText').textContent = 'Signed in as ' + (USER.signInDetails?.loginId || USER.username) + '. Tags are saved to your account.';
-    btn.textContent = 'Sign out'; btn.className = 'btn'; $('authForm').hidden = true;
-  } else {
-    $('acctText').textContent = 'Sign in to keep your tags on every device.';
-    btn.textContent = $('authForm').hidden ? 'Sign in' : 'Close'; btn.className = 'btn primary';
-  }
-}
-$('acctBtn').addEventListener('click', async () => {
-  if (USER) {
-    await signOut(); USER = null; REMOTE = {}; STATE = {}; saveLocal(); paintAll();
-    setStatus('Signed out. ' + summary()); renderAccount(); return;
-  }
-  $('authForm').hidden = !$('authForm').hidden; authErr(''); showCreds(); renderAccount();
-  if (!$('authForm').hidden) $('authEmail').focus();
-});
-async function busy(fn) {
-  const btns = $('authForm').querySelectorAll('button'); btns.forEach((b) => (b.disabled = true)); authErr('');
-  try { await fn(); } catch (e) { authErr(e.message || 'Something went wrong.'); } finally { btns.forEach((b) => (b.disabled = false)); }
-}
-async function afterSignIn() {
-  USER = await getCurrentUser(); $('authForm').hidden = true; renderAccount(); await syncFromAccount();
-}
-$('authForm').addEventListener('submit', (e) => { e.preventDefault(); doSignIn(); });
-function creds() {
-  const email = $('authEmail').value.trim(), pass = $('authPass').value;
-  if (!email) throw new Error('Enter your email.');
-  return { email, pass };
-}
-function doSignIn() {
-  busy(async () => {
-    const { email, pass } = creds(); if (!pass) throw new Error('Enter your password.');
-    const res = await signIn({ username: email, password: pass });
-    if (res.nextStep?.signInStep === 'CONFIRM_SIGN_UP') { showCode('signup', 'Your account is not confirmed yet. Enter the code we emailed to ' + email + '.'); return; }
-    if (!res.isSignedIn) throw new Error('Sign-in needs another step: ' + (res.nextStep?.signInStep || 'unknown'));
-    await afterSignIn();
-  });
-}
-$('authForm').addEventListener('click', (e) => {
-  const act = e.target.dataset && e.target.dataset.act; if (!act || act === 'signin') return;
-  if (act === 'signup') busy(async () => {
-    const { email, pass } = creds();
-    const res = await signUp({ username: email, password: pass, options: { userAttributes: { email }, autoSignIn: true } });
-    if (res.nextStep?.signUpStep === 'CONFIRM_SIGN_UP') showCode('signup', 'We emailed a code to ' + email + '. Enter it to finish creating your account.');
-    else if (res.isSignUpComplete) await doSignIn();
-  });
-  if (act === 'forgot') busy(async () => {
-    const { email } = creds();
-    await resetPassword({ username: email });
-    showCode('reset', 'We emailed a code to ' + email + '. Enter it with a new password.');
-  });
-  if (act === 'back') { authErr(''); showCreds(); }
-  if (act === 'confirm') busy(async () => {
-    const email = $('authEmail').value.trim(), code = $('authCode').value.trim();
-    if (!code) throw new Error('Enter the code.');
-    if (codeMode === 'signup') {
-      const res = await confirmSignUp({ username: email, confirmationCode: code });
-      if (res.nextStep?.signUpStep === 'COMPLETE_AUTO_SIGN_IN') { await autoSignIn(); await afterSignIn(); }
-      else { showCreds(); await doSignIn(); }
-    } else {
-      const np = $('authNewPass').value; if (!np) throw new Error('Enter a new password.');
-      await confirmResetPassword({ username: email, confirmationCode: code, newPassword: np });
-      $('authPass').value = np; showCreds(); await doSignIn();
-    }
-  });
-});
-Hub.listen('auth', ({ payload }) => { if (payload.event === 'tokenRefresh_failure') { USER = null; renderAccount(); } });
 
 /* ---------- start ---------- */
 STATE = loadLocal();
@@ -267,8 +177,4 @@ const jobsReady = fetch('jobs.json', { cache: 'no-store' }).then((r) => { if (!r
     $('roles').innerHTML = '<div class="err">The job list could not be loaded. Refresh in a minute; if it persists, the last update may have failed.</div>';
   });
 
-jobsReady.then(async () => {
-  try { USER = await getCurrentUser(); } catch (e) { USER = null; }
-  renderAccount();
-  if (USER) await syncFromAccount(); else setStatus(summary() + ' · ' + where());
-});
+jobsReady.then(syncShared);

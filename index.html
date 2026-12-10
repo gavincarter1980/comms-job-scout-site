@@ -84,19 +84,6 @@ ul.plain .n{display:block;color:var(--muted);font-size:13px;font-weight:400}
 [data-tag="not"]{opacity:.55}
 [data-tag="interested"][data-applied="1"]{box-shadow:0 0 0 2px var(--ok)}
 #tagStatus{min-height:1.4em}
-.acct{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:0 0 12px;font-size:14px}
-.acct-row{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.btn{font:600 14px var(--body);border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:7px 14px;border-radius:6px;cursor:pointer;min-height:36px}
-.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
-.btn[disabled]{opacity:.6;cursor:default}
-.linkbtn{font:500 14px var(--body);background:none;border:0;color:var(--accent);text-decoration:underline;cursor:pointer;padding:6px 2px}
-.authform{margin-top:12px}
-.authform label{display:block;font-weight:500;margin:0 0 10px}
-.authform input{display:block;width:100%;margin-top:4px;font:16px var(--body);padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
-.authbtns{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.hint{color:var(--muted);font-size:13px;margin:8px 0 0}
-.autherr{color:var(--warn);font-size:14px;margin:8px 0 0;min-height:0}
-.autherr:empty{display:none}
 </style>
 </head>
 <body>
@@ -121,28 +108,6 @@ ul.plain .n{display:block;color:var(--muted);font-size:13px;font-weight:400}
 </nav>
 
 <main class="wrap">
- <div class="acct" id="acct">
-  <div class="acct-row"><span id="acctText">Checking sign-in…</span><button class="btn" id="acctBtn" type="button" hidden></button></div>
-  <form id="authForm" class="authform" hidden novalidate>
-   <div id="authStepCreds">
-    <label>Email<input type="email" id="authEmail" autocomplete="username" required></label>
-    <label>Password<input type="password" id="authPass" autocomplete="current-password" required minlength="8"></label>
-    <div class="authbtns">
-     <button class="btn primary" type="submit" data-act="signin">Sign in</button>
-     <button class="btn" type="button" data-act="signup">Create account</button>
-     <button class="linkbtn" type="button" data-act="forgot">Forgot password</button>
-    </div>
-    <p class="hint">A password needs at least 8 characters with upper and lower case letters, a number and a symbol.</p>
-   </div>
-   <div id="authStepCode" hidden>
-    <p class="hint" id="codeHint">We emailed you a code.</p>
-    <label>Code<input type="text" id="authCode" inputmode="numeric" autocomplete="one-time-code"></label>
-    <label id="newPassWrap" hidden>New password<input type="password" id="authNewPass" autocomplete="new-password" minlength="8"></label>
-    <div class="authbtns"><button class="btn primary" type="button" data-act="confirm">Confirm</button><button class="linkbtn" type="button" data-act="back">Back</button></div>
-   </div>
-   <p class="autherr" id="authErr" role="alert"></p>
-  </form>
- </div>
  <p class="sub" id="tagStatus" role="status"></p>
  <div id="roles"></div>
 
