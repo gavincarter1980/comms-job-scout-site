@@ -19,7 +19,16 @@ const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': 
 const safeUrl = (u) => (/^https?:\/\//i.test(u || '') ? u : '#');
 // Stable id from title + employer, so tags survive the twice-daily refresh
 const rid = (r) => (r.title + '|' + r.employer).toLowerCase().replace(/[^a-z0-9|]+/g, '-');
-const isNew = (r) => r.first_seen && DATA.updated && (new Date(DATA.updated) - new Date(r.first_seen)) <= 36 * 3600 * 1000;
+// New = first added to the list within the last 24 hours (measured from now)
+const isNew = (r) => !!r.first_seen && (Date.now() - new Date(r.first_seen)) <= 24 * 3600 * 1000;
+// Order within a sector: New first, then untagged, then Interested (not yet applied), then Applied, Not Interested last.
+function rank(r) {
+  const t = (STATE[r.id] || {}).tag || '', a = !!(STATE[r.id] || {}).applied;
+  if (t === 'not') return 4;
+  if (isNew(r)) return 0;
+  if (!t) return 1;
+  return a ? 3 : 2;
+}
 function fmtUpdated(iso) {
   try {
     return new Date(iso).toLocaleString('en-GB', { timeZone: 'Europe/London', weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }) + ' London time';
@@ -74,7 +83,7 @@ async function syncShared() {
     // tags set in this browser that the shared list doesn't have yet get uploaded
     const toUpload = Object.keys(STATE).filter((k) => !KNOWN[k] && (STATE[k].tag || STATE[k].applied));
     toUpload.forEach((k) => { merged[k] = STATE[k]; });
-    STATE = merged; ONLINE = true; saveLocal(); paintAll();
+    STATE = merged; ONLINE = true; saveLocal(); renderRoles(); tiles();
     await Promise.all(toUpload.map(pushOne));
     setStatus(summary() + ' · ' + where());
   } catch (e) {
@@ -106,7 +115,8 @@ function renderRoles() {
   let out = '';
   SECTORS.forEach((sec) => {
     if (secFilter !== 'all' && secFilter !== sec) return;
-    const rs = ROLES.filter((r) => r.sector === sec && (!intOnly || (STATE[r.id] || {}).tag === 'interested'));
+    const rs = ROLES.filter((r) => r.sector === sec && (!intOnly || (STATE[r.id] || {}).tag === 'interested'))
+      .map((r, i) => [r, i]).sort((x, y) => rank(x[0]) - rank(y[0]) || x[1] - y[1]).map((x) => x[0]);
     out += '<section><h2>' + sec + '</h2>';
     if (!rs.length) {
       const msg = intOnly ? 'No role in this sector is tagged Interested.' : ((DATA.empty_notes && DATA.empty_notes[sec]) || 'Nothing listed in London.');
@@ -135,7 +145,14 @@ function list(id, rows, bySector) {
 }
 function renderLists() { list('soonList', DATA.closing_soon, true); list('closedList', DATA.recently_closed, true); }
 function tiles() {
-  const t = [[ROLES.length, 'Roles listed'], [(DATA.closing_soon || []).length, 'Closing this week'], [(DATA.recently_closed || []).length, 'Stale or closed']];
+  if (!DATA) return;
+  let interested = 0, applied = 0, discarded = 0;
+  ROLES.forEach((r) => { const s = STATE[r.id] || {}; if (s.tag === 'interested') { interested++; if (s.applied) applied++; } else if (s.tag === 'not') discarded++; });
+  const t = [
+    [ROLES.length, 'Roles listed'], [ROLES.filter(isNew).length, 'New in last 24h'],
+    [interested, 'Interested'], [applied, 'Applied'], [discarded, 'Not interested'],
+    [(DATA.closing_soon || []).length, 'Closing this week'], [(DATA.recently_closed || []).length, 'Stale or closed'],
+  ];
   $('tiles').innerHTML = t.map((x) => '<div class="tile"><b>' + x[0] + '</b><span>' + x[1] + '</span></div>').join('');
 }
 
@@ -146,7 +163,8 @@ document.addEventListener('change', (e) => {
   const id = box.dataset.id; const s = STATE[id] || (STATE[id] = { tag: '', applied: false });
   if (e.target.classList.contains('tagsel')) { s.tag = e.target.value; if (s.tag !== 'interested') s.applied = false; }
   else if (e.target.classList.contains('appchk')) { s.applied = e.target.checked; }
-  paint(box); saveLocal();
+  paint(box); saveLocal(); tiles();
+  if (e.target.classList.contains('tagsel')) { const y = window.scrollY; renderRoles(); window.scrollTo(0, y); }
   setStatus('Saving… ' + summary());
   pushOne(id).then(() => { ONLINE = true; setStatus('Saved. ' + summary() + ' · ' + where()); },
     (err) => setStatus('Saved in this browser, but the shared save failed (' + (err.message || 'error') + '). It will retry next time you change a tag. ' + summary()));
