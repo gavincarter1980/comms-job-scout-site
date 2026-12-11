@@ -37,6 +37,10 @@ def main():
             errs.append(f"roles[{i}]: bad sector {r.get('sector')!r}")
         if r.get("status") not in STATUSES:
             errs.append(f"roles[{i}]: bad status {r.get('status')!r}")
+        co = r.get("closes_on")
+        if co is not None:
+            try: datetime.strptime(co, "%Y-%m-%d")
+            except Exception: errs.append(f"roles[{i}]: closes_on must be YYYY-MM-DD or null")
         link = r.get("link", "")
         if link and not link.startswith(("http://", "https://")):
             errs.append(f"roles[{i}]: link is not a URL")

@@ -21,6 +21,8 @@ On a routine run, change ONLY `jobs.json` at the repo root. Never touch `amplify
    - Briefs in your own words, never pasted job-description text.
    - Keep each role's `title` and `employer` wording the same as in the previous file when it is the same
      role: the site keys the user's Interested / Applied tags on title + employer.
+   - Set `closes_on` to the closing date as YYYY-MM-DD (the earliest if sources disagree, the board-countdown
+     date if that is all there is), or null when no date is known. The site's "Closing this week" filter uses it.
    - Give every `closing_soon` and `recently_closed` entry a `sector`. Senior adjacent roles (fan engagement, audience,
      brand, marketing and campaigns) that the skill returns go in `roles` with the brief saying they are adjacent.
      Junior roles are not shown on the site; leave them out.
@@ -40,7 +42,7 @@ On a routine run, change ONLY `jobs.json` at the repo root. Never touch `amplify
     "sector": "Sport | Government | Other sectors",
     "status": "live | unconfirmed",
     "title": "", "employer": "", "location": "",
-    "brief": "", "salary": "range or Not stated", "closes": "date or Not stated",
+    "brief": "", "salary": "range or Not stated", "closes": "date or Not stated", "closes_on": "YYYY-MM-DD or null",
     "link": "https://...", "link_label": "View posting | View advert copy | ...",
     "note": "what was confirmed, what to check, clearance, reference number",
     "first_seen": "ISO 8601"

@@ -6,7 +6,7 @@ Amplify.configure(outputs);
 const client = generateClient({ authMode: 'identityPool' });
 
 /* ---------- state ---------- */
-let DATA = null, ROLES = [], secFilter = 'all', intOnly = false;
+let DATA = null, ROLES = [], secFilter = 'all', intOnly = false, soonOnly = false;
 const SECTORS = ['Sport', 'Government', 'Other sectors'];
 const STORE_KEY = 'cjs-tags-v1';
 let STATE = {};            // roleId -> {tag, applied}
@@ -21,6 +21,33 @@ const safeUrl = (u) => (/^https?:\/\//i.test(u || '') ? u : '#');
 const rid = (r) => (r.title + '|' + r.employer).toLowerCase().replace(/[^a-z0-9|]+/g, '-');
 // New = first added to the list within the last 24 hours (measured from now)
 const isNew = (r) => !!r.first_seen && (Date.now() - new Date(r.first_seen)) <= 24 * 3600 * 1000;
+// Closing date: the agent's closes_on (YYYY-MM-DD) if present, otherwise the earliest date found in the text.
+const MONTHS = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11 };
+function closesOn(r) {
+  if (r._closes !== undefined) return r._closes;
+  let best = null;
+  if (/^\d{4}-\d{2}-\d{2}$/.test(r.closes_on || '')) best = new Date(r.closes_on + 'T23:59:59');
+  else {
+    const re = /(\d{1,2})(?:st|nd|rd|th)?\s+(?:or\s+\d{1,2}\s+)?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?(?:\s+(\d{4}))?/gi;
+    const ref = new Date(DATA.updated || Date.now());
+    let mt;
+    while ((mt = re.exec(r.closes || ''))) {
+      let y = mt[3] ? +mt[3] : ref.getFullYear();
+      let d = new Date(y, MONTHS[mt[2].toLowerCase()], +mt[1], 23, 59, 59);
+      if (!mt[3] && d < ref - 60 * 864e5) d = new Date(y + 1, d.getMonth(), d.getDate(), 23, 59, 59);
+      if (!best || d < best) best = d;
+    }
+  }
+  r._closes = best;
+  return best;
+}
+// Closing this week = closes between now and the end of the 7th day from today
+function closingSoon(r) {
+  const d = closesOn(r); if (!d) return false;
+  const start = new Date(); start.setHours(0, 0, 0, 0);
+  const end = new Date(start.getTime() + 7 * 864e5 - 1);
+  return d >= start && d <= end;
+}
 // Order within a sector: New first, then untagged, then Interested (not yet applied), then Applied, Not Interested last.
 function rank(r) {
   const t = (STATE[r.id] || {}).tag || '', a = !!(STATE[r.id] || {}).applied;
@@ -115,11 +142,11 @@ function renderRoles() {
   let out = '';
   SECTORS.forEach((sec) => {
     if (secFilter !== 'all' && secFilter !== sec) return;
-    const rs = ROLES.filter((r) => r.sector === sec && (!intOnly || (STATE[r.id] || {}).tag === 'interested'))
+    const rs = ROLES.filter((r) => r.sector === sec && (!intOnly || (STATE[r.id] || {}).tag === 'interested') && (!soonOnly || closingSoon(r)))
       .map((r, i) => [r, i]).sort((x, y) => rank(x[0]) - rank(y[0]) || x[1] - y[1]).map((x) => x[0]);
     out += '<section><h2>' + sec + '</h2>';
     if (!rs.length) {
-      const msg = intOnly ? 'No role in this sector is tagged Interested.' : ((DATA.empty_notes && DATA.empty_notes[sec]) || 'Nothing listed in London.');
+      const msg = (intOnly || soonOnly) ? 'No role in this sector matches the filter.' : ((DATA.empty_notes && DATA.empty_notes[sec]) || 'Nothing listed in London.');
       out += '<div class="empty">' + esc(msg) + '</div>';
     }
     rs.forEach((r) => {
@@ -176,7 +203,8 @@ document.querySelectorAll('.chip').forEach((b) => {
     if (b.dataset.sec) {
       secFilter = b.dataset.sec;
       document.querySelectorAll('.chip[data-sec]').forEach((c) => c.setAttribute('aria-pressed', c === b ? 'true' : 'false'));
-    } else { intOnly = !intOnly; b.setAttribute('aria-pressed', String(intOnly)); }
+    } else if (b.dataset.st === 'soon') { soonOnly = !soonOnly; b.setAttribute('aria-pressed', String(soonOnly)); }
+    else { intOnly = !intOnly; b.setAttribute('aria-pressed', String(intOnly)); }
     renderRoles();
   });
 });
