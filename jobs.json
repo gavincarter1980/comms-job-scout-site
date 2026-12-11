@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T14:45:00Z",
- "headline": "Full sweep: 19 London roles listed, including senior adjacent roles in fan engagement, brand and campaigns. Standouts: MoD Director Communications and the ParalympicsGB Director of Fan Engagement (closes 14 Dec).",
+ "updated": "2026-12-11T06:56:56Z",
+ "headline": "17 London roles listed (7 confirmed live, 10 unconfirmed). Standouts: MoD Director Communications and the ParalympicsGB Director of Fan Engagement (closes Mon 14 Dec). One new role since yesterday: a UKHSA risk communications reserve-cadre post.",
  "roles": [
   {
    "sector": "Sport",
@@ -13,7 +13,7 @@
    "closes": "Mon 14 Dec 2026",
    "link": "https://www.uksport.gov.uk/jobs?q=marketing",
    "link_label": "View on UK Sport jobs board",
-   "note": "UK Sport's own jobs board and its news story of 2 Dec both carry it. A copy on freehire says 4 Dec for the posting date, so check the exact closing time on the advert.",
+   "note": "UK Sport's own jobs board and its news story of 2 Dec both carry it. A copy on freehire says 4 Dec for the posting date, so check the exact closing time on the advert. Not rechecked this run (UK Sport's page could not be opened), so confirm it is still open before the 14 Dec deadline.",
    "first_seen": "2026-12-10T14:45:00Z"
   },
   {
@@ -27,7 +27,7 @@
    "closes": "About 11 Jan 2027 (from a board countdown)",
    "link": "https://civiljobs.co.uk/jobs/director-general-strategy-and-communications-ref-492985/",
    "link_label": "View advert copy",
-   "note": "Regular presence in London is expected because of proximity to ministers. Needs DV clearance. Civil Service Jobs code 2023082. Shortlisting is the week of 11 Jan, so check the exact closing date on Civil Service Jobs.",
+   "note": "Still listed on civiljobs.co.uk's London page in a copy captured early on 11 Dec. Regular presence in London is expected because of proximity to ministers. Needs DV clearance. Civil Service Jobs code 2023082. Shortlisting is the week of 11 Jan, so check the exact closing date on Civil Service Jobs.",
    "first_seen": "2026-12-10T14:45:00Z"
   },
   {
@@ -41,7 +41,7 @@
    "closes": "Noon, Fri 8 Jan 2027",
    "link": "https://civiljobs.co.uk/jobs/director-communications-ref-490563/",
    "link_label": "View advert copy",
-   "note": "From a full copy of the advert with a future closing date; posting date not shown. Apply on Civil Service Jobs, reference 2024626. Needs DV clearance, UK nationals only.",
+   "note": "Still listed on civiljobs.co.uk's London page in a copy captured early on 11 Dec. From a full copy of the advert with a future closing date; posting date not shown. Apply on Civil Service Jobs, reference 2024626. Needs DV clearance, UK nationals only.",
    "first_seen": "2026-12-10T13:00:00Z"
   },
   {
@@ -52,25 +52,11 @@
    "location": "70 Whitehall, London (also Glasgow, Manchester, York; hybrid)",
    "brief": "Grade 6 role running Civil Service-wide staff channels and coordinating the network of heads of internal communications.",
    "salary": "£71,734 to £83,355",
-   "closes": "About 24 Dec (from a board countdown)",
+   "closes": "About 23 Dec (from a board countdown)",
    "link": "https://civiljobs.co.uk/jobs/head-of-civil-service-communications-ref-494337/",
    "link_label": "View advert copy",
-   "note": "Posted 9 Dec according to Indeed's listing data. Check the official advert for the exact closing date. Civil Service Jobs reference 2024591. Needs SC clearance.",
+   "note": "Still shown as open with 13 days to go in a civiljobs.co.uk copy captured 11 Dec. Civil Service Jobs code 2024591. Needs SC clearance. Check the official advert for the exact closing date.",
    "first_seen": "2026-12-10T13:00:00Z"
-  },
-  {
-   "sector": "Government",
-   "status": "live",
-   "title": "Head of Desk, Government Relations",
-   "employer": "Transport for London",
-   "location": "Palestra, London (hybrid)",
-   "brief": "Band 3 role in the Government Relations team within Communications and Corporate Affairs. Manages relationships with TfL leaders, City Hall and political stakeholders. 12-month fixed-term contract.",
-   "salary": "Circa £64,000",
-   "closes": "Mon 21 Dec 2026",
-   "link": "https://london-gov.jobs2web.com/tfl/job/Palestra-Head-of-Desk/1380103355/",
-   "link_label": "View TfL posting",
-   "note": "New today. Posted 8 Dec on TfL's own careers page.",
-   "first_seen": "2026-12-10T14:45:00Z"
   },
   {
    "sector": "Government",
@@ -83,8 +69,22 @@
    "closes": "Wed 16 Dec, 23:55",
    "link": "https://civiljobs.co.uk/jobs/risk-communications-and-community-engagement-specialist-ref-493426/",
    "link_label": "View advert copy",
-   "note": "Two boards agree on the date; employer page not opened.",
+   "note": "Two boards agreed on the date on 10 Dec; not rechecked this run. UKHSA has also opened a separate reserve-cadre version of this role (listed below).",
    "first_seen": "2026-12-10T13:00:00Z"
+  },
+  {
+   "sector": "Government",
+   "status": "unconfirmed",
+   "title": "Risk Communications and Engagement Specialist (Reserve Cadre)",
+   "employer": "UKHSA",
+   "location": "London",
+   "brief": "Grade 7 specialist risk communications and engagement role, recruited as a reserve cadre that can be called on when needed rather than a standing post.",
+   "salary": "£62,430+ (top of band not shown; UKHSA's other Grade 7 London risk comms role goes to £72,825)",
+   "closes": "About 5 Jan 2027 (from a board countdown)",
+   "link": "https://civiljobs.co.uk/jobs/risk-communications-and-engagement-specialist-reserve-cadre-ref-494895/",
+   "link_label": "View advert copy",
+   "note": "New on civiljobs.co.uk on 11 Dec; advert page not opened. Check the salary band, contract terms and exact closing date on Civil Service Jobs.",
+   "first_seen": "2026-12-11T06:56:56Z"
   },
   {
    "sector": "Government",
@@ -94,10 +94,10 @@
    "location": "London",
    "brief": "Grade 7 lead for DWP's organic and paid social, influencer and always-on content, working with digital, press, policy and ministerial teams. Adjacent role: social and marketing rather than media relations. Permanent, open to external applicants.",
    "salary": "£66,611+",
-   "closes": "About 11 Jan 2027 (from a board countdown)",
+   "closes": "About 12 Jan 2027 (from a board countdown)",
    "link": "https://civiljobs.co.uk/jobs/social-media-marketing-lead-ref-493324/",
    "link_label": "View advert copy",
-   "note": "Needs BPSS clearance. Civil Service Jobs code 2024404. Interviews are in person from the week of 1 Feb 2027. Check the exact closing date on Civil Service Jobs.",
+   "note": "Still listed on civiljobs.co.uk's London page in a copy captured early on 11 Dec. Needs BPSS clearance. Civil Service Jobs code 2024404. Interviews in person from the week of 1 Feb 2027. Check the exact closing date on Civil Service Jobs.",
    "first_seen": "2026-12-10T14:45:00Z"
   },
   {
@@ -111,7 +111,7 @@
    "closes": "About 5 Jan 2027 (from a board countdown)",
    "link": "https://civiljobs.co.uk/jobs/campaigns-behaviour-change-lead-ref-493786/",
    "link_label": "View advert copy",
-   "note": "Needs BPSS clearance. Civil Service Jobs code 2024560. Check the exact closing date on Civil Service Jobs.",
+   "note": "Still listed on civiljobs.co.uk's London page in a copy captured early on 11 Dec. Needs BPSS clearance. Civil Service Jobs code 2024560. The board shows only a starting salary, so check the London band on the advert.",
    "first_seen": "2026-12-10T14:45:00Z"
   },
   {
@@ -126,34 +126,6 @@
    "link": "https://uk.indeed.com/q-head-of-communications-l-london-jobs.html",
    "link_label": "View Indeed search",
    "note": "Indeed snippet only, with no date. Search the MHRA careers site for the posting.",
-   "first_seen": "2026-12-10T14:45:00Z"
-  },
-  {
-   "sector": "Government",
-   "status": "unconfirmed",
-   "title": "Media Relations Manager",
-   "employer": "The Electoral Commission",
-   "location": "London (also Belfast, Cardiff, Edinburgh)",
-   "brief": "Manager-level press office role.",
-   "salary": "£52,420+",
-   "closes": "About 22 Dec",
-   "link": "https://civiljobs.co.uk/jobs/location/london/",
-   "link_label": "View London listings",
-   "note": "Seen only as a listing row. Search Civil Service Jobs for the title.",
-   "first_seen": "2026-12-10T13:00:00Z"
-  },
-  {
-   "sector": "Government",
-   "status": "unconfirmed",
-   "title": "Transformation Communication Manager",
-   "employer": "London Borough of Southwark",
-   "location": "London",
-   "brief": "Manager-level communications role for a London council.",
-   "salary": "£56,154 to £63,723",
-   "closes": "22 Dec 2026",
-   "link": "https://londonpublic-jobs.co.uk/Jobs?q=Communication",
-   "link_label": "View londonpublic-jobs listing",
-   "note": "Listing row only. Check Southwark's careers site for the full advert.",
    "first_seen": "2026-12-10T14:45:00Z"
   },
   {
@@ -272,18 +244,6 @@
  "empty_notes": {},
  "closing_soon": [
   {
-   "label": "Communications Lead (Grade 6), DHSC",
-   "date": "Today, Thu 10 Dec, 23:55",
-   "note": "£73,559 Leeds, £77,960 London",
-   "sector": "Government"
-  },
-  {
-   "label": "Principal Policy and Comms Officer x2, Greater London Authority",
-   "date": "Sun 13 Dec",
-   "note": "£58,217",
-   "sector": "Government"
-  },
-  {
    "label": "Director, public affairs (employer unknown)",
    "date": "Sun 13 Dec",
    "note": "Hybrid London",
@@ -310,6 +270,12 @@
  ],
  "recently_closed": [
   {
+   "label": "Communications Lead (Grade 6), DHSC",
+   "date": "Closed 10 Dec, 23:55",
+   "note": "£77,960 in London. A board copy early on 11 Dec showed only hours left.",
+   "sector": "Government"
+  },
+  {
    "label": "Executive Director Corporate Affairs, ICO",
    "date": "Closed 9 Dec",
    "note": "£119,930 to £145,590. Evenbreak still shows 27 Dec, but the ICO text says it closed.",
@@ -325,12 +291,6 @@
    "label": "Director of Communications (department not shown), via Gatenby Sanderson",
    "date": "Closed 23 Nov",
    "note": "Birmingham, Leeds or London",
-   "sector": "Government"
-  },
-  {
-   "label": "Adviser to the Mayor, Communications (News Media), Greater London Authority",
-   "date": "Closed 15 Nov",
-   "note": "£58,217 plus out-of-hours payment",
    "sector": "Government"
   },
   {
@@ -370,21 +330,9 @@
    "sector": "Sport"
   },
   {
-   "label": "Head of Communications and Digital Engagement, Liberty",
-   "date": "Closed 30 Nov",
-   "note": "£60,241",
-   "sector": "Other sectors"
-  },
-  {
    "label": "Director of External Affairs, Fair Education Alliance",
    "date": "Closed 2 Nov",
    "note": "£80,000 to £85,000. I showed this as live earlier without a date. That was wrong.",
-   "sector": "Other sectors"
-  },
-  {
-   "label": "Head of External Affairs (maternity cover), Centre for Ageing Better",
-   "date": "Closed 28 Sep",
-   "note": "£62,388",
    "sector": "Other sectors"
   },
   {
@@ -412,12 +360,6 @@
    "sector": "Other sectors"
   },
   {
-   "label": "Head of Communications and External Affairs, Felix",
-   "date": "Closed",
-   "note": "£55,000 to £60,000. The CharityJob page says the job is closed.",
-   "sector": "Other sectors"
-  },
-  {
    "label": "Head of Communications, Paul Hamlyn Foundation",
    "date": "Filled",
    "note": "Appointment announced",
@@ -427,27 +369,27 @@
  "checked": [
   {
    "label": "Sport",
-   "note": "Behind Sport round-ups for 7 Dec, 30 Nov and 23 Nov (read in full), 16 Nov and earlier (search snippets), UK Sport jobs board and news page, LTA careers, Formula 1 and Formula E, ParalympicsGB, Team GB, and London club and governing-body searches. One live senior role found in London: the ParalympicsGB Director of Fan Engagement. Roles outside London were left out."
+   "note": "Behind Sport round-up of 7 Dec (no newer one yet; the next is due 14 Dec) and Sporting Jobs vacancies. London sport roles there were below senior level or under the salary floor (for example West Ham Senior Social Media Manager at £46,000 to £50,000, The FA Senior Creative Producer, Team GB Content Manager). Sporting Jobs' London roles are commercial; its Head of Communications for the British & Irish Lions is UK or Ireland with no London base stated. UK Sport's jobs board could not be opened this run."
   },
   {
    "label": "Government",
-   "note": "civiljobs.co.uk London (a stored copy fetched 10 Dec) and the pages for three new roles, londonpublic-jobs and GLA searches, TfL, Saxton Bampfylde and Gatenby Sanderson campaigns. Civil Service Jobs cannot be searched from here, so reference codes are given where the advert showed one. Borough communications roles at this level were sparse."
+   "note": "civiljobs.co.uk London page (copy captured 11 Dec, 291 vacancies; about half the page was readable), Cabinet Office and FCDO department pages, and the Head of Civil Service Communications advert. MoD, MHCLG, DWP, DEFRA and Cabinet Office roles are still listed. FCDO has no comms roles at this level."
   },
   {
    "label": "Other sectors",
-   "note": "CharityJob, PRWeek Jobs, Totaljobs, Glassdoor, Built In London and Indeed, plus employer pages for Southeastern, Liberty, Fair Education Alliance, Centre for Ageing Better and Gilead."
+   "note": "CharityJob director and head of communications searches (copies from 10 Dec): no London roles at £65,000 or more. Senior roles there are remote (Health Data Research UK, Oak National Academy). Indeed's director of communications search was a stale October copy."
   },
   {
    "label": "Left out",
-   "note": "Roles below senior level. Other Faculty communications and brand roles (seen only with relative dates). Gilead's Executive Director, ACE Public Affairs (aggregator only). DAZN Head of CRM (CRM rather than comms or engagement). Sweaty Betty Head of Brand (consumer brand marketing). A Cabinet Office GREAT campaign director listing on PRWeek Jobs, which showed no live date and was missing from the civiljobs London list. An undated Local London Head of Public Affairs and Communications document. Older closed adverts on boards, such as Faculty, Neko Health, Brentford and Leyton Orient."
+   "note": "Roles under the £65,000 floor, now applied throughout: TfL Head of Desk (circa £64,000), Electoral Commission Media Relations Manager, Southwark Transformation Communication Manager, GLA Principal Policy and Comms Officer, and closed roles at Liberty, Centre for Ageing Better, Felix and the GLA mayoral adviser post. Also remote-only roles and DAZN Head of CRM (CRM rather than comms)."
   },
   {
-   "label": "Not reached",
-   "note": "Civil Service Jobs itself, Sporting Jobs, Racestaff, the EFL and FA vacancy portals, British Olympic Association and RFU careers pages, Guardian Jobs and exec-appointments. The Jobs In Football London media page failed to load, and the Global Sports Jobs London page redirected and was not followed."
+   "label": "Could not open",
+   "note": "UK Sport jobs board, the individual civiljobs adverts for most roles, TfL careers, Totaljobs, PRWeek Jobs, Built In London, jobstore and a British Retail Consortium Head of Public Affairs lead. Roles that could not be rechecked keep yesterday's status and say so in their note."
   },
   {
    "label": "Caveat",
-   "note": "Several fetched pages were stored copies, and board ages like \"3d\" are unreliable. Dates marked \"about\" come from board countdowns. Treat every Unconfirmed role as something to check on the employer's page."
+   "note": "Board pages are often stored copies, and countdown dates are approximate. Treat every Unconfirmed role as something to check on the employer's page."
   }
  ]
 }
