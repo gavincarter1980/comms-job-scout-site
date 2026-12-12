@@ -6,7 +6,7 @@ Amplify.configure(outputs);
 const client = generateClient({ authMode: 'identityPool' });
 
 /* ---------- state ---------- */
-let DATA = null, ROLES = [], secFilter = 'all', intOnly = false, soonOnly = false;
+let DATA = null, ROLES = [], secFilter = 'all', intOnly = false, soonOnly = false, newOnly = false;
 const SECTORS = ['Sport', 'Government', 'Other sectors'];
 const STORE_KEY = 'cjs-tags-v1';
 let STATE = {};            // roleId -> {tag, applied}
@@ -142,11 +142,11 @@ function renderRoles() {
   let out = '';
   SECTORS.forEach((sec) => {
     if (secFilter !== 'all' && secFilter !== sec) return;
-    const rs = ROLES.filter((r) => r.sector === sec && (!intOnly || (STATE[r.id] || {}).tag === 'interested') && (!soonOnly || closingSoon(r)))
+    const rs = ROLES.filter((r) => r.sector === sec && (!intOnly || (STATE[r.id] || {}).tag === 'interested') && (!soonOnly || closingSoon(r)) && (!newOnly || isNew(r)))
       .map((r, i) => [r, i]).sort((x, y) => rank(x[0]) - rank(y[0]) || x[1] - y[1]).map((x) => x[0]);
     out += '<section><h2>' + sec + '</h2>';
     if (!rs.length) {
-      const msg = (intOnly || soonOnly) ? 'No role in this sector matches the filter.' : ((DATA.empty_notes && DATA.empty_notes[sec]) || 'Nothing listed in London.');
+      const msg = (intOnly || soonOnly || newOnly) ? 'No role in this sector matches the filter.' : ((DATA.empty_notes && DATA.empty_notes[sec]) || 'Nothing listed in London.');
       out += '<div class="empty">' + esc(msg) + '</div>';
     }
     rs.forEach((r) => {
@@ -203,7 +203,8 @@ document.querySelectorAll('.chip').forEach((b) => {
     if (b.dataset.sec) {
       secFilter = b.dataset.sec;
       document.querySelectorAll('.chip[data-sec]').forEach((c) => c.setAttribute('aria-pressed', c === b ? 'true' : 'false'));
-    } else if (b.dataset.st === 'soon') { soonOnly = !soonOnly; b.setAttribute('aria-pressed', String(soonOnly)); }
+    } else if (b.dataset.st === 'new') { newOnly = !newOnly; b.setAttribute('aria-pressed', String(newOnly)); }
+    else if (b.dataset.st === 'soon') { soonOnly = !soonOnly; b.setAttribute('aria-pressed', String(soonOnly)); }
     else { intOnly = !intOnly; b.setAttribute('aria-pressed', String(intOnly)); }
     renderRoles();
   });
