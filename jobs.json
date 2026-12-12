@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T12:47:57Z",
- "headline": "18 London roles listed (9 confirmed live, 9 unconfirmed). Standouts: MoD Director Communications and the ParalympicsGB Director of Fan Engagement (closes Mon 14 Dec). New since this morning: Sense Director of Fundraising, Marketing and Communications (£81,090, closes 9 Jan).",
+ "updated": "2026-12-12T06:54:27Z",
+ "headline": "19 London roles listed (9 confirmed live, 10 unconfirmed). Standouts: MoD Director Communications and the ParalympicsGB Director of Fan Engagement (closes Mon 14 Dec). New today: Brentford FC Head of Fan Engagement and Experience (£65,000, unconfirmed, no dates shown).",
  "roles": [
   {
    "sector": "Sport",
@@ -13,9 +13,24 @@
    "closes": "Mon 14 Dec 2026",
    "link": "https://www.uksport.gov.uk/jobs?q=marketing",
    "link_label": "View on UK Sport jobs board",
-   "note": "UK Sport's own jobs board and its news story of 2 Dec both carry it. UK Sport's page could not be opened again on 11 Dec, so it has not been rechecked since 10 Dec: confirm it is still open before the Mon 14 Dec deadline.",
+   "note": "Carried on UK Sport's jobs board and its 2 Dec news story. A freehire copy captured 5 Dec shows it posted 4 Dec with an apply-by date of 14 Dec. UK Sport's page could not be opened on 11 or 12 Dec: confirm it is still open before the Mon 14 Dec deadline.",
    "first_seen": "2026-12-10T14:45:00Z",
    "closes_on": "2026-12-14"
+  },
+  {
+   "sector": "Sport",
+   "status": "unconfirmed",
+   "title": "Head of Fan Engagement and Experience",
+   "employer": "Brentford FC",
+   "location": "Vantage, London (Brentford)",
+   "brief": "Club role (grade RL4) leading fan engagement and the matchday and supporter experience. Adjacent role: fan engagement and experience rather than press or PR.",
+   "salary": "£65,000",
+   "closes": "Not stated",
+   "closes_on": null,
+   "link": "https://jobsinfootball.com/job/128306/head-of-fan-engagement-experience/",
+   "link_label": "View on Jobs In Football",
+   "note": "Unconfirmed. The Jobs In Football copy shows no posting or closing date and its capture date is unknown, so it may be old. Check Brentford's careers page before applying.",
+   "first_seen": "2026-12-12T06:54:27Z"
   },
   {
    "sector": "Government",
@@ -28,7 +43,7 @@
    "closes": "About 11 Jan 2027 (from a board countdown)",
    "link": "https://civiljobs.co.uk/jobs/director-general-strategy-and-communications-ref-492985/",
    "link_label": "View advert copy",
-   "note": "Still listed on civiljobs.co.uk's London page in a copy captured 00:34 UTC on 11 Dec (second half of the page read only in summary). Regular presence in London is expected because of proximity to ministers. Needs DV clearance. Civil Service Jobs code 2023082. Shortlisting is the week of 11 Jan, so check the exact closing date on Civil Service Jobs.",
+   "note": "Still listed on civiljobs.co.uk's London page in a copy captured 01:44 UTC on 12 Dec, with 30 days to go. Regular presence in London is expected because of proximity to ministers. Needs DV clearance. Civil Service Jobs code 2023082. Shortlisting is the week of 11 Jan, so check the exact closing date on Civil Service Jobs.",
    "first_seen": "2026-12-10T14:45:00Z",
    "closes_on": "2027-01-11"
   },
@@ -43,7 +58,7 @@
    "closes": "Noon, Fri 8 Jan 2027",
    "link": "https://civiljobs.co.uk/jobs/director-communications-ref-490563/",
    "link_label": "View advert copy",
-   "note": "Still listed on civiljobs.co.uk's London page in a copy captured 00:34 UTC on 11 Dec (second half of the page read only in summary). From a full copy of the advert with a future closing date; posting date not shown. Apply on Civil Service Jobs, reference 2024626. Needs DV clearance, UK nationals only.",
+   "note": "Still listed on civiljobs.co.uk's London page in a copy captured 01:44 UTC on 12 Dec, with 28 days to go. Apply on Civil Service Jobs, reference 2024626. Needs DV clearance, UK nationals only.",
    "first_seen": "2026-12-10T13:00:00Z",
    "closes_on": "2027-01-08"
   },
@@ -58,7 +73,7 @@
    "closes": "About 23 Dec (from a board countdown)",
    "link": "https://civiljobs.co.uk/jobs/head-of-civil-service-communications-ref-494337/",
    "link_label": "View advert copy",
-   "note": "Shown as open with 12 days to go on civiljobs.co.uk's Cabinet Office page, checked 11 Dec. Civil Service Jobs code 2024591. Needs SC clearance. Check the official advert for the exact closing date.",
+   "note": "Shown as open with 12 days to go on civiljobs.co.uk's Cabinet Office page (copy captured 11 Dec). Civil Service Jobs code 2024591. Needs SC clearance. Check the official advert for the exact closing date.",
    "first_seen": "2026-12-10T13:00:00Z",
    "closes_on": "2026-12-23"
   },
@@ -73,7 +88,7 @@
    "closes": "Wed 16 Dec, 23:55",
    "link": "https://civiljobs.co.uk/jobs/risk-communications-and-community-engagement-specialist-ref-493426/",
    "link_label": "View advert copy",
-   "note": "Still listed on civiljobs.co.uk's London page on 11 Dec with 6 days to go, matching the 16 Dec date two boards gave on 10 Dec. UKHSA has also opened a separate reserve-cadre version of this role (listed below).",
+   "note": "Listed on civiljobs.co.uk on 11 Dec with 6 days to go, matching the 16 Dec date two boards gave on 10 Dec. Not found in the part of the London page read on 12 Dec and its advert could not be opened, so confirm it is still open. UKHSA also has a separate reserve-cadre version of this role (listed below).",
    "first_seen": "2026-12-10T13:00:00Z",
    "closes_on": "2026-12-16"
   },
@@ -88,7 +103,7 @@
    "closes": "About 5 Jan 2027 (from a board countdown)",
    "link": "https://civiljobs.co.uk/jobs/risk-communications-and-engagement-specialist-reserve-cadre-ref-494895/",
    "link_label": "View advert copy",
-   "note": "Advert copy read on 11 Dec: London, hybrid, fixed term (length not stated), BPSS clearance, open to external applicants. Closing shown only as a 25-day countdown, so check the exact date on Civil Service Jobs, code 2024853.",
+   "note": "Still listed on civiljobs.co.uk's London page in a copy captured 01:44 UTC on 12 Dec, with 24 days to go. London, hybrid, fixed term (length not stated), BPSS clearance, open to external applicants. Check the exact date on Civil Service Jobs, code 2024853.",
    "first_seen": "2026-12-11T06:56:56Z",
    "closes_on": "2027-01-05"
   },
@@ -103,7 +118,7 @@
    "closes": "About 12 Jan 2027 (from a board countdown)",
    "link": "https://civiljobs.co.uk/jobs/social-media-marketing-lead-ref-493324/",
    "link_label": "View advert copy",
-   "note": "Still listed on civiljobs.co.uk's London page in a copy captured 00:34 UTC on 11 Dec (second half of the page read only in summary). Needs BPSS clearance. Civil Service Jobs code 2024404. Interviews in person from the week of 1 Feb 2027. Check the exact closing date on Civil Service Jobs.",
+   "note": "Still listed on civiljobs.co.uk's London page in a copy captured 01:44 UTC on 12 Dec, with 31 days to go. Needs BPSS clearance. Civil Service Jobs code 2024404. Interviews in person from the week of 1 Feb 2027. Check the exact closing date on Civil Service Jobs.",
    "first_seen": "2026-12-10T14:45:00Z",
    "closes_on": "2027-01-12"
   },
@@ -118,7 +133,7 @@
    "closes": "About 5 Jan 2027 (from a board countdown)",
    "link": "https://civiljobs.co.uk/jobs/campaigns-behaviour-change-lead-ref-493786/",
    "link_label": "View advert copy",
-   "note": "Still listed on civiljobs.co.uk's London page in a copy captured 00:34 UTC on 11 Dec (second half of the page read only in summary). Needs BPSS clearance. Civil Service Jobs code 2024560. The board shows only a starting salary, so check the London band on the advert.",
+   "note": "Listed on civiljobs.co.uk's London page on 11 Dec. Not found in the part of the London page read on 12 Dec and its advert could not be opened, so confirm it is still open. Needs BPSS clearance. Civil Service Jobs code 2024560. Check the London band on the advert.",
    "first_seen": "2026-12-10T14:45:00Z",
    "closes_on": "2027-01-05"
   },
@@ -149,7 +164,7 @@
    "closes_on": "2027-01-09",
    "link": "https://www.charityjob.co.uk/jobs/sense/director-of-fundraising-marketing-and-communications/1093474",
    "link_label": "View on CharityJob",
-   "note": "Full advert on CharityJob, posted 10 Dec 2026 with a 9 Jan closing date. Check Sense's own careers page for the job pack.",
+   "note": "Full advert on CharityJob (copy captured 10 Dec), posted 10 Dec 2026 with a 9 Jan closing date. Check Sense's own careers page for the job pack.",
    "first_seen": "2026-12-11T12:47:57Z"
   },
   {
@@ -362,6 +377,24 @@
    "sector": "Sport"
   },
   {
+   "label": "Director of Fundraising, Marketing and Communications, Hope and Homes for Children",
+   "date": "Closed 16 Nov",
+   "note": "£90,000 to £100,000, London hybrid",
+   "sector": "Other sectors"
+  },
+  {
+   "label": "Director of Campaigns and Communications, Amnesty International UK (via Charity People)",
+   "date": "Closed 3 Sep",
+   "note": "£100,488. The advert text gave 7 Sep.",
+   "sector": "Other sectors"
+  },
+  {
+   "label": "Head of Corporate Affairs (12-month FTC), EDF",
+   "date": "Expired (closed 9 Aug)",
+   "note": "About £90,000 to £100,000, Victoria",
+   "sector": "Other sectors"
+  },
+  {
    "label": "Director of External Affairs, Fair Education Alliance",
    "date": "Closed 2 Nov",
    "note": "£80,000 to £85,000. I showed this as live earlier without a date. That was wrong.",
@@ -401,23 +434,23 @@
  "checked": [
   {
    "label": "Sport",
-   "note": "Behind Sport round-up of 30 Nov (its London senior roles are commercial, CRM or creative rather than comms; The FA Senior Creative Producer and DAZN Head of CRM left out) and Indeed's London fan engagement search (no senior sport fan engagement roles). UK Sport's jobs board and a motorsport Global Fan Engagement Head listing could not be opened."
+   "note": "Behind Sport round-up of 7 Dec: its London roles are below senior level or outside comms (West Ham Senior Social Media Manager at £46,000 to £50,000, DAZN Head of CRM, The FA Senior Creative Producer, Team GB Content Manager). freehire copy of the ParalympicsGB advert. Jobs In Football fan engagement listing (Brentford). UK Sport's jobs board could not be opened."
   },
   {
    "label": "Government",
-   "note": "civiljobs.co.uk London page (copy captured 00:34 UTC on 11 Dec, 291 vacancies; first 40% read in full, most of the rest in summary), the Cabinet Office department page and the UKHSA reserve-cadre advert. MoD, MHCLG, DWP, DEFRA, Cabinet Office and both UKHSA roles are still listed. The DHSC Communications Lead had hours left and is now closed."
+   "note": "civiljobs.co.uk London page (copy captured 01:44 UTC on 12 Dec, 299 vacancies; about 40% read in full, the rest in summary) and the Cabinet Office page (11 Dec copy, read in full). MoD, MHCLG, DWP and the UKHSA reserve-cadre role are still listed; the UKHSA 16 Dec role and DEFRA PackUK role fell in the part read only in summary. No new Grade 7+ comms roles found. A DSIT AI Security Institute Parliamentary Lead (Grade 7, £63,165+) was left out as under the floor and not a comms post."
   },
   {
    "label": "Other sectors",
-   "note": "CharityJob director and head of communications searches (copies from 11 Dec): one new London role (Sense). Other senior roles there are remote (Health Data Research UK, Oak National Academy, Crossref) or outside London. Indeed's director of communications search was a stale October copy, so its leads (JD Retail Director of Government Relations, Land Securities) were not added."
+   "note": "CharityJob director of communications and London public engagement searches (copies from 10 Dec): Sense is the only live London director role. Hope and Homes for Children and Amnesty UK director roles are closed. Remote-only roles (Oak National Academy, Health Data Research UK) left out. EDF Head of Corporate Affairs has expired; a Funding Circle Head of Corporate Affairs link no longer resolves."
   },
   {
    "label": "Left out",
-   "note": "Roles under the £65,000 floor or below senior level: Pathways Community Trust Head of Communications & Policy (Surrey, £34,000 to £44,000), The Brilliant Club Policy and Public Affairs Lead (about £40,000), Team GB Content Manager (£40,000), Callaway Golf Senior PR & Events Executive, plus remote-only roles."
+   "note": "Roles under the £65,000 floor or below senior level: BUCS Associate Director Marketing and Communications (up to £64,000, closed), West Ham Senior Social Media Manager, Team GB Content Manager, Cabinet Office Senior Communications Manager (SEO), plus remote-only and non-London roles."
   },
   {
    "label": "Could not open",
-   "note": "UK Sport jobs board, motorsportjobs.com, Adzuna, londonpublic-jobs.co.uk (blocked to automated fetches), PRWeek Jobs, Built In London and jobstore. Roles that could not be rechecked keep yesterday's status and say so in their note."
+   "note": "UK Sport jobs board, individual civiljobs.co.uk adverts, Totaljobs, PRWeek Jobs, Built In London and jobstore. Roles that could not be rechecked keep their earlier status and say so in their note."
   },
   {
    "label": "Caveat",
