@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T06:54:16Z",
- "headline": "20 London roles listed (10 confirmed live, 10 unconfirmed). New: DSIT's AI Security Institute Parliamentary Lead (Grade 7). The ParalympicsGB Director of Fan Engagement closes at noon on Mon 14 Dec; MoD Director Communications remains the standout.",
+ "updated": "2026-12-13T12:50:16Z",
+ "headline": "20 London roles listed (10 confirmed live, 10 unconfirmed); nothing new since this morning. ParalympicsGB Director of Fan Engagement closes at noon tomorrow (Mon 14 Dec); MoD Director Communications remains the standout.",
  "roles": [
   {
    "sector": "Sport",
@@ -13,7 +13,7 @@
    "closes": "Noon, Mon 14 Dec 2026",
    "link": "https://www.charityjob.co.uk/jobs/paralympicsgb/director-of-fan-engagement/1092897",
    "link_label": "View on CharityJob",
-   "note": "Full advert on CharityJob (copy captured 11 Dec): posted 4 Dec, closes at noon on Mon 14 Dec, contract to October 2028, ParalympicsGB is the host and employer. The advert could not be reopened this run. Apply today if interested.",
+   "note": "Full advert on CharityJob (copy captured 11 Dec): posted 4 Dec, closes at noon on Mon 14 Dec, contract to October 2028, ParalympicsGB is the host and employer. It no longer appears in CharityJob's communication director listing, which is expected as it is filed under fan engagement. Apply today if interested.",
    "first_seen": "2026-12-10T14:45:00Z",
    "closes_on": "2026-12-14"
   },
@@ -29,7 +29,7 @@
    "closes_on": null,
    "link": "https://jobsinfootball.com/job/128306/head-of-fan-engagement-experience/",
    "link_label": "View on Jobs In Football",
-   "note": "Unconfirmed. The Jobs In Football copy shows no posting or closing date and its capture date is unknown, so it may be old. Check Brentford's careers page before applying.",
+   "note": "Unconfirmed. The Jobs In Football copy (rechecked 13 Dec) shows no posting or closing date and no closed notice; it reports to the Fan and Community Relations Director. Check Brentford's careers page before applying.",
    "first_seen": "2026-12-12T06:54:27Z"
   },
   {
@@ -143,13 +143,13 @@
    "title": "AI Security Institute Parliamentary Lead",
    "employer": "Department for Science, Innovation and Technology",
    "location": "London",
-   "brief": "Grade 7 parliamentary lead at the AI Security Institute, which points to public affairs work with Parliament rather than media or press. The full advert was not read this run.",
+   "brief": "Grade 7 lead running a small team that handles the AI Security Institute's parliamentary engagement on AI national security risks: select committee inquiries, debates, questions and correspondence, working with ministers and comms teams. Public affairs rather than press. Fixed term.",
    "salary": "£63,165+ (top of band not shown; check it clears £65,000)",
    "closes": "About 7 Jan 2027 (from a board countdown)",
    "closes_on": "2027-01-07",
    "link": "https://civiljobs.co.uk/jobs/ai-security-institute-parliamentary-lead-ref-494881/",
    "link_label": "View advert copy",
-   "note": "First seen on civiljobs.co.uk's London page on 12 Dec and listed under New this week (copy captured 01:48 UTC on 13 Dec), with 26 days to go. Check the full salary band, clearance and exact closing date on Civil Service Jobs.",
+   "note": "Full advert copy read (captured 09:45 UTC on 13 Dec): London, hybrid, fixed term of unstated length, CTC clearance, about 26 days to go. Only the starting salary is shown, so check the top of the band clears £65,000 and the exact closing date on Civil Service Jobs.",
    "first_seen": "2026-12-13T06:54:16Z"
   },
   {
@@ -179,7 +179,7 @@
    "closes_on": "2027-01-09",
    "link": "https://www.charityjob.co.uk/jobs/sense/director-of-fundraising-marketing-and-communications/1093474",
    "link_label": "View on CharityJob",
-   "note": "Full advert on CharityJob (copy captured 10 Dec), posted 10 Dec 2026 with a 9 Jan closing date. Still in CharityJob's communication director listing (copy captured 12 Dec). Check Sense's own careers page for the job pack.",
+   "note": "Full advert on CharityJob (copy captured 12 Dec): posted 10 Dec, closes 23:30 on 9 Jan 2027, marked Actively Interviewing, job ref 333036CJE. Still in CharityJob's communication director listing on 13 Dec.",
    "first_seen": "2026-12-11T12:47:57Z"
   },
   {
@@ -268,7 +268,7 @@
    "closes": "16 Dec 2026 on one copy, 15 Dec on another",
    "link": "https://www.jobstore.com/uk/job/l19878078/head-of-brand-communications-job",
    "link_label": "View jobstore copy",
-   "note": "Unconfirmed. The jobstore page says the post has expired even though its closing date is still ahead. Check amicable's careers page before relying on it.",
+   "note": "Unconfirmed. The jobstore page body says the post has expired (rechecked 13 Dec), while its metadata still says available until 16 Dec. Check amicable's careers page before relying on it.",
    "first_seen": "2026-12-10T14:45:00Z",
    "closes_on": "2026-12-15"
   },
@@ -449,15 +449,15 @@
  "checked": [
   {
    "label": "Sport",
-   "note": "Behind Sport: the 7 Dec round-up came back empty; the 30 Nov round-up (copy captured 12 Dec) has no new senior London comms roles (DAZN Head of CRM is CRM rather than comms; FA Senior Creative Producer closes today below head level). Jobs In Football and a Colchester United jobs-board copy of a 'Head of Communications & Media, London' listing could not be opened, so that lead is unverified and left out. Searches of ParalympicsGB, Team GB and UK Sport found no new comms recruitment."
+   "note": "Behind Sport 7 Dec and 30 Nov round-ups (copies captured 12 and 13 Dec) read in full: no senior London comms roles (West Ham Senior Social Media Manager pays £46,000 to £50,000; DAZN Head of CRM is CRM rather than comms; FA Senior Creative Producer closes today below head level). Sporting Jobs: comms head roles listed are outside London (British & Irish Lions UK or Ireland, World Athletics Monaco, regional clubs). Global Sports Jobs London page redirected and was not read."
   },
   {
    "label": "Government",
-   "note": "civiljobs.co.uk London page (copy captured 01:48 UTC on 13 Dec, 289 vacancies, read in full) and Cabinet Office page (copy captured 12 Dec, read in full). All seven Government roles from the last run are still listed. One new Grade 7 public affairs role (DSIT AI Security Institute Parliamentary Lead). SCS digital roles at DSIT (Director GOV.UK and Publishing; Director GOV.UK Products and Services) and FCDO Director General, Political left out as not communications roles. All SEO and HEO comms roles pay under £46,000."
+   "note": "civiljobs.co.uk London page (copy captured 01:48 UTC on 13 Dec, 289 vacancies) and Cabinet Office page (checked 12 Dec). All eight Government roles from the last run are still listed; no new senior comms roles. FCDO Director General Political and DSIT Director GOV.UK and Publishing left out as not communications roles. SEO and HEO comms and engagement roles pay under £46,000."
   },
   {
    "label": "Other sectors",
-   "note": "CharityJob director of communications and communication director listings (copies from 10 and 12 Dec): Sense is still the only London director role; Amna, Oak National Academy and Health Data Research UK are remote-only. A Food and Drink Federation Head of Corporate Affairs result was an advert that closed in 2018. Indeed, Totaljobs and Glassdoor searches surfaced no new dated London roles."
+   "note": "CharityJob communication director, head of media and communications, and head of communications and campaigns listings: Sense is still the only London director role; Amna, Oak National Academy and Health Data Research UK are remote-only. Hanson Search's London charity Head of Communications (6-month FTC, up to £70,000) says applications are closed."
   },
   {
    "label": "Left out",
@@ -465,7 +465,7 @@
   },
   {
    "label": "Could not open",
-   "note": "CharityJob individual adverts (ParalympicsGB, Sense), Jobs In Football, Behind Sport's 7 Dec round-up, UK Sport jobs board, PRWeek Jobs, Built In London and jobstore were not opened this run. Roles that could not be rechecked keep their earlier status and say so in their note."
+   "note": "Global Sports Jobs (redirect), UK Sport jobs board, PRWeek Jobs, Built In London, Glassdoor and Indeed were not reopened this run. Roles that could not be rechecked keep their earlier status and say so in their note."
   },
   {
    "label": "Caveat",
