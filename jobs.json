@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T12:50:16Z",
- "headline": "20 London roles listed (10 confirmed live, 10 unconfirmed); nothing new since this morning. ParalympicsGB Director of Fan Engagement closes at noon tomorrow (Mon 14 Dec); MoD Director Communications remains the standout.",
+ "updated": "2026-12-14T06:54:54Z",
+ "headline": "19 London roles listed (10 confirmed live, 9 unconfirmed); nothing new since yesterday. ParalympicsGB Director of Fan Engagement closes at noon today; MoD Director Communications remains the standout.",
  "roles": [
   {
    "sector": "Sport",
@@ -13,7 +13,7 @@
    "closes": "Noon, Mon 14 Dec 2026",
    "link": "https://www.charityjob.co.uk/jobs/paralympicsgb/director-of-fan-engagement/1092897",
    "link_label": "View on CharityJob",
-   "note": "Full advert on CharityJob (copy captured 11 Dec): posted 4 Dec, closes at noon on Mon 14 Dec, contract to October 2028, ParalympicsGB is the host and employer. It no longer appears in CharityJob's communication director listing, which is expected as it is filed under fan engagement. Apply today if interested.",
+   "note": "Full advert on CharityJob: posted 4 Dec, closes at noon today (Mon 14 Dec), contract to October 2028, ParalympicsGB is the host and employer. The posting could not be reopened on this run's check; apply this morning if interested.",
    "first_seen": "2026-12-10T14:45:00Z",
    "closes_on": "2026-12-14"
   },
@@ -58,7 +58,7 @@
    "closes": "Noon, Fri 8 Jan 2027",
    "link": "https://civiljobs.co.uk/jobs/director-communications-ref-490563/",
    "link_label": "View advert copy",
-   "note": "Still listed on civiljobs.co.uk's London page in a copy captured 01:48 UTC on 13 Dec, with 27 days to go. Apply on Civil Service Jobs, reference 2024626. Needs DV clearance, UK nationals only.",
+   "note": "Still listed on civiljobs.co.uk's London page in a copy captured 01:48 UTC on 13 Dec, with 27 days to go. Apply on Civil Service Jobs, reference 2024626. Needs DV clearance, UK nationals only. Still listed on civiljobs.co.uk London page on 14 Dec (about 26 days to close).",
    "first_seen": "2026-12-10T13:00:00Z",
    "closes_on": "2027-01-08"
   },
@@ -245,21 +245,6 @@
   {
    "sector": "Other sectors",
    "status": "unconfirmed",
-   "title": "Director, public affairs",
-   "employer": "Employer not identified",
-   "location": "London base (hybrid)",
-   "brief": "Senior public affairs role advising leaders and running stakeholder campaigns.",
-   "salary": "£69,704 to £96,798 plus £5,000 car allowance",
-   "closes": "Midnight, Sun 13 Dec",
-   "link": "https://uk.indeed.com/q-director-of-communications-l-london-jobs.html",
-   "link_label": "View Indeed search",
-   "note": "Indeed snippet only. Not found on any page checked on 11 to 13 Dec, so it may already have gone. It closes at midnight tonight (Sun 13 Dec).",
-   "first_seen": "2026-12-10T13:00:00Z",
-   "closes_on": "2026-12-13"
-  },
-  {
-   "sector": "Other sectors",
-   "status": "unconfirmed",
    "title": "Head of Brand & Communications",
    "employer": "amicable (part of Octopus Group)",
    "location": "London",
@@ -306,14 +291,8 @@
  "empty_notes": {},
  "closing_soon": [
   {
-   "label": "Director, public affairs (employer unknown)",
-   "date": "Sun 13 Dec, midnight",
-   "note": "Hybrid London. Not seen on any board since 10 Dec.",
-   "sector": "Other sectors"
-  },
-  {
    "label": "Director of Fan Engagement, ParalympicsGB",
-   "date": "Mon 14 Dec, noon",
+   "date": "Today, Mon 14 Dec, noon",
    "note": "£95,000 to £120,000. Adjacent role.",
    "sector": "Sport"
   },
@@ -331,6 +310,12 @@
   }
  ],
  "recently_closed": [
+  {
+   "label": "Director, public affairs (employer not identified)",
+   "date": "Closed 13 Dec, midnight",
+   "note": "£69,704 to £96,798 plus car allowance, hybrid London. Only ever seen as an Indeed snippet.",
+   "sector": "Other sectors"
+  },
   {
    "label": "Communications Lead (Grade 6), DHSC",
    "date": "Closed 10 Dec, 23:55",
@@ -449,23 +434,23 @@
  "checked": [
   {
    "label": "Sport",
-   "note": "Behind Sport 7 Dec and 30 Nov round-ups (copies captured 12 and 13 Dec) read in full: no senior London comms roles (West Ham Senior Social Media Manager pays £46,000 to £50,000; DAZN Head of CRM is CRM rather than comms; FA Senior Creative Producer closes today below head level). Sporting Jobs: comms head roles listed are outside London (British & Irish Lions UK or Ireland, World Athletics Monaco, regional clubs). Global Sports Jobs London page redirected and was not read."
+   "note": "Behind Sport 7 Dec and 30 Nov round-ups (copies captured 13 Dec) read in full; the 14 Dec round-up was not yet indexed. No new senior London comms roles: West Ham Senior Social Media Manager pays £46,000 to £50,000, DAZN Head of CRM is CRM rather than comms, FA Senior Creative Producer closed 13 Dec."
   },
   {
    "label": "Government",
-   "note": "civiljobs.co.uk London page (copy captured 01:48 UTC on 13 Dec, 289 vacancies) and Cabinet Office page (checked 12 Dec). All eight Government roles from the last run are still listed; no new senior comms roles. FCDO Director General Political and DSIT Director GOV.UK and Publishing left out as not communications roles. SEO and HEO comms and engagement roles pay under £46,000."
+   "note": "civiljobs.co.uk London page (copy captured 02:01 UTC on 14 Dec, 288 vacancies, about 60% read line by line) and Cabinet Office page (13 Dec copy). MoD Director Communications, Cabinet Office Head of Civil Service Communications, MHCLG Director General and DWP Social Media Marketing Lead are all still listed. No new senior comms roles. MoD Deputy Director Communications and Engagement, Security (JobsGoPublic) closed in April."
   },
   {
    "label": "Other sectors",
-   "note": "CharityJob communication director, head of media and communications, and head of communications and campaigns listings: Sense is still the only London director role; Amna, Oak National Academy and Health Data Research UK are remote-only. Hanson Search's London charity Head of Communications (6-month FTC, up to £70,000) says applications are closed."
+   "note": "CharityJob director and head of communications listings (13 Dec copies): Sense is still the only London director role. Health Data Research UK, Oak National Academy and Amna are remote-only. The Children's Society Executive Director of Marketing and Income Generation (£100,000, EC1) was left out as a fundraising-led role closing about now."
   },
   {
    "label": "Left out",
-   "note": "Roles under the £65,000 floor or below senior level: Electoral Commission Media Relations Manager, Cabinet Office Senior Communications Manager, UKHSA Senior Communications and Engagement Officer, The Brilliant Club Policy and Public Affairs Lead, plus remote-only and non-London roles."
+   "note": "Roles under the £65,000 floor or below senior level: Institute of Conservation Head of Membership and Communications (£51,000), Electoral Commission Media Relations Manager, Cabinet Office Senior Communications Manager, The Brilliant Club Policy and Public Affairs Lead, plus remote-only and non-London roles."
   },
   {
    "label": "Could not open",
-   "note": "Global Sports Jobs (redirect), UK Sport jobs board, PRWeek Jobs, Built In London, Glassdoor and Indeed were not reopened this run. Roles that could not be rechecked keep their earlier status and say so in their note."
+   "note": "This run could not reopen individual postings on CharityJob, Jobs In Football, Behind Sport links or civiljobs detail pages, and PRWeek Jobs, Inclusive Jobs and Glassdoor failed. Roles that could not be rechecked keep their earlier status and say so in their note."
   },
   {
    "label": "Caveat",
