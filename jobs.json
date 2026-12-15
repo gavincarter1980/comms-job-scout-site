@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T06:54:04Z",
- "headline": "19 London roles listed (10 confirmed live, 9 unconfirmed). New today: DBT Deputy Director, Exports Engagement and Events (£86,000+, adjacent). UKHSA Risk Communications closes tomorrow; MoD Director Communications (£150,000+, closes 8 Jan) remains the standout.",
+ "updated": "2026-12-15T13:05:00Z",
+ "headline": "21 London roles listed (11 confirmed live, 10 unconfirmed). New today: Centre for British Progress Head of Communications (up to £75,000, closes 4 Jan) and Surrey CCC Head of Marketing (adjacent, closes 21 Dec). UKHSA Risk Communications closes tomorrow; MoD Director Communications (£150,000+, closes 8 Jan) remains the standout.",
  "roles": [
   {
    "sector": "Sport",
@@ -16,6 +16,21 @@
    "link_label": "View on Jobs In Football",
    "note": "Unconfirmed. The Jobs In Football copy (rechecked 14 Dec, age unknown) shows no posting or closing date and no closed notice; it reports to the Fan and Community Relations Director. Check Brentford's careers page before applying.",
    "first_seen": "2026-12-12T06:54:27Z"
+  },
+  {
+   "sector": "Sport",
+   "status": "unconfirmed",
+   "title": "Head of Marketing",
+   "employer": "Surrey County Cricket Club",
+   "location": "London (Kia Oval), on-site",
+   "brief": "Leads the club's marketing at head level. Adjacent role: marketing rather than communications, so expect a ticketing, membership and brand focus.",
+   "salary": "Not stated",
+   "closes": "21 Dec 2026",
+   "closes_on": "2026-12-21",
+   "link": "https://behindsport.com/SCC-HeadOfMarketing",
+   "link_label": "View posting (via Behind Sport)",
+   "note": "Listed in Behind Sport's 14 Dec round-up with a 21 Dec closing date. The link forwards to the club's applicant-tracking page, which could not be opened this run, so check the salary and closing date there.",
+   "first_seen": "2026-12-15T13:05:00Z"
   },
   {
    "sector": "Government",
@@ -184,6 +199,21 @@
   },
   {
    "sector": "Other sectors",
+   "status": "live",
+   "title": "Head of Communications",
+   "employer": "Centre for British Progress",
+   "location": "80 Strand, London (four days a week in the office)",
+   "brief": "Runs communications for a policy think tank: media, campaigns and the organisation's public profile, at head level.",
+   "salary": "£55,000 to £75,000 depending on experience",
+   "closes": "6pm, Mon 4 Jan 2027",
+   "closes_on": "2027-01-04",
+   "link": "https://www.publicaffairsnetworking.com/vacancy/head-of-communications-261-26-pubaffairs",
+   "link_label": "View advert copy (PubAffairs)",
+   "note": "PubAffairs advert (copy from 15 Dec) shows it open, ref 261/26/PubAffairs. Top of band clears £65,000; the bottom does not, so check where you would land.",
+   "first_seen": "2026-12-15T13:05:00Z"
+  },
+  {
+   "sector": "Other sectors",
    "status": "unconfirmed",
    "title": "Director of Public Affairs",
    "employer": "Corporate office, central London (recruiter: Brook Street)",
@@ -301,9 +331,21 @@
    "date": "Wed 16 Dec",
    "note": "£62,430 to £72,825",
    "sector": "Government"
+  },
+  {
+   "label": "Head of Marketing, Surrey County Cricket Club",
+   "date": "Mon 21 Dec",
+   "note": "Salary not stated. Adjacent role (marketing).",
+   "sector": "Sport"
   }
  ],
  "recently_closed": [
+  {
+   "label": "Executive Director of Marketing and Income Generation, The Children's Society",
+   "date": "Closed 14 Dec, 9am",
+   "note": "£100,000, hybrid, London EC1Y. Adjacent role (marketing and income). The CharityJob record shows 15 Dec 00:00 but the advert says 14 Dec; both have passed.",
+   "sector": "Other sectors"
+  },
   {
    "label": "Director of Fan Engagement, ParalympicsGB",
    "date": "Closed noon, Mon 14 Dec",
@@ -434,23 +476,23 @@
  "checked": [
   {
    "label": "Sport",
-   "note": "Behind Sport's 14 Dec round-up was found but could not be opened; 7 Dec round-up read last run. Sporting Jobs read: British & Irish Lions Head of Communications is UK or Ireland hybrid with no London base named, and a North East club Head of Media & Communications is outside London, so both left out. London roles there are commercial, not comms. Brentford Head of Fan Engagement not rechecked this run."
+   "note": "Behind Sport's 14 Dec round-up read (copy from 15 Dec). London senior match: Surrey CCC Head of Marketing (adjacent). Also London but below level or floor: West Ham Senior Social Media Manager (£46,000 to £50,000), Formula E Social Media Manager (£40,000 to £46,000), Ten Toes YouTube Channel Manager, Arsenal Culture Marketing Executive. DAZN Head of CRM left out as CRM rather than comms. Brentford Head of Fan Engagement page shows no dates, so stays unconfirmed. A 'Head of Communications and Audiences, London' lead on a club jobs widget could not be opened; employer unknown."
   },
   {
    "label": "Government",
-   "note": "civiljobs.co.uk London page (copy captured 02:18 UTC on 15 Dec, 292 vacancies) read. All eight Government roles listed earlier are still on it. One new senior role: DBT Deputy Director, Exports Engagement and Events (adjacent). Other new comms-type roles were below Grade 7 (e.g. DSIT AI Security Institute Parliamentary Officer, SEO)."
+   "note": "civiljobs.co.uk London page is still the 02:18 UTC copy from 15 Dec (292 vacancies), so nothing newer was available. Re-read this run: MHCLG, MoD, DBT, DWP and DSIT roles confirmed still on it; the Cabinet Office, UKHSA and Defra roles sit in a part of the page that was only partly readable this time but were on the same copy last run, so they keep their status. No new senior comms roles."
   },
   {
    "label": "Other sectors",
-   "note": "CharityJob director and head of communications listings (13 and 15 Dec copies): Sense is still the only London director role at £65,000+. Oak National Academy, Health Data Research UK and Amna are remote-only. Hanson Search's charity Head of Communications (up to £70,000, 6-month FTC) closed in the summer."
+   "note": "CharityJob director of marketing and communications listing (14 Dec copy): Sense is still the only open London director role at £65,000+; The Children's Society's Executive Director of Marketing and Income Generation has closed. PubAffairs: new Centre for British Progress Head of Communications (open to 4 Jan). The FDF Head of Corporate Affairs advert that surfaced in search is from 2018 and closed."
   },
   {
    "label": "Left out",
-   "note": "Roles under the £65,000 floor or below senior level: Institute of Conservation Head of Membership and Communications (£51,000), Cabinet Office Senior Communications Manager (SEO), UKHSA, CPS, DBT and Defra SEO comms and engagement roles, Electoral Commission Media Relations Manager (£52,420), NS&I Social Media Manager, plus remote-only and non-London roles."
+   "note": "Below the £65,000 floor or below senior level: the sport social media roles above, Cabinet Office Senior Communications Manager (SEO, £45,292+), DSIT AI Security Institute Parliamentary Officer (SEO), DBT External Engagement Manager and Senior Strategic Engagement Advisor (SEO), The Brilliant Club Policy and Public Affairs Lead (about £40,000)."
   },
   {
    "label": "Could not open",
-   "note": "This run could not open Behind Sport's 14 Dec round-up or the jobstore copy of amicable's advert. PRWeek Jobs, Glassdoor, Indeed, Built In and Jobs In Football copies were not rechecked; those roles keep their earlier status and say so in their note."
+   "note": "This run could not open the Surrey CCC applicant page, the Sense posting itself, the jobstore copy of amicable's advert, a Forces Families 'Head of Public Affairs, London' listing, or the Col U Fans 'Head of Communications and Audiences, London' listing. PRWeek Jobs, Glassdoor, Indeed and Built In copies were not rechecked; those roles keep their earlier status."
   },
   {
    "label": "Caveat",
