@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T07:10:00Z",
- "headline": "21 London roles listed (12 confirmed live, 9 unconfirmed). New today: Springer Nature Head of Public Affairs (UK & EU), closes 14 Jan. UKHSA Risk Communications closes tonight; MoD Director Communications (£150,000+, closes 8 Jan) remains the standout.",
+ "updated": "2026-12-16T13:05:00Z",
+ "headline": "22 London roles listed (12 confirmed live, 10 unconfirmed). New this afternoon: Nike Senior Director, UK Communications (unconfirmed, check Nike's careers site). UKHSA Risk Communications closes tonight; MoD Director Communications (£150,000+, closes 8 Jan) remains the standout.",
  "roles": [
   {
    "sector": "Sport",
@@ -88,7 +88,7 @@
    "closes": "About 23 Dec (from a board countdown)",
    "link": "https://civiljobs.co.uk/jobs/head-of-civil-service-communications-ref-494337/",
    "link_label": "View advert copy",
-   "note": "Still listed on civiljobs.co.uk's London page (copy retrieved 04:34 UTC on 16 Dec), with about 9 days to go. Civil Service Jobs code 2024591. Needs SC clearance. Check the official advert for the exact closing date.",
+   "note": "Listed on civiljobs.co.uk's London page in the 04:34 UTC copy of 16 Dec, with about 9 days to go (a second read at midday could not reach that part of the page). Civil Service Jobs code 2024591. Needs SC clearance. Check the official advert for the exact closing date.",
    "first_seen": "2026-12-10T13:00:00Z",
    "closes_on": "2026-12-23"
   },
@@ -103,7 +103,7 @@
    "closes": "Wed 16 Dec, 23:55 (today)",
    "link": "https://civiljobs.co.uk/jobs/risk-communications-and-community-engagement-specialist-ref-493426/",
    "link_label": "View advert copy",
-   "note": "Still listed on civiljobs.co.uk's London page (copy retrieved 04:34 UTC on 16 Dec) with about 1 day to go. Closes 23:55 tonight (16 Dec), so apply today. UKHSA also has a separate reserve-cadre version of this role (listed below).",
+   "note": "Still listed on civiljobs.co.uk's London page (copy retrieved 04:34 UTC on 16 Dec) with about 1 day to go. Closes 23:55 tonight (16 Dec), so apply today. UKHSA also has a separate reserve-cadre version of this role (listed above).",
    "first_seen": "2026-12-10T13:00:00Z",
    "closes_on": "2026-12-16"
   },
@@ -196,6 +196,21 @@
    "link_label": "View on CharityJob",
    "note": "Full advert on CharityJob: posted 10 Dec, closes 23:30 on 9 Jan 2027, marked Actively Interviewing, job ref 333036CJE. Still in CharityJob's director listing (copy captured 13 Dec).",
    "first_seen": "2026-12-11T12:47:57Z"
+  },
+  {
+   "sector": "Other sectors",
+   "status": "unconfirmed",
+   "title": "Senior Director, UK Communications",
+   "employer": "Nike",
+   "location": "London (Nike's London office)",
+   "brief": "Senior director leading Nike's UK communications and media relations team, covering comms strategy, issues management, executive engagement and football and sport, reporting to the VP Communications, EMEA.",
+   "salary": "Not stated",
+   "closes": "2 Feb (year not shown; probably 2027)",
+   "closes_on": null,
+   "link": "https://themuse.com/jobs/nikeinc/senior-director-uk-communications",
+   "link_label": "View advert copy (The Muse)",
+   "note": "New lead. Found on a stored copy of unknown date on The Muse (Nike job ID R-49587); it gives a 2 February closing date without a year and no posting date, so it could be an old advert. Check Nike's careers site for R-49587 before applying. Relocation support mentioned.",
+   "first_seen": "2026-12-16T13:05:00Z"
   },
   {
    "sector": "Other sectors",
@@ -482,15 +497,15 @@
  "checked": [
   {
    "label": "Sport",
-   "note": "Behind Sport's 14 Dec round-up re-read (copy from 15 Dec); no newer round-up yet. Only London senior match is still Surrey CCC Head of Marketing (adjacent). Below level or floor: West Ham Senior Social Media Manager (£46,000 to £50,000), Formula E Social Media Manager, Arsenal Culture Marketing Executive, Ten Toes YouTube Channel Manager. DAZN Head of CRM left out as CRM. London City Lionesses Communications Manager is closed. Brentford fan engagement page could not be reopened."
+   "note": "Behind Sport's 14 Dec round-up re-read (copy from 11:40 UTC on 16 Dec); no newer round-up yet. Only London senior match is still Surrey CCC Head of Marketing (adjacent). Below level or floor: West Ham Senior Social Media Manager (£46,000 to £50,000), Formula E Social Media Manager, Callaway Golf Senior PR & Events Executive. DAZN Head of CRM left out as CRM. Hanover's new Account Director, Sport (London, salary not stated) left out as agency account level rather than head or director. Brentford's Jobs In Football page reopened but shows no dates or status."
   },
   {
    "label": "Government",
-   "note": "civiljobs.co.uk London page (copy retrieved 04:34 UTC on 16 Dec, 288 vacancies) read in full. All nine listed government roles still on it. No new senior comms roles; DSIT Investment and Engagement Lead (Grade 7, £58,275+) left out as investment-led and below the floor."
+   "note": "civiljobs.co.uk London page re-read (still the 04:34 UTC copy of 16 Dec, 288 vacancies, data last checked 15 Dec). Eight of the nine listed government roles seen again; the Cabinet Office role sits in a part of the page that could not be re-read, so it keeps its earlier status. No new senior comms roles. GLA Events & Communications Manager (Urban20, £58,217) and GLA Principal Policy and Comms Officer (£58,217, closed 13 Dec) left out as below the floor."
   },
   {
    "label": "Other sectors",
-   "note": "CharityJob director of communications listing (15 Dec copy): Sense is still the only London director role at £65,000+; HDRUK and Lifescape director roles are remote, not London. New: Springer Nature Head of Public Affairs (UK & EU) on Evenbreak, closes 14 Jan."
+   "note": "CharityJob director of communications listing (copy from 11:40 UTC on 16 Dec): Sense is still the only London director role at £65,000+. Amna Director of Fundraising and Communications (remote, from £60,000), Lifescape and HDRUK director roles are remote, not London. New lead: Nike Senior Director, UK Communications (London, unconfirmed)."
   },
   {
    "label": "Left out",
