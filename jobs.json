@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T06:54:18Z",
- "headline": "22 London roles listed (13 confirmed live, 9 unconfirmed). New today: DWP Director of Communications (£150,000+, about 23 Jan) and Imperial College Union Director of Marketing and Communications (£71,793 to £82,031, 15 Jan). Nike's UK comms role has been moved to recently closed as a stale advert.",
+ "updated": "2026-12-17T12:54:22Z",
+ "headline": "22 London roles listed (13 confirmed live, 9 unconfirmed). Nothing new since this morning's run; the standouts are still DWP Director of Communications (£150,000+, about 23 Jan) and MOD Director Communications (£150,000+, about 8 Jan). Cabinet Office Head of Civil Service Communications and Surrey CCC Head of Marketing close within a week.",
  "roles": [
   {
    "sector": "Sport",
@@ -103,7 +103,7 @@
    "closes": "About 23 Dec (from a board countdown)",
    "link": "https://civiljobs.co.uk/jobs/head-of-civil-service-communications-ref-494337/",
    "link_label": "View advert copy",
-   "note": "Listed on civiljobs.co.uk's London page in the 04:34 UTC copy of 16 Dec, with about 9 days to go (a second read at midday could not reach that part of the page). Civil Service Jobs code 2024591. Needs SC clearance. Check the official advert for the exact closing date. Seen again on civiljobs.co.uk's London page on 17 Dec with 7 days to run.",
+   "note": "Listed on civiljobs.co.uk's London page in the 04:34 UTC copy of 16 Dec, with about 9 days to go (a second read at midday could not reach that part of the page). Civil Service Jobs code 2024591. Needs SC clearance. Check the official advert for the exact closing date. Seen again on civiljobs.co.uk's London page on 17 Dec with 7 days to run. civiljobs showed \"7 days\" left on both the 16 and 17 Dec copies, so the countdown may be stale; check Civil Service Jobs.",
    "first_seen": "2026-12-10T13:00:00Z",
    "closes_on": "2026-12-23"
   },
@@ -205,11 +205,11 @@
    "location": "South Kensington, London (hybrid)",
    "brief": "Leads the students' union's marketing and communications team at director level, covering brand, campaigns and member communications.",
    "salary": "£71,793 to £82,031",
-   "closes": "15 Jan 2027 (the advert text also says 18 Jan, 9am)",
+   "closes": "15 Jan 2027 (CharityJob); the advert text says 18 Jan 2027, 9am",
    "closes_on": "2027-01-15",
    "link": "https://www.charityjob.co.uk/jobs/imperial-college-union/director-of-marketing-and-communications/1094126",
    "link_label": "View posting (CharityJob)",
-   "note": "Posted 16 Dec on CharityJob (copy from 16:17 UTC, 16 Dec). The listing and the advert disagree on the closing date (15 Jan 23:30 vs 18 Jan 9am); check Imperial College Union's own page and work to the earlier one.",
+   "note": "Posted 16 Dec on CharityJob (copy from 16:17 UTC, 16 Dec). The listing and the advert disagree on the closing date (15 Jan 23:30 vs 18 Jan 9am); check Imperial College Union's own page and work to the earlier one. Closing dates disagree: CharityJob lists 15 Jan 2027, the advert text says 18 Jan 2027. Check the employer page.",
    "first_seen": "2026-12-17T06:54:18Z"
   },
   {
@@ -503,23 +503,23 @@
  "checked": [
   {
    "label": "Sport",
-   "note": "Behind Sport's 14 Dec round-up re-read (copy from 11:40 UTC on 16 Dec); the next round-up is due Monday 21 Dec. Only London senior match is still Surrey CCC Head of Marketing (adjacent). West Ham Senior Social Media Manager (£46,000 to £50,000) below the floor; DAZN Head of CRM left out as CRM; Warwickshire CCC Marketing Director is in Birmingham. Surrey, Brentford and Bulk pages could not be opened this run, so those roles keep their earlier status."
+   "note": "Behind Sport's 14 Dec round-up re-read (copy from 11:43 UTC, 17 Dec); next round-up due Monday 21 Dec. Only London senior match is still Surrey CCC Head of Marketing (adjacent). DAZN Head of CRM left out as CRM; West Ham Senior Social Media Manager and Formula E roles below the floor. UK Sport jobs search: page 1 of 4 read (36 results), no London senior comms role; pages 2 to 4 could not be opened. Brentford's Jobs In Football copy still shows the role (£65,000) but no posting or closing date. ParalympicsGB Director of Fan Engagement confirmed closed 14 Dec. Glassdoor sport list: no London senior comms role at £65,000 or more."
   },
   {
    "label": "Government",
-   "note": "civiljobs.co.uk London page read (copy from 04:35 UTC, 17 Dec, 308 vacancies, 126 new in 7 days). All seven remaining government roles seen again. New: DWP Director of Communications. UKHSA Risk Communications Specialist closed 16 Dec. Borderline and left out: DSIT Director GOV.UK and Publishing and Director GOV.UK Products and Services (digital rather than comms, close in 5 days), FCDO Director General Political, Independent Football Regulator Director of Strategy, FCDO and DSIT Grade 7 engagement roles under £60,000."
+   "note": "civiljobs.co.uk London page read (copy from 04:35 UTC, 17 Dec, 308 vacancies) and Cabinet Office page (copy from 16 Dec). All ten government roles still listed; nothing new at senior comms level. MOD Deputy Director Communications and Engagement, Security (jobsgopublic) left out: its copy gives an April 2026 closing date, so it looks stale. Home Office Director of Strategic Services and Transformation left out as not a comms role."
   },
   {
    "label": "Other sectors",
-   "note": "CharityJob director of communications lists (copies from 14 and 16 Dec): new Imperial College Union director role; Sense still listed. Lifescape, Amna and HDRUK director roles are remote, Durrell is Jersey or Bath, Terrence Higgins Trust Head of Marketing (to £62,457) below the floor. Nike Senior Director, UK Communications rechecked and found stale."
+   "note": "CharityJob director of communications lists (13 results) and London marketing-and-comms list (6 results) re-read: Imperial College Union and Sense still listed. Amna, Lifescape and Health Data Research UK director roles are remote; Environmental Law Foundation director role closed 1 Nov. FDF Head of Corporate Affairs (£65,000) left out: the only copy found gives a 12 October closing date."
   },
   {
    "label": "Left out",
-   "note": "Below the £65,000 floor or below senior level: West Ham and Formula E social media roles, UKHSA Senior Communications and Engagement Officer, CPS Senior Strategic Communications Advisor, Electoral Commission Media Relations Manager, DfT Communications Planning Officer, DBT and Defra SEO engagement roles, Terrence Higgins Trust Head of Marketing."
+   "note": "Below the £65,000 floor or below senior level: West Ham and Formula E social media roles, Formula E Senior Motorsport Communications Manager (£42k to £61k estimate), UK Sport Communications Officer, Terrence Higgins Trust Head of Marketing, Brilliant Club Policy and Public Affairs Lead, Environmental Law Foundation director role."
   },
   {
    "label": "Could not open",
-   "note": "This run could not open the individual Surrey CCC, Brentford (Jobs In Football), Bulk, Evenbreak (Springer Nature), Public Affairs Networking (Centre for British Progress), Sense and Cabinet Office advert pages, or Nike's own careers page. PRWeek Jobs, Glassdoor, Indeed and Built In copies were not rechecked; those roles keep their earlier status."
+   "note": "UK Sport search pages 2 to 4, the Barclays UK Regional Head of Corporate Affairs listing on ZipRecruiter, civiljobs ref 479642, and SimplyHired search. Individual adverts for Surrey CCC, Bulk, Springer Nature, Centre for British Progress, Gilead and the PRWeek/Indeed/Glassdoor unconfirmed roles were not rechecked this run; those roles keep their earlier status."
   },
   {
    "label": "Caveat",
