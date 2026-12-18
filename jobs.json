@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T06:56:45Z",
- "headline": "23 London roles listed (13 confirmed live, 10 unconfirmed). New this run: Trainline Head of UK Government Relations & Public Policy (£100,000 to £120,000, fixed term, unconfirmed). The standouts are still DWP Director of Communications (£150,000+, closes 22 Jan) and MOD Director Communications (£150,000+, about 8 Jan). Surrey CCC Head of Marketing (21 Dec) and Cabinet Office Head of Civil Service Communications (about 23 Dec) close within a week.",
+ "updated": "2026-12-18T12:54:19Z",
+ "headline": "27 London roles listed (13 confirmed live, 14 unconfirmed). New this run: Cabinet Office Deputy Head of Civil Service Communication (£62,988 to £68,558), two Imperial War Museums head roles (Integrated Communications; Brand Studio) and JPMorganChase Executive Director, Head of International Impact Communications, all unconfirmed. The standouts are still DWP Director of Communications (£150,000+, closes 22 Jan) and MOD Director Communications (£150,000+, about 8 Jan). Surrey CCC Head of Marketing (21 Dec) and Cabinet Office Head of Civil Service Communications (about 23 Dec) close within a week.",
  "roles": [
   {
    "sector": "Sport",
@@ -99,11 +99,11 @@
    "employer": "Cabinet Office",
    "location": "70 Whitehall, London (also Glasgow, Manchester, York; hybrid)",
    "brief": "Grade 6 role running Civil Service-wide staff channels and coordinating the network of heads of internal communications.",
-   "salary": "£71,734 to £83,355",
+   "salary": "£71,734 to £83,355 (London £76,454 to £83,355)",
    "closes": "About 23 Dec (from a board countdown)",
    "link": "https://civiljobs.co.uk/jobs/head-of-civil-service-communications-ref-494337/",
    "link_label": "View advert copy",
-   "note": "Listed on civiljobs.co.uk's London page in the 04:34 UTC copy of 16 Dec, with about 9 days to go (a second read at midday could not reach that part of the page). Civil Service Jobs code 2024591. Needs SC clearance. Check the official advert for the exact closing date. Seen again on civiljobs.co.uk's London page on 17 Dec with 7 days to run. civiljobs showed \"7 days\" left on both the 16 and 17 Dec copies, so the countdown may be stale; check Civil Service Jobs.",
+   "note": "Civil Service Jobs code 2024591 (Indeed copy of 10 Dec shows reference 494337 and a London band of £76,454 to £83,355). civiljobs.co.uk last showed about 9 days to go on 16 Dec, so expect it to close around 23 Dec. Needs SC clearance. Check the official advert for the exact closing date.",
    "first_seen": "2026-12-10T13:00:00Z",
    "closes_on": "2026-12-23"
   },
@@ -183,6 +183,21 @@
    "closes_on": null
   },
   {
+   "sector": "Government",
+   "status": "unconfirmed",
+   "title": "Deputy Head of Civil Service Communication",
+   "employer": "Cabinet Office",
+   "location": "London (70 Whitehall), on-site",
+   "brief": "Deputy to the Head of Civil Service Communications in the Cabinet Office comms team, working on messaging to and about the Civil Service. Senior manager level, one step below the Head of role also listed here.",
+   "salary": "£62,988 to £68,558",
+   "closes": "Not stated (copy said under 2 weeks to go)",
+   "closes_on": null,
+   "link": "https://www.jobsgopublic.com/job/deputy-head-civil-service-communication-45483",
+   "link_label": "View advert copy (Jobs Go Public)",
+   "note": "Unconfirmed. Jobs Go Public copy (capture date unknown) shows it open with 'less than 2 weeks' left, but gives no closing date or reference. Needs SC clearance. Top of the band clears £65,000. Search Civil Service Jobs for the advert and closing date.",
+   "first_seen": "2026-12-18T12:54:19Z"
+  },
+  {
    "sector": "Other sectors",
    "status": "live",
    "title": "Director of Fundraising, Marketing and Communications",
@@ -194,7 +209,7 @@
    "closes_on": "2027-01-09",
    "link": "https://www.charityjob.co.uk/jobs/sense/director-of-fundraising-marketing-and-communications/1093474",
    "link_label": "View on CharityJob",
-   "note": "Full advert on CharityJob: posted 10 Dec, closes 23:30 on 9 Jan 2027, marked Actively Interviewing, job ref 333036CJE. Still in CharityJob's director listing (copy captured 13 Dec).",
+   "note": "Full advert on CharityJob: posted 10 Dec, closes 23:30 on 9 Jan 2027, marked Actively Interviewing, job ref 333036CJE. Still in CharityJob's director listing (copy captured 12:10 UTC, 17 Dec).",
    "first_seen": "2026-12-11T12:47:57Z"
   },
   {
@@ -209,7 +224,7 @@
    "closes_on": "2027-01-15",
    "link": "https://www.charityjob.co.uk/jobs/imperial-college-union/director-of-marketing-and-communications/1094126",
    "link_label": "View posting (CharityJob)",
-   "note": "Posted 16 Dec on CharityJob; still listed on the 17 Dec copy. The listing (15 Jan, 23:30) and the advert text (18 Jan, 9am) disagree on the closing date; check Imperial College Union's own page and work to the earlier one. Applications go through the employer's site.",
+   "note": "Posted 16 Dec on CharityJob; still in CharityJob's director listing (copy captured 12:10 UTC, 17 Dec). The listing (15 Jan, 23:30) and the advert text (18 Jan, 9am) disagree on the closing date; check Imperial College Union's own page and work to the earlier one.",
    "first_seen": "2026-12-17T06:54:18Z"
   },
   {
@@ -226,6 +241,21 @@
    "link_label": "View advert copy (PubAffairs)",
    "note": "PubAffairs advert (copy from 15 Dec) shows it open, ref 261/26/PubAffairs. Top of band clears £65,000; the bottom does not, so check where you would land.",
    "first_seen": "2026-12-15T13:05:00Z"
+  },
+  {
+   "sector": "Other sectors",
+   "status": "live",
+   "title": "Head of Public Affairs (UK & EU)",
+   "employer": "Springer Nature",
+   "location": "London (hybrid)",
+   "brief": "Head-level role leading the publisher's public affairs and policy engagement across the UK and EU.",
+   "salary": "Not stated (advertised as competitive)",
+   "closes": "14 Jan 2027",
+   "closes_on": "2027-01-14",
+   "link": "https://www.evenbreak.com/job/1568781/head-of-public-affairs-uk-and-eu-/?TrackID=10",
+   "link_label": "View advert copy (Evenbreak)",
+   "note": "New. Evenbreak advert published 15 Dec, closes 14 Jan 2027, apply link active (read 16 Dec). No salary published. Check Springer Nature's careers site for the original posting and pay.",
+   "first_seen": "2026-12-16T07:10:00Z"
   },
   {
    "sector": "Other sectors",
@@ -319,21 +349,6 @@
   },
   {
    "sector": "Other sectors",
-   "status": "live",
-   "title": "Head of Public Affairs (UK & EU)",
-   "employer": "Springer Nature",
-   "location": "London (hybrid)",
-   "brief": "Head-level role leading the publisher's public affairs and policy engagement across the UK and EU.",
-   "salary": "Not stated (advertised as competitive)",
-   "closes": "14 Jan 2027",
-   "closes_on": "2027-01-14",
-   "link": "https://www.evenbreak.com/job/1568781/head-of-public-affairs-uk-and-eu-/?TrackID=10",
-   "link_label": "View advert copy (Evenbreak)",
-   "note": "New. Evenbreak advert published 15 Dec, closes 14 Jan 2027, apply link active (read 16 Dec). No salary published. Check Springer Nature's careers site for the original posting and pay.",
-   "first_seen": "2026-12-16T07:10:00Z"
-  },
-  {
-   "sector": "Other sectors",
    "status": "unconfirmed",
    "title": "Head of UK Government Relations & Public Policy (fixed term)",
    "employer": "Trainline",
@@ -346,6 +361,51 @@
    "link_label": "View posting (Trainline careers)",
    "note": "Unconfirmed. Trainline's own SmartRecruiters page shows the role with no closed notice but no posting or closing date (undated stored copy); Glassdoor showed it as about 13 days old. Check it is still open on Trainline's careers page before applying.",
    "first_seen": "2026-12-18T06:56:45Z"
+  },
+  {
+   "sector": "Other sectors",
+   "status": "unconfirmed",
+   "title": "Head of Integrated Communications",
+   "employer": "Imperial War Museums",
+   "location": "London",
+   "brief": "Heads integrated communications (press, digital and campaign communications) for the national museum group.",
+   "salary": "£55,000 to £65,000 (employer provided, per Glassdoor)",
+   "closes": "Not stated",
+   "closes_on": null,
+   "link": "https://www.glassdoor.co.uk/job-listing/head-of-integrated-communications-imperial-war-museums-JV_IC2671300_KO0,33_KE34,54.htm?jl=1010356198795",
+   "link_label": "View on Glassdoor",
+   "note": "Unconfirmed. Glassdoor showed it as 24 hours old in a copy read 18 Dec; not yet found on IWM's own careers page. Top of the band only just reaches £65,000. Check IWM's careers site for the closing date and which London site it is based at.",
+   "first_seen": "2026-12-18T12:54:19Z"
+  },
+  {
+   "sector": "Other sectors",
+   "status": "unconfirmed",
+   "title": "Head of Brand Studio",
+   "employer": "Imperial War Museums",
+   "location": "London",
+   "brief": "Leads IWM's in-house brand and creative studio. Adjacent role: brand and creative rather than communications.",
+   "salary": "£60,000 to £75,000 (employer provided, per Glassdoor)",
+   "closes": "Not stated",
+   "closes_on": null,
+   "link": "https://www.glassdoor.co.uk/job-listing/head-of-brand-studio-imperial-war-museums-JV_IC2671300_KO0,20_KE21,41.htm?jl=1010356198778",
+   "link_label": "View on Glassdoor",
+   "note": "Unconfirmed. Glassdoor showed it as 24 hours old in a copy read 18 Dec; not yet found on IWM's own careers page. Check IWM's careers site for the closing date.",
+   "first_seen": "2026-12-18T12:54:19Z"
+  },
+  {
+   "sector": "Other sectors",
+   "status": "unconfirmed",
+   "title": "Executive Director, Head of International Impact Communications",
+   "employer": "JPMorganChase",
+   "location": "London",
+   "brief": "Executive Director leading communications for the bank's international impact (philanthropy and community investment) work within its Firmwide Impact Marketing & Communications team.",
+   "salary": "Not stated",
+   "closes": "Not stated",
+   "closes_on": null,
+   "link": "https://builtinlondon.uk/job/executive-director-head-international-impact-communications-firmwide-impact-marketing-communications-fimc/13066561",
+   "link_label": "View on Built In London",
+   "note": "Unconfirmed. Glassdoor showed it as 8 days old (copy read 18 Dec); Built In London also lists it. No salary or closing date published. Check JPMorganChase's careers site before applying.",
+   "first_seen": "2026-12-18T12:54:19Z"
   }
  ],
  "empty_notes": {},
@@ -518,23 +578,23 @@
  "checked": [
   {
    "label": "Sport",
-   "note": "Searched sport comms and fan engagement roles in London; no new London senior role found. Next Behind Sport round-up due Monday 21 Dec. Leyton Orient Head of Marketing (Fan Growth & Brand Strategy) seen only on an aggregator copy from late October with an estimated salary, so left out. Club L London brand roles are in Manchester, so out of scope. The Brentford and Surrey CCC adverts could not be reopened this run and keep their earlier status."
+   "note": "UK Sport jobs board searched for communications (page 1 of 5, 10 of 42 results seen; later pages could not be opened): only British Triathlon roles, based in Loughborough and below the floor (Head of Content & Communications, up to £50,000). Latest Behind Sport round-ups re-checked; next due Monday 21 Dec. LW Entertainment Head of Direct to Audience (Covent Garden) has closed. No new London senior sport role found. Brentford and Surrey CCC keep their earlier status."
   },
   {
    "label": "Government",
-   "note": "civiljobs.co.uk main list (copy from 08:12 UTC, 17 Dec, 1,238 vacancies) and Cabinet Office page (copy from 19:21 UTC, 17 Dec) read: all nine Civil Service roles still listed, nothing new at senior comms level. DWP Director of Communications confirmed to close 22 Jan. Southwark Council roles found by search (Head of Campaigns, Head of Communications Media & Publications, Director Communications Engagement and Change, Head of Internal Communications) are all closed on Southwark's own site; a Glassdoor listing for a Southwark Head of Campaigns showed as 24 hours old but could not be matched to an open advert, so it is left out for now."
+   "note": "Searched civiljobs.co.uk and Civil Service comms roles in London. Cabinet Office Deputy Head of Civil Service Communication added (Jobs Go Public copy). Indeed copy of Head of Civil Service Communications re-read (London band £76,454 to £83,355). Glassdoor still shows DWP Director of Communications at £150,000. Southwark Head of Campaigns still appears on Glassdoor as 24 hours old but was closed on Southwark's own site last check, so left out."
   },
   {
    "label": "Other sectors",
-   "note": "CharityJob director of communications (copy 16 Dec, 13 results) and London marketing-and-comms list (copy 17 Dec, 6 results) re-read: Sense and Imperial College Union still listed. Amna, Lifescape and Health Data Research UK director roles are remote. Glassdoor London head of communications and campaigns list read: Trainline Head of UK Government Relations added; HotSaucePresents Head of PR & Communications (30+ days old, no salary) left out."
+   "note": "CharityJob director of communications list (copy 12:10 UTC, 17 Dec, 13 results) re-read: Sense and Imperial College Union still listed; Amna, Lifescape and Health Data Research UK director roles are remote. Glassdoor London head of communications and campaigns list (534 results, first two-thirds read verbatim) read: Imperial War Museums Head of Integrated Communications and Head of Brand Studio and JPMorganChase Head of International Impact Communications added; City St George's Head of Brand and Marketing is internal applicants only; HotSaucePresents Head of PR & Communications (30+ days old, no salary) left out."
   },
   {
    "label": "Left out",
-   "note": "Below the £65,000 floor or below senior level: Terrence Higgins Trust Head of Marketing (£58k to £62k), Brilliant Club Policy and Public Affairs Lead, several Civil Service SEO and HEO comms roles, Revolut Global Head of Social (salary on the board looks wrong)."
+   "note": "Below the £65,000 floor or below senior level: Terrence Higgins Trust Head of Marketing (£58k to £62k), Brilliant Club Policy and Public Affairs Lead, Praxis Interim Head of Community (£52k), JPMorganChase Head of IPB Campaigns (estimate £56k to £59k), British Triathlon roles, several Civil Service SEO and HEO comms roles, Revolut Global Head of Social (salary on the board looks wrong)."
   },
   {
    "label": "Could not open",
-   "note": "Individual civiljobs pages for MOD, MHCLG, DBT and Defra, plus the Brentford, Surrey CCC, Springer Nature, Centre for British Progress, Sense and Imperial adverts, could not be reopened this run; those roles keep their status from the last check. Trainline's Head of Corporate Communications page returned no content."
+   "note": "londonpublic-jobs.co.uk (blocked to automated reading), civiljobs.co.uk individual pages, Forces Families Jobs Head of Public Affairs (London) advert, Glassdoor London government affairs list, and UK Sport search pages 2 to 5. Roles not re-read this run keep their status from the last check."
   },
   {
    "label": "Caveat",
