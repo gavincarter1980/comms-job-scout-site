@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T12:54:22Z",
- "headline": "22 London roles listed (13 confirmed live, 9 unconfirmed). Nothing new since this morning's run; the standouts are still DWP Director of Communications (£150,000+, about 23 Jan) and MOD Director Communications (£150,000+, about 8 Jan). Cabinet Office Head of Civil Service Communications and Surrey CCC Head of Marketing close within a week.",
+ "updated": "2026-12-18T06:56:45Z",
+ "headline": "23 London roles listed (13 confirmed live, 10 unconfirmed). New this run: Trainline Head of UK Government Relations & Public Policy (£100,000 to £120,000, fixed term, unconfirmed). The standouts are still DWP Director of Communications (£150,000+, closes 22 Jan) and MOD Director Communications (£150,000+, about 8 Jan). Surrey CCC Head of Marketing (21 Dec) and Cabinet Office Head of Civil Service Communications (about 23 Dec) close within a week.",
  "roles": [
   {
    "sector": "Sport",
@@ -40,11 +40,11 @@
    "location": "London",
    "brief": "Senior Civil Service director (SCS Pay Band 2) leading DWP's communications function, one of the largest in Whitehall.",
    "salary": "£150,000+",
-   "closes": "About 23 Jan 2027 (board countdown)",
-   "closes_on": "2027-01-23",
+   "closes": "22 Jan 2027",
+   "closes_on": "2027-01-22",
    "link": "https://civiljobs.co.uk/jobs/director-of-communications-ref-496157/",
    "link_label": "View advert copy (civiljobs.co.uk)",
-   "note": "New today on civiljobs.co.uk's London page (copy from 04:35 UTC, 17 Dec), with about 37 days to run. Reference 496157: search it on Civil Service Jobs to apply, and check the exact closing date, locations and any clearance requirement there.",
+   "note": "Reference 496157. The civiljobs.co.uk copy (06:41 UTC, 17 Dec) gives 22 Jan 2027 as the closing date and lists DV security clearance and a permanent contract. Search the reference on Civil Service Jobs to apply. Also listed on Glassdoor at £150,000 (employer provided).",
    "first_seen": "2026-12-17T06:54:18Z"
   },
   {
@@ -209,7 +209,7 @@
    "closes_on": "2027-01-15",
    "link": "https://www.charityjob.co.uk/jobs/imperial-college-union/director-of-marketing-and-communications/1094126",
    "link_label": "View posting (CharityJob)",
-   "note": "Posted 16 Dec on CharityJob (copy from 16:17 UTC, 16 Dec). The listing and the advert disagree on the closing date (15 Jan 23:30 vs 18 Jan 9am); check Imperial College Union's own page and work to the earlier one. Closing dates disagree: CharityJob lists 15 Jan 2027, the advert text says 18 Jan 2027. Check the employer page.",
+   "note": "Posted 16 Dec on CharityJob; still listed on the 17 Dec copy. The listing (15 Jan, 23:30) and the advert text (18 Jan, 9am) disagree on the closing date; check Imperial College Union's own page and work to the earlier one. Applications go through the employer's site.",
    "first_seen": "2026-12-17T06:54:18Z"
   },
   {
@@ -331,6 +331,21 @@
    "link_label": "View advert copy (Evenbreak)",
    "note": "New. Evenbreak advert published 15 Dec, closes 14 Jan 2027, apply link active (read 16 Dec). No salary published. Check Springer Nature's careers site for the original posting and pay.",
    "first_seen": "2026-12-16T07:10:00Z"
+  },
+  {
+   "sector": "Other sectors",
+   "status": "unconfirmed",
+   "title": "Head of UK Government Relations & Public Policy (fixed term)",
+   "employer": "Trainline",
+   "location": "London (office)",
+   "brief": "Head-level public affairs role leading Trainline's UK government relations and policy advocacy during rail reform, including growing the team and advising the business on government engagement. Nine-month maternity-cover contract.",
+   "salary": "£100,000 to £120,000 (employer provided, per Glassdoor)",
+   "closes": "Not stated",
+   "closes_on": null,
+   "link": "https://jobs.smartrecruiters.com/Trainline/744000006708162",
+   "link_label": "View posting (Trainline careers)",
+   "note": "Unconfirmed. Trainline's own SmartRecruiters page shows the role with no closed notice but no posting or closing date (undated stored copy); Glassdoor showed it as about 13 days old. Check it is still open on Trainline's careers page before applying.",
+   "first_seen": "2026-12-18T06:56:45Z"
   }
  ],
  "empty_notes": {},
@@ -503,23 +518,23 @@
  "checked": [
   {
    "label": "Sport",
-   "note": "Behind Sport's 14 Dec round-up re-read (copy from 11:43 UTC, 17 Dec); next round-up due Monday 21 Dec. Only London senior match is still Surrey CCC Head of Marketing (adjacent). DAZN Head of CRM left out as CRM; West Ham Senior Social Media Manager and Formula E roles below the floor. UK Sport jobs search: page 1 of 4 read (36 results), no London senior comms role; pages 2 to 4 could not be opened. Brentford's Jobs In Football copy still shows the role (£65,000) but no posting or closing date. ParalympicsGB Director of Fan Engagement confirmed closed 14 Dec. Glassdoor sport list: no London senior comms role at £65,000 or more."
+   "note": "Searched sport comms and fan engagement roles in London; no new London senior role found. Next Behind Sport round-up due Monday 21 Dec. Leyton Orient Head of Marketing (Fan Growth & Brand Strategy) seen only on an aggregator copy from late October with an estimated salary, so left out. Club L London brand roles are in Manchester, so out of scope. The Brentford and Surrey CCC adverts could not be reopened this run and keep their earlier status."
   },
   {
    "label": "Government",
-   "note": "civiljobs.co.uk London page read (copy from 04:35 UTC, 17 Dec, 308 vacancies) and Cabinet Office page (copy from 16 Dec). All ten government roles still listed; nothing new at senior comms level. MOD Deputy Director Communications and Engagement, Security (jobsgopublic) left out: its copy gives an April 2026 closing date, so it looks stale. Home Office Director of Strategic Services and Transformation left out as not a comms role."
+   "note": "civiljobs.co.uk main list (copy from 08:12 UTC, 17 Dec, 1,238 vacancies) and Cabinet Office page (copy from 19:21 UTC, 17 Dec) read: all nine Civil Service roles still listed, nothing new at senior comms level. DWP Director of Communications confirmed to close 22 Jan. Southwark Council roles found by search (Head of Campaigns, Head of Communications Media & Publications, Director Communications Engagement and Change, Head of Internal Communications) are all closed on Southwark's own site; a Glassdoor listing for a Southwark Head of Campaigns showed as 24 hours old but could not be matched to an open advert, so it is left out for now."
   },
   {
    "label": "Other sectors",
-   "note": "CharityJob director of communications lists (13 results) and London marketing-and-comms list (6 results) re-read: Imperial College Union and Sense still listed. Amna, Lifescape and Health Data Research UK director roles are remote; Environmental Law Foundation director role closed 1 Nov. FDF Head of Corporate Affairs (£65,000) left out: the only copy found gives a 12 October closing date."
+   "note": "CharityJob director of communications (copy 16 Dec, 13 results) and London marketing-and-comms list (copy 17 Dec, 6 results) re-read: Sense and Imperial College Union still listed. Amna, Lifescape and Health Data Research UK director roles are remote. Glassdoor London head of communications and campaigns list read: Trainline Head of UK Government Relations added; HotSaucePresents Head of PR & Communications (30+ days old, no salary) left out."
   },
   {
    "label": "Left out",
-   "note": "Below the £65,000 floor or below senior level: West Ham and Formula E social media roles, Formula E Senior Motorsport Communications Manager (£42k to £61k estimate), UK Sport Communications Officer, Terrence Higgins Trust Head of Marketing, Brilliant Club Policy and Public Affairs Lead, Environmental Law Foundation director role."
+   "note": "Below the £65,000 floor or below senior level: Terrence Higgins Trust Head of Marketing (£58k to £62k), Brilliant Club Policy and Public Affairs Lead, several Civil Service SEO and HEO comms roles, Revolut Global Head of Social (salary on the board looks wrong)."
   },
   {
    "label": "Could not open",
-   "note": "UK Sport search pages 2 to 4, the Barclays UK Regional Head of Corporate Affairs listing on ZipRecruiter, civiljobs ref 479642, and SimplyHired search. Individual adverts for Surrey CCC, Bulk, Springer Nature, Centre for British Progress, Gilead and the PRWeek/Indeed/Glassdoor unconfirmed roles were not rechecked this run; those roles keep their earlier status."
+   "note": "Individual civiljobs pages for MOD, MHCLG, DBT and Defra, plus the Brentford, Surrey CCC, Springer Nature, Centre for British Progress, Sense and Imperial adverts, could not be reopened this run; those roles keep their status from the last check. Trainline's Head of Corporate Communications page returned no content."
   },
   {
    "label": "Caveat",
