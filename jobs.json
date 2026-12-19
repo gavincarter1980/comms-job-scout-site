@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T12:54:19Z",
- "headline": "27 London roles listed (13 confirmed live, 14 unconfirmed). New this run: Cabinet Office Deputy Head of Civil Service Communication (£62,988 to £68,558), two Imperial War Museums head roles (Integrated Communications; Brand Studio) and JPMorganChase Executive Director, Head of International Impact Communications, all unconfirmed. The standouts are still DWP Director of Communications (£150,000+, closes 22 Jan) and MOD Director Communications (£150,000+, about 8 Jan). Surrey CCC Head of Marketing (21 Dec) and Cabinet Office Head of Civil Service Communications (about 23 Dec) close within a week.",
+ "updated": "2026-12-19T06:50:02Z",
+ "headline": "29 London roles listed (15 confirmed live, 14 unconfirmed). New this run: Defra Press Secretary to the Secretary of State (Grade 6, £75,543+, closes 4 Jan) and National Lottery Community Fund Head of External Affairs (Grade 6, £60,000+, closes 17 Jan). The standouts are still DWP Director of Communications (£150,000+, closes 22 Jan) and MOD Director Communications (£150,000+, about 8 Jan). Surrey CCC Head of Marketing (21 Dec) and Cabinet Office Head of Civil Service Communications (about 23 Dec) close within a week.",
  "roles": [
   {
    "sector": "Sport",
@@ -106,6 +106,36 @@
    "note": "Civil Service Jobs code 2024591 (Indeed copy of 10 Dec shows reference 494337 and a London band of £76,454 to £83,355). civiljobs.co.uk last showed about 9 days to go on 16 Dec, so expect it to close around 23 Dec. Needs SC clearance. Check the official advert for the exact closing date.",
    "first_seen": "2026-12-10T13:00:00Z",
    "closes_on": "2026-12-23"
+  },
+  {
+   "sector": "Government",
+   "status": "live",
+   "title": "Press Secretary to the Secretary of State",
+   "employer": "Department for Environment, Food and Rural Affairs",
+   "location": "London (hybrid; interviews at Defra's London office)",
+   "brief": "Grade 6 role running all communications for the Environment Secretary from inside the private office, including an out-of-hours rota and ministerial travel.",
+   "salary": "£75,543+ (top of band not shown)",
+   "closes": "4 Jan 2027",
+   "closes_on": "2027-01-04",
+   "link": "https://civiljobs.co.uk/jobs/press-secretary-to-the-secretary-of-state-ref-496430/",
+   "link_label": "View on civiljobs",
+   "note": "Confirmed on the civiljobs copy: permanent, open to external candidates, CTC clearance, Civil Service nationality rules apply. Search Civil Service Jobs for reference 2026060.",
+   "first_seen": "2026-12-19T06:50:02Z"
+  },
+  {
+   "sector": "Government",
+   "status": "live",
+   "title": "Head of External Affairs",
+   "employer": "The National Lottery Community Fund",
+   "location": "London (hybrid)",
+   "brief": "Grade 6 job-share role leading UK-wide government relations and policy engagement, managing a team of government relations specialists, in the Communications, Impact and Influence directorate.",
+   "salary": "£60,000+ (top of band not shown; check it clears £65,000)",
+   "closes": "17 Jan 2027",
+   "closes_on": "2027-01-17",
+   "link": "https://civiljobs.co.uk/jobs/head-of-external-affairs-ref-496652/",
+   "link_label": "View on civiljobs",
+   "note": "Confirmed on the civiljobs copy: permanent job share, open to external candidates, DV clearance required, online interviews week of 25 Jan. Search Civil Service Jobs for reference 2026057.",
+   "first_seen": "2026-12-19T06:50:02Z"
   },
   {
    "sector": "Government",
@@ -578,23 +608,23 @@
  "checked": [
   {
    "label": "Sport",
-   "note": "UK Sport jobs board searched for communications (page 1 of 5, 10 of 42 results seen; later pages could not be opened): only British Triathlon roles, based in Loughborough and below the floor (Head of Content & Communications, up to £50,000). Latest Behind Sport round-ups re-checked; next due Monday 21 Dec. LW Entertainment Head of Direct to Audience (Covent Garden) has closed. No new London senior sport role found. Brentford and Surrey CCC keep their earlier status."
+   "note": "Searched for London head of communications, fan engagement and brand roles in sport, and governing body comms roles (ECB, RFU, LTA, Premier League). Only old or below-floor results (Jobs In Football communications manager roles, London City Lionesses Communications Manager). Global Fan Engagement Head (London) on Motorsport Jobs could not be opened. Next Behind Sport round-up due Monday 21 Dec. Brentford and Surrey CCC keep their earlier status."
   },
   {
    "label": "Government",
-   "note": "Searched civiljobs.co.uk and Civil Service comms roles in London. Cabinet Office Deputy Head of Civil Service Communication added (Jobs Go Public copy). Indeed copy of Head of Civil Service Communications re-read (London band £76,454 to £83,355). Glassdoor still shows DWP Director of Communications at £150,000. Southwark Head of Campaigns still appears on Glassdoor as 24 hours old but was closed on Southwark's own site last check, so left out."
+   "note": "civiljobs.co.uk London page (350 roles, copy 04:58 UTC 19 Dec) read: Defra Press Secretary to the Secretary of State and National Lottery Community Fund Head of External Affairs added, both opened and confirmed. Existing DWP, MOD, MHCLG, DBT, Cabinet Office, DEFRA and DSIT roles still listed. MOD Deputy Director Communications and Engagement, Security (Jobs Go Public) closed 19 Apr 2026, so left out. Several SCS deputy director policy and engagement roles (GDS One Login, MoJ Local Growth) are not communications roles and were left out."
   },
   {
    "label": "Other sectors",
-   "note": "CharityJob director of communications list (copy 12:10 UTC, 17 Dec, 13 results) re-read: Sense and Imperial College Union still listed; Amna, Lifescape and Health Data Research UK director roles are remote. Glassdoor London head of communications and campaigns list (534 results, first two-thirds read verbatim) read: Imperial War Museums Head of Integrated Communications and Head of Brand Studio and JPMorganChase Head of International Impact Communications added; City St George's Head of Brand and Marketing is internal applicants only; HotSaucePresents Head of PR & Communications (30+ days old, no salary) left out."
+   "note": "CharityJob director of communications list (copy 15:50 UTC, 18 Dec) re-read: Sense and Imperial College Union still listed; Lifescape, Amna and Health Data Research UK director roles are remote, so out of scope. FDF Head of Corporate Affairs (£65,000) closed 12 Oct. No new London corporate or agency director roles found."
   },
   {
    "label": "Left out",
-   "note": "Below the £65,000 floor or below senior level: Terrence Higgins Trust Head of Marketing (£58k to £62k), Brilliant Club Policy and Public Affairs Lead, Praxis Interim Head of Community (£52k), JPMorganChase Head of IPB Campaigns (estimate £56k to £59k), British Triathlon roles, several Civil Service SEO and HEO comms roles, Revolut Global Head of Social (salary on the board looks wrong)."
+   "note": "Below the £65,000 floor or below senior level: Terrence Higgins Trust Head of Marketing (£58k to £62k), Brilliant Club Policy and Public Affairs Lead, CPS Senior Strategic Communications Advisor (SEO), Jobs In Football communications manager roles, Revolut Global Head of Social (salary on the board looks wrong)."
   },
   {
    "label": "Could not open",
-   "note": "londonpublic-jobs.co.uk (blocked to automated reading), civiljobs.co.uk individual pages, Forces Families Jobs Head of Public Affairs (London) advert, Glassdoor London government affairs list, and UK Sport search pages 2 to 5. Roles not re-read this run keep their status from the last check."
+   "note": "motorsportjobs.com, ZipRecruiter (Barclays UK Regional Head of Corporate Affairs), inclusivejobs.co.uk Director of Communications, londonpublic-jobs.co.uk. Roles not re-read this run keep their status from the last check."
   },
   {
    "label": "Caveat",
