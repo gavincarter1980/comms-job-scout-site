@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T07:10:00Z",
- "headline": "29 London roles listed (15 confirmed live, 14 unconfirmed). Nothing new since yesterday's runs. The standouts are still DWP Director of Communications (£150,000+, closes 22 Jan) and MOD Director Communications (£150,000+, about 8 Jan). Surrey CCC Head of Marketing (21 Dec) and Cabinet Office Head of Civil Service Communications (about 23 Dec) close this week.",
+ "updated": "2026-12-20T13:05:00Z",
+ "headline": "29 London roles listed (15 confirmed live, 14 unconfirmed). Nothing new since this morning. The standouts are still DWP Director of Communications (£150,000+, closes 22 Jan) and MOD Director Communications (£150,000+, about 8 Jan). Surrey CCC Head of Marketing (21 Dec) and Cabinet Office Head of Civil Service Communications (about 23 Dec) close this week.",
  "roles": [
   {
    "sector": "Sport",
@@ -608,15 +608,15 @@
  "checked": [
   {
    "label": "Sport",
-   "note": "Latest Behind Sport round-up is still 14 Dec (next due Monday 21 Dec); its London senior roles are already listed. Searched London head of communications and fan engagement roles in sport; nothing new. Brentford Head of Fan Engagement still shown on Jobs In Football (stored copy, no date), so it stays unconfirmed. A Global Fan Engagement Head lead on Motorsport Jobs could not be opened."
+   "note": "No Behind Sport round-up newer than 14 Dec could be read (next due Monday 21 Dec; the round-up page fetched came back empty). Searched London head of communications, fan engagement, brand and audience roles in sport; nothing new. Jobs In Football and a Motorsport Jobs 'Head of Communications - London' lead could not be opened. Brentford Head of Fan Engagement stays unconfirmed."
   },
   {
    "label": "Government",
-   "note": "civiljobs.co.uk London page (copy 05:17 UTC 20 Dec) and Cabinet Office page re-read: all listed DWP, MOD, MHCLG, DBT, Cabinet Office, Defra, DSIT, UKHSA and National Lottery Community Fund roles still shown. No new communications role at Grade 7 or above in London. GDS and MoJ deputy director engagement roles are policy roles, so left out. GLA Urban20 Events & Communications Manager closed 17 Nov and was below the floor."
+   "note": "civiljobs.co.uk London page (copy 05:17 UTC 20 Dec) and Cabinet Office page (copy 07:24 UTC 20 Dec) re-read: listed Cabinet Office, Defra, DWP, MOD, MHCLG, DBT, DSIT roles still shown; no new communications role at Grade 7 or above in London. A MOD Deputy Director Communications and Engagement (Security) copy on JobsGoPublic closed 19 Apr 2026, so left out. DSIT GOV.UK director roles are digital publishing, not comms."
   },
   {
    "label": "Other sectors",
-   "note": "CharityJob head of communications list (copy 16:04 UTC 18 Dec) re-read: The Difference (£55k to £60k) and Institute of Conservation (£51k) are below the floor; other head roles are outside London or remote. Searches for London corporate affairs, public affairs and director of communications roles found no new verifiable postings. FDF Head of Corporate Affairs advert closed 12 Oct; Whitehouse Consultancy director advert is from 2021."
+   "note": "CharityJob head of communications list (copy 18 Dec) re-read: only The Difference (£55k to £60k) and Institute of Conservation (£51k) in London, both below the floor. Searches for London director of communications, corporate affairs, public affairs and media relations roles found no new verifiable postings. Two 'Head of Public Affairs, London' board copies could not be opened; Indeed results page was a stored copy from October."
   },
   {
    "label": "Left out",
@@ -624,7 +624,7 @@
   },
   {
    "label": "Could not open",
-   "note": "MadlinHanna Director of Public Affairs, Policy and Strategic Communications (client unknown), Barclays UK Regional Head of Corporate Affairs on ZipRecruiter, Motorsport Jobs Global Fan Engagement Head. Roles not re-read this run keep their status from the last check."
+   "note": "Jobs In Football, Motorsport Jobs Head of Communications (London), two job-board copies of a Head of Public Affairs (London) role, a civiljobs Deputy Director of Communications and Engagement page (older ref 479642). Roles not re-read this run keep their status from the last check."
   },
   {
    "label": "Caveat",
