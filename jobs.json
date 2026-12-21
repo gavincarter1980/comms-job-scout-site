@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T06:50:00Z",
- "headline": "30 London roles listed (15 confirmed live, 15 unconfirmed). One new lead: an unnamed consultancy's Director, Corporate Communications (£90k to £100k, via Reuben Sinclair, unconfirmed). Standouts are still DWP Director of Communications (£150,000+, closes 22 Jan) and MOD Director Communications (£150,000+, 8 Jan). Surrey CCC Head of Marketing closes today; Cabinet Office Head of Civil Service Communications closes around 23 Dec.",
+ "updated": "2026-12-21T12:50:00Z",
+ "headline": "30 London roles listed (15 confirmed live, 15 unconfirmed). Nothing new since this morning. Standouts remain DWP Director of Communications (£150,000+, closes 22 Jan) and MOD Director Communications (£150,000+, 8 Jan). Surrey CCC Head of Marketing closes today; Cabinet Office Head of Civil Service Communications closes around 23 or 24 Dec.",
  "roles": [
   {
    "sector": "Sport",
@@ -464,11 +464,23 @@
   {
    "label": "Head of Civil Service Communications, Cabinet Office",
    "date": "About 23 or 24 Dec",
-   "note": "Grade 6, £71,734 to £83,355. Board countdown showed 3 days on 21 Dec.",
+   "note": "Grade 6, £71,734 to £83,355. Board countdown showed 3 days in a 07:00 UTC copy on 21 Dec.",
    "sector": "Government"
   }
  ],
  "recently_closed": [
+  {
+   "label": "Head of External Affairs (maternity cover), Port of London Authority",
+   "date": "Closed 13 Nov",
+   "note": "£88,362 plus £6,077 car allowance, London base. Found this run; already past its closing date.",
+   "sector": "Other sectors"
+  },
+  {
+   "label": "Head of Corporate Affairs, Food and Drink Federation",
+   "date": "Closed 12 Oct",
+   "note": "£65,000, Bloomsbury hybrid. Page gives no year, but the date has passed.",
+   "sector": "Other sectors"
+  },
   {
    "label": "Risk Communications and Community Engagement Specialist, UKHSA",
    "date": "Closed 16 Dec, 23:55",
@@ -623,23 +635,23 @@
  "checked": [
   {
    "label": "Sport",
-   "note": "Behind Sport: no round-up newer than 14 Dec is listed yet (today's 21 Dec edition not found); the 14 Dec edition's London senior roles are Surrey CCC Head of Marketing (closes today) and DAZN Head of CRM (CRM, not comms, left out). Jobs In Football: West Ham Football Communications Lead found but with no salary or dates and below head level, so left out. Searched London club and governing-body comms, fan engagement and brand roles; nothing new. Brentford Head of Fan Engagement stays unconfirmed."
+   "note": "Searched Behind Sport round-ups (no edition newer than 14 Dec found), Jobs In Football and London club and governing-body comms, fan engagement and brand roles; nothing new. Surrey CCC's Behind Sport link now redirects to the club's own careers site (not opened), so it stays unconfirmed; it closes today. Brentford Head of Fan Engagement page still shows £65,000 but no dates, so stays unconfirmed."
   },
   {
    "label": "Government",
-   "note": "civiljobs.co.uk London page (copy 05:34 UTC 21 Dec), Cabinet Office and FCDO pages (copies 20 Dec) re-read: all listed DWP, MOD, MHCLG, DBT, Cabinet Office, Defra, NLCF, UKHSA and DSIT roles still shown; no new communications role at Grade 7 or above in London. About a quarter of the London page was only seen in summary. New policy-led Deputy Director 'engagement' roles at MoJ and GDS are policy, not comms, so left out."
+   "note": "Re-read civiljobs pages for Cabinet Office (countdown 3 days, copy 07:00 UTC 21 Dec), DWP Director of Communications (closes 22 Jan), Defra Press Secretary (4 Jan) and NLCF Head of External Affairs (17 Jan): all still open. Cabinet Office Deputy Head copy on Jobs Go Public has no firm date, so stays unconfirmed. A MOD Deputy Director Communications and Engagement (Security) copy closed in April 2026, so left out. Other listed government roles were not re-read this run and keep their status."
   },
   {
    "label": "Other sectors",
-   "note": "CharityJob head of communications and director of communications lists (copies 19 to 20 Dec) re-read: Sense and Imperial College Union still listed; no new London role above the floor. Third Sector Jobs London PR list showed nothing senior in London. A Reuben Sinclair agency director role was added as unconfirmed. An NHS Head of Communications and Corporate Affairs copy closed in March 2026, so left out."
+   "note": "CharityJob head of communications (copy 20 Dec) and communication director lists re-read: Sense and Imperial College Union still listed; nothing new in London above the floor. Searched corporate affairs director and head roles in London: Port of London Authority and Food and Drink Federation leads had already closed (added to recently closed). A Hanson Search charity Head of Communications FTC is closed."
   },
   {
    "label": "Left out",
-   "note": "Below the £65,000 floor, below senior level or not London: The Difference Head of Communications (£55k to £60k), Institute of Conservation (£51k), Brilliant Club Policy and Public Affairs Lead (about £40k), West Ham Senior Social Media Manager (£46k to £50k), Terrence Higgins Trust Head of Marketing (£58k to £62k, location unclear), and remote roles at Lifescape, HDR UK and Amna."
+   "note": "Below the £65,000 floor, below senior level or not London: The Difference Head of Communications (£55k to £60k), Institute of Conservation (£51k), Brilliant Club Policy and Public Affairs Lead (about £40k), Prospectus Marketing and Communications Manager (£45k), Institute of Osteopathy Head of Communications and External Affairs (Luton or remote), and remote roles at Lifescape, HDR UK and Amna."
   },
   {
    "label": "Could not open",
-   "note": "Totaljobs head of communications and corporate affairs London pages (server error), Forces Families Head of Public Affairs (London) copy. Roles not re-read this run keep their status from the last check."
+   "note": "Surrey CCC careers site (Behind Sport link redirected there, not followed). Roles not re-read this run keep their status from the last check."
   },
   {
    "label": "Caveat",
