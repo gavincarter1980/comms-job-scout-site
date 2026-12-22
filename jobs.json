@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T06:55:09Z",
- "headline": "32 London roles listed (15 confirmed live, 17 unconfirmed). New today: Foundations Head of Communications (£71,791, Victoria), plus JLL and Apple director leads. Standouts remain DWP Director of Communications (£150,000+, closes 22 Jan) and MOD Director Communications (£150,000+, 8 Jan); Cabinet Office Head of Civil Service Communications closes around 23 Dec.",
+ "updated": "2026-12-22T12:49:36Z",
+ "headline": "33 London roles listed (15 confirmed live, 18 unconfirmed). New this run: Financial Times Head of Communications, Editorial (salary not stated). Standouts remain DWP Director of Communications (£150,000+, closes 22 Jan) and MOD Director Communications (£150,000+, 8 Jan); Cabinet Office Head of Civil Service Communications closes around 23 to 24 Dec.",
  "roles": [
   {
    "sector": "Sport",
@@ -88,7 +88,7 @@
    "closes": "About 23 Dec (from a board countdown)",
    "link": "https://civiljobs.co.uk/jobs/head-of-civil-service-communications-ref-494337/",
    "link_label": "View advert copy",
-   "note": "Civil Service Jobs code 2024591 (Indeed copy of 10 Dec shows reference 494337 and a London band of £76,454 to £83,355). civiljobs.co.uk last showed about 9 days to go on 16 Dec, so expect it to close around 23 Dec. Needs SC clearance. Check the official advert for the exact closing date.",
+   "note": "Civil Service Jobs code 2024591 (Indeed copy of 10 Dec shows reference 494337 and a London band of £76,454 to £83,355). civiljobs.co.uk last showed about 9 days to go on 16 Dec, so expect it to close around 23 Dec. Needs SC clearance. Check the official advert for the exact closing date. Still listed on civiljobs London (copy 22 Dec, 05:50 UTC) with 2 days to go, so it closes around 23 or 24 Dec; apply now if interested.",
    "first_seen": "2026-12-10T13:00:00Z",
    "closes_on": "2026-12-23"
   },
@@ -481,6 +481,21 @@
    "link_label": "View posting (Totaljobs copy)",
    "note": "Adjacent (marketing). Seen only on a Totaljobs search card, posted about a day before 22 Dec. Check Apple's jobs site for the live advert.",
    "first_seen": "2026-12-22T06:55:09Z"
+  },
+  {
+   "sector": "Other sectors",
+   "status": "unconfirmed",
+   "title": "Head of Communications, Editorial",
+   "employer": "Financial Times",
+   "location": "London (hybrid, about half the time on site)",
+   "brief": "Head-level role leading a small team that handles global communications for the FT's journalism and editorial talent, and advising editors on reputational issues. Reports to the Global Communications Director.",
+   "salary": "Not stated",
+   "closes": "Not stated",
+   "closes_on": null,
+   "link": "https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5029092101?utm_id=19770890",
+   "link_label": "View posting",
+   "note": "Found on the FT's own Greenhouse board, marked New, with no closed notice, but the copy read was a stored one with no posting or closing date. Check it is still open on the FT careers site. Kept despite no published salary because it is head level at a major employer.",
+   "first_seen": "2026-12-22T12:49:36Z"
   }
  ],
  "empty_notes": {},
@@ -665,23 +680,19 @@
  "checked": [
   {
    "label": "Sport",
-   "note": "Found the Behind Sport round-up dated 21 Dec but it could not be opened this run, so any London roles in it are not yet reflected. Searched London club, governing-body, fan engagement and brand roles; nothing new above the floor. Barnet FC Head of Media and Communications (EFL listing, salary not stated, National League club) left out as unlikely to clear £65,000. Surrey CCC Head of Marketing closed 21 Dec. Brentford Head of Fan Engagement still unconfirmed (no dates)."
+   "note": "Behind Sport round-up of 21 Dec read in full this run: no senior London comms, PR or fan engagement roles above the floor. West Ham Senior Social Media Manager (£46,000 to £50,000, closed 18 Dec) is below the floor; Right Formula Account Manager, SailGP Strategy and Insights Manager and The Team Social Media Manager are below senior level. Senior roles in it were outside London (Warwickshire CCC Marketing Director, Birmingham; British Triathlon Head of Content & Communication, Loughborough). Brentford Head of Fan Engagement still unconfirmed (no dates)."
   },
   {
    "label": "Government",
-   "note": "civiljobs London and Cabinet Office pages (copies from about 21 Dec) re-read: Head of Civil Service Communications still listed, closing in 2 to 3 days. No new Grade 6 or SCS comms roles in London in the part of the London list that was read (about the first fifth verbatim). Other listed government roles were not re-read this run and keep their status. A Deputy Director of Communications and Engagement (ref 479642) copy could not be opened; its low reference number suggests an older, likely closed campaign, so it is left out."
+   "note": "civiljobs London list (copy 22 Dec, 05:50 UTC; about a sixth read verbatim, the rest from a summary): Cabinet Office Head of Civil Service Communications closing in 2 days; DWP, MOD, MHCLG, DBT, Defra, DSIT roles still listed. Nothing new at Grade 6 or SCS comms level. Seen but left out: DSIT Director GOV.UK and Publishing (publishing, not comms, closing within hours) and MoJ Head of Creative (Digital) (£60,559+, creative rather than comms). A Ministry of Justice 'Head of Communications, G6, Judicial Office' posting turned up in search but its page could not be opened, so its dates and status are unknown; check jobs.justice.gov.uk."
   },
   {
    "label": "Other sectors",
-   "note": "CharityJob director-of-communications lists (copies 17 and 20 Dec): Sense and Imperial College Union still listed, nothing new in London above the floor. Totaljobs head and director of communications in London (page 1 of each): added Foundations, JLL and Apple as unconfirmed. Glassdoor London head of communications list re-read: Trainline, JPMorganChase and Imperial War Museums still shown. Barclays UK Regional Head of Corporate Affairs is Birmingham-based, so left out."
-  },
-  {
-   "label": "Left out",
-   "note": "Below the floor, below senior level or not London: Electoral Commission Media Relations Manager (£52,420), JW Marriott Director of Marketing Communications (up to £65,000, hotel marketing), Terrence Higgins Trust Head of Marketing (£58k to £62k), University of Hertfordshire Head of Communications (Hatfield), Ashdown interim Head of Marketing and Communications (£490 a day, about £120,000 full-time equivalent but interim and marketing-led), and remote roles at Lifescape, HDR UK and Amna."
+   "note": "CharityJob director-of-communications and director-of-engagement lists (copies 18 and 21 Dec): Sense and Imperial College Union still listed; nothing new in London above the floor (HDR UK, Lifescape and Amna director roles are remote). Checked and found closed: UNHCR Head of Communications (closed 2 Dec), PPL Head of Communications (closed 18 Sep), SEC Newgate Director Public Affairs (closed 6 Apr), NHS Resolution Director of Corporate Affairs (closed), Hanson Search charity Head of Communications FTC (closed). Added the Financial Times Head of Communications, Editorial as unconfirmed. A Michael Page agency Director, Strategic Communications and Public Affairs advert has no date and its reference suggests late 2025, so it is left out."
   },
   {
    "label": "Could not open",
-   "note": "Behind Sport round-up of 21 Dec; Totaljobs job pages for Foundations; civiljobs job pages for refs 479642 and 494337. Roles not re-read this run keep their status from the last check."
+   "note": "Ministry of Justice job page for the Judicial Office Head of Communications. Roles not re-read this run keep their status from the last check."
   },
   {
    "label": "Caveat",
