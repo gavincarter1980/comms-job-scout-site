@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T12:49:36Z",
- "headline": "33 London roles listed (15 confirmed live, 18 unconfirmed). New this run: Financial Times Head of Communications, Editorial (salary not stated). Standouts remain DWP Director of Communications (£150,000+, closes 22 Jan) and MOD Director Communications (£150,000+, 8 Jan); Cabinet Office Head of Civil Service Communications closes around 23 to 24 Dec.",
+ "updated": "2026-12-23T06:56:25Z",
+ "headline": "37 London roles listed (18 confirmed live, 19 unconfirmed). New this run: House of Commons Director of Engagement & Sponsorship (£90,480+, closes 18 Jan) and Blue Marine Foundation Head of Communications (£60,000 to £70,000, closes 3 Jan). Cabinet Office Head of Civil Service Communications closes today or tomorrow; standouts remain DWP and MOD comms director roles (£150,000+).",
  "roles": [
   {
    "sector": "Sport",
@@ -88,7 +88,7 @@
    "closes": "About 23 Dec (from a board countdown)",
    "link": "https://civiljobs.co.uk/jobs/head-of-civil-service-communications-ref-494337/",
    "link_label": "View advert copy",
-   "note": "Civil Service Jobs code 2024591 (Indeed copy of 10 Dec shows reference 494337 and a London band of £76,454 to £83,355). civiljobs.co.uk last showed about 9 days to go on 16 Dec, so expect it to close around 23 Dec. Needs SC clearance. Check the official advert for the exact closing date. Still listed on civiljobs London (copy 22 Dec, 05:50 UTC) with 2 days to go, so it closes around 23 or 24 Dec; apply now if interested.",
+   "note": "Closing now: the London board copy of 23 Dec, 05:53 UTC showed 1 day left, so apply today if interested. Grade 6. Locations Glasgow, London, Manchester or York. The detail page could not be reopened this run.",
    "first_seen": "2026-12-10T13:00:00Z",
    "closes_on": "2026-12-23"
   },
@@ -439,17 +439,17 @@
   },
   {
    "sector": "Other sectors",
-   "status": "unconfirmed",
+   "status": "live",
    "title": "Head of Communications",
    "employer": "Foundations (via NFP People)",
    "location": "Victoria, London SW1",
    "brief": "Leads the communications team at a charity that produces evidence on what works for vulnerable children and families, overseeing publications, digital channels, media relations and events. Senior head-of role.",
    "salary": "£71,791 full-time equivalent plus benefits",
-   "closes": "Not stated",
-   "closes_on": null,
-   "link": "https://www.totaljobs.com/job/head-of-communications/nfp-people-job108488887",
-   "link_label": "View posting (Totaljobs copy)",
-   "note": "Seen only on Totaljobs search cards (advertised by NFP People, posted about 2 weeks ago); the job page itself could not be opened. Check the closing date and whether the role is full or part time with NFP People or Foundations.",
+   "closes": "17 Jan 2027, 23:30",
+   "closes_on": "2027-01-17",
+   "link": "https://www.charityjob.co.uk/jobs/not-for-profit-people/head-of-communications/1094726",
+   "link_label": "View posting (CharityJob, via NFP People)",
+   "note": "Confirmed live: CharityJob copy of 23 Dec shows it posted 21 Dec and closing 17 Jan 2027 at 23:30. Part-time (minimum 21 hours a week), so actual pay is pro rata below the £71,791 full-time figure. Central London, hybrid. Agency ref 9059.",
    "first_seen": "2026-12-22T06:55:09Z"
   },
   {
@@ -496,14 +496,74 @@
    "link_label": "View posting",
    "note": "Found on the FT's own Greenhouse board, marked New, with no closed notice, but the copy read was a stored one with no posting or closing date. Check it is still open on the FT careers site. Kept despite no published salary because it is head level at a major employer.",
    "first_seen": "2026-12-22T12:49:36Z"
+  },
+  {
+   "sector": "Government",
+   "status": "live",
+   "title": "Director of Engagement & Sponsorship",
+   "employer": "House of Commons",
+   "location": "London (hybrid)",
+   "brief": "New SCS Pay Band 1 director post setting up and leading a team in the Parliamentary Estate sponsor function, owning stakeholder engagement, sponsorship and demand management for the estate. Adjacent role: stakeholder engagement rather than press or PR.",
+   "salary": "£90,480+ (top of band not shown)",
+   "closes": "18 Jan 2027",
+   "closes_on": "2027-01-18",
+   "link": "https://civiljobs.co.uk/jobs/director-of-engagement-sponsorship-ref-496932/",
+   "link_label": "View advert copy (civiljobs.co.uk)",
+   "note": "Confirmed on civiljobs.co.uk 23 Dec. Apply via Civil Service Jobs, jcode 2026322. CTC clearance; UK nationals only. Permanent.",
+   "first_seen": "2026-12-23T06:56:25Z"
+  },
+  {
+   "sector": "Other sectors",
+   "status": "live",
+   "title": "Head of Communications",
+   "employer": "Blue Marine Foundation",
+   "location": "Somerset House, London (hybrid)",
+   "brief": "New senior post leading the day-to-day communications and media team at the ocean conservation charity, covering press, channels, content and brand, reporting to the Communications Director.",
+   "salary": "£60,000 to £70,000",
+   "closes": "3 Jan 2027 (may close early)",
+   "closes_on": "2027-01-03",
+   "link": "https://www.bluemarinefoundation.com/position/head-of-communications/",
+   "link_label": "View posting (Blue Marine Foundation)",
+   "note": "Employer page (copy of 22 Dec) gives a 3 Jan 2027 deadline and says the advert may close early. Posting date not shown. Enhanced DBS check required.",
+   "first_seen": "2026-12-23T06:56:25Z"
+  },
+  {
+   "sector": "Other sectors",
+   "status": "unconfirmed",
+   "title": "Head of Fundraising and Communications",
+   "employer": "Depaul UK",
+   "location": "London (hybrid)",
+   "brief": "Head-level role combining fundraising and communications at the youth homelessness charity. Adjacent role: comms is half the remit, alongside fundraising.",
+   "salary": "£66,000",
+   "closes": "Not stated",
+   "closes_on": null,
+   "link": "https://www.charityjob.co.uk/jobs/depaul-uk/head-of-fundraising-and-communications/1095025",
+   "link_label": "View on CharityJob",
+   "note": "Unconfirmed: posted on CharityJob 22 Dec, but no closing date seen yet. An NFP People advert on Totaljobs for an unnamed homelessness charity (Bermondsey, £66,000) looks like the same role. Check the closing date on the CharityJob page.",
+   "first_seen": "2026-12-23T06:56:25Z"
+  },
+  {
+   "sector": "Other sectors",
+   "status": "unconfirmed",
+   "title": "Director of Marketing Communications",
+   "employer": "JW Marriott Grosvenor House London",
+   "location": "Mayfair, London",
+   "brief": "Hotel director role leading marketing and communications for the Park Lane property. Adjacent role: marketing-led rather than press or corporate comms.",
+   "salary": "Up to £65,000 plus bonus",
+   "closes": "Not stated",
+   "closes_on": null,
+   "link": "https://www.caterer.com/job/director-of-marketing-communications/jw-marriott-grosvenor-house-london-job108415890",
+   "link_label": "View on Caterer.com",
+   "note": "Unconfirmed: seen on Totaljobs/Caterer about two weeks after posting, no closing date shown. Pay sits exactly at the £65,000 floor. Check it is still open on Marriott careers.",
+   "first_seen": "2026-12-23T06:56:25Z"
   }
  ],
  "empty_notes": {},
  "closing_soon": [
   {
    "label": "Head of Civil Service Communications, Cabinet Office",
-   "date": "About 23 Dec",
-   "note": "Grade 6, £71,734 to £83,355. London board countdown showed 2 days in a copy from about 21 Dec.",
+   "date": "23 or 24 Dec",
+   "note": "Grade 6, £71,734 to £83,355. Board copy at 05:53 UTC on 23 Dec showed 1 day left.",
    "sector": "Government"
   }
  ],
@@ -680,19 +740,19 @@
  "checked": [
   {
    "label": "Sport",
-   "note": "Behind Sport round-up of 21 Dec read in full this run: no senior London comms, PR or fan engagement roles above the floor. West Ham Senior Social Media Manager (£46,000 to £50,000, closed 18 Dec) is below the floor; Right Formula Account Manager, SailGP Strategy and Insights Manager and The Team Social Media Manager are below senior level. Senior roles in it were outside London (Warwickshire CCC Marketing Director, Birmingham; British Triathlon Head of Content & Communication, Loughborough). Brentford Head of Fan Engagement still unconfirmed (no dates)."
+   "note": "No new Behind Sport round-up since 21 Dec (next due 28 Dec). Search for London club and governing-body comms and fan engagement roles found nothing new above the floor. An EFL-posted Media and Communications Manager at Barnet FC (The Hive; description calls it Head of Media & Communications) shows no salary and a manager title, so it is left out; check it if a club comms role at that level appeals. Brentford Head of Fan Engagement still unconfirmed."
   },
   {
    "label": "Government",
-   "note": "civiljobs London list (copy 22 Dec, 05:50 UTC; about a sixth read verbatim, the rest from a summary): Cabinet Office Head of Civil Service Communications closing in 2 days; DWP, MOD, MHCLG, DBT, Defra, DSIT roles still listed. Nothing new at Grade 6 or SCS comms level. Seen but left out: DSIT Director GOV.UK and Publishing (publishing, not comms, closing within hours) and MoJ Head of Creative (Digital) (£60,559+, creative rather than comms). A Ministry of Justice 'Head of Communications, G6, Judicial Office' posting turned up in search but its page could not be opened, so its dates and status are unknown; check jobs.justice.gov.uk."
+   "note": "civiljobs London list (copy 23 Dec, 05:53 UTC; partly read verbatim, the rest summarised). New: House of Commons Director of Engagement & Sponsorship (added). Seen but left out: DCMS Head of Media Prominence (policy role on public service media, Grade 7 from £56,582, top not shown), MoJ External Communications Officer (HEO, below floor), MoJ and GDS engagement deputy director posts (policy, not comms). Existing DWP, MOD, MHCLG, DBT, Defra, DSIT and Lottery Fund roles kept from earlier checks. londonpublic-jobs.co.uk could not be opened."
   },
   {
    "label": "Other sectors",
-   "note": "CharityJob director-of-communications and director-of-engagement lists (copies 18 and 21 Dec): Sense and Imperial College Union still listed; nothing new in London above the floor (HDR UK, Lifescape and Amna director roles are remote). Checked and found closed: UNHCR Head of Communications (closed 2 Dec), PPL Head of Communications (closed 18 Sep), SEC Newgate Director Public Affairs (closed 6 Apr), NHS Resolution Director of Corporate Affairs (closed), Hanson Search charity Head of Communications FTC (closed). Added the Financial Times Head of Communications, Editorial as unconfirmed. A Michael Page agency Director, Strategic Communications and Public Affairs advert has no date and its reference suggests late 2025, so it is left out."
+   "note": "Totaljobs head and director of communications London searches (page 1 of each, 23 Dec), CharityJob director and head of communications lists (copies 17 to 23 Dec). Added Blue Marine Foundation, Depaul UK and JW Marriott Grosvenor House. Foundations Head of Communications now confirmed (closes 17 Jan). Left out: Health Data Research UK, Lifescape and Amna director roles (remote, no London base), Ashdown interim Head of Marketing and Communications (£490 a day, about £110,000 annualised over 225 days, but interim marketing-led and three weeks old), Terrence Higgins Trust Head of Marketing (under floor), and several roles outside London (Teneo, Reapit, Burson litigation MD)."
   },
   {
    "label": "Could not open",
-   "note": "Ministry of Justice job page for the Judicial Office Head of Communications. Roles not re-read this run keep their status from the last check."
+   "note": "londonpublic-jobs.co.uk (blocked to automated reading), Glassdoor public sector search, and the Cabinet Office Head of Civil Service Communications detail page. Roles not re-read this run keep their status from the last check."
   },
   {
    "label": "Caveat",
