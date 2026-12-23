@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T06:56:25Z",
- "headline": "37 London roles listed (18 confirmed live, 19 unconfirmed). New this run: House of Commons Director of Engagement & Sponsorship (£90,480+, closes 18 Jan) and Blue Marine Foundation Head of Communications (£60,000 to £70,000, closes 3 Jan). Cabinet Office Head of Civil Service Communications closes today or tomorrow; standouts remain DWP and MOD comms director roles (£150,000+).",
+ "updated": "2026-12-23T12:51:26Z",
+ "headline": "37 London roles listed (18 confirmed live, 19 unconfirmed). Nothing new since this morning's run. Cabinet Office Head of Civil Service Communications closes around midnight tonight; standouts remain DWP Director of Communications (£150,000+, closes 22 Jan) and MOD Director Communications.",
  "roles": [
   {
    "sector": "Sport",
@@ -88,7 +88,7 @@
    "closes": "About 23 Dec (from a board countdown)",
    "link": "https://civiljobs.co.uk/jobs/head-of-civil-service-communications-ref-494337/",
    "link_label": "View advert copy",
-   "note": "Closing now: the London board copy of 23 Dec, 05:53 UTC showed 1 day left, so apply today if interested. Grade 6. Locations Glasgow, London, Manchester or York. The detail page could not be reopened this run.",
+   "note": "Grade 6, SC clearance, London one of four locations. civiljobs copy at 10:00 UTC on 23 Dec showed about 15 hours left, so it likely closes around midnight tonight. Apply on Civil Service Jobs today if interested.",
    "first_seen": "2026-12-10T13:00:00Z",
    "closes_on": "2026-12-23"
   },
@@ -562,8 +562,8 @@
  "closing_soon": [
   {
    "label": "Head of Civil Service Communications, Cabinet Office",
-   "date": "23 or 24 Dec",
-   "note": "Grade 6, £71,734 to £83,355. Board copy at 05:53 UTC on 23 Dec showed 1 day left.",
+   "date": "23 Dec (around midnight)",
+   "note": "Grade 6, £71,734 to £83,355. Board copy at 10:00 UTC on 23 Dec showed about 15 hours left.",
    "sector": "Government"
   }
  ],
@@ -740,19 +740,19 @@
  "checked": [
   {
    "label": "Sport",
-   "note": "No new Behind Sport round-up since 21 Dec (next due 28 Dec). Search for London club and governing-body comms and fan engagement roles found nothing new above the floor. An EFL-posted Media and Communications Manager at Barnet FC (The Hive; description calls it Head of Media & Communications) shows no salary and a manager title, so it is left out; check it if a club comms role at that level appeals. Brentford Head of Fan Engagement still unconfirmed."
+   "note": "UK Sport jobs board communications search (all 38 results, 23 Dec): no senior London comms role above the floor. Left out: ECB Public Policy and Government Relations Manager (Lord's, 'Competitive', manager level, closes 6 Jan; check if public affairs at a governing body appeals) and Hampton and Richmond Borough FC Media and Marketing Manager (no salary, non-league). Brentford Head of Fan Engagement copy shows £65,000 but no dates, so still unconfirmed. No new Behind Sport round-up since 21 Dec. A Global Fan Engagement Head (London) lead on motorsportjobs.com could not be opened."
   },
   {
    "label": "Government",
-   "note": "civiljobs London list (copy 23 Dec, 05:53 UTC; partly read verbatim, the rest summarised). New: House of Commons Director of Engagement & Sponsorship (added). Seen but left out: DCMS Head of Media Prominence (policy role on public service media, Grade 7 from £56,582, top not shown), MoJ External Communications Officer (HEO, below floor), MoJ and GDS engagement deputy director posts (policy, not comms). Existing DWP, MOD, MHCLG, DBT, Defra, DSIT and Lottery Fund roles kept from earlier checks. londonpublic-jobs.co.uk could not be opened."
+   "note": "civiljobs London list (copy 23 Dec, 05:53 UTC, partly summarised): no new comms roles since the morning run. DWP Director of Communications re-checked open (closes 22 Jan). Cabinet Office Head of Civil Service Communications still open on a 10:00 UTC copy. Left out as closed: MoD Deputy Director Communications and Engagement, Security (closed April) and Cabinet Office Deputy Director Civil Service Communications (closed March), both still circulating on jobsgopublic. GLA Media and Communications Lead is below the floor (£52,305 plus on-call allowance)."
   },
   {
    "label": "Other sectors",
-   "note": "Totaljobs head and director of communications London searches (page 1 of each, 23 Dec), CharityJob director and head of communications lists (copies 17 to 23 Dec). Added Blue Marine Foundation, Depaul UK and JW Marriott Grosvenor House. Foundations Head of Communications now confirmed (closes 17 Jan). Left out: Health Data Research UK, Lifescape and Amna director roles (remote, no London base), Ashdown interim Head of Marketing and Communications (£490 a day, about £110,000 annualised over 225 days, but interim marketing-led and three weeks old), Terrence Higgins Trust Head of Marketing (under floor), and several roles outside London (Teneo, Reapit, Burson litigation MD)."
+   "note": "CharityJob searches (23 Dec). Checked and left out: The Difference Head of Communications (£55,000 to £60,000, below floor), and Choose Love Director of Comms and Digital, UNHCR Head of Communications, Third Solutions and All We Can head roles (all closed). LSE 100x Head of Communications and Imperial College Healthcare Director of Communications and Engagement are old adverts that closed earlier in 2026. Existing roles carried over from the morning run."
   },
   {
    "label": "Could not open",
-   "note": "londonpublic-jobs.co.uk (blocked to automated reading), Glassdoor public sector search, and the Cabinet Office Head of Civil Service Communications detail page. Roles not re-read this run keep their status from the last check."
+   "note": "restless.co.uk, motorsportjobs.com, and the Civil Service Jobs official pages. Roles not re-read this run keep their status from the last check."
   },
   {
    "label": "Caveat",
