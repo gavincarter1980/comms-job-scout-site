@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T06:55:26Z",
-  "headline": "37 London roles listed (17 confirmed live, 20 unconfirmed). New: Teneo Director, Financial Communications - Sports (unconfirmed). Cabinet Office Head of Civil Service Communications has closed; standouts remain DWP Director of Communications (£150,000+, closes 22 Jan) and MOD Director Communications (closes 8 Jan).",
+  "updated": "2026-12-24T12:53:40Z",
+  "headline": "37 London roles listed (18 confirmed live, 19 unconfirmed). Nothing new since this morning; Depaul UK Head of Fundraising and Communications is now confirmed (£66,000, closes 3 Jan). Standouts remain DWP Director of Communications (£150,000+, closes 22 Jan) and MOD Director Communications (closes 8 Jan).",
   "roles": [
     {
       "sector": "Sport",
@@ -224,7 +224,7 @@
       "closes_on": "2027-01-15",
       "link": "https://www.charityjob.co.uk/jobs/imperial-college-union/director-of-marketing-and-communications/1094126",
       "link_label": "View posting (CharityJob)",
-      "note": "Posted 16 Dec on CharityJob; still in CharityJob's director listing (copy captured 12:10 UTC, 17 Dec). The listing (15 Jan, 23:30) and the advert text (18 Jan, 9am) disagree on the closing date; check Imperial College Union's own page and work to the earlier one. The CharityJob listing gives 15 Jan 2027 but the advert text says 18 Jan 2027 (9am); check on the employer's page and work to the earlier date.",
+      "note": "Posted 16 Dec on CharityJob; still in CharityJob's director listing (copy captured 12:10 UTC, 17 Dec). The listing (15 Jan, 23:30) and the advert text (18 Jan, 9am) disagree on the closing date; check Imperial College Union's own page and work to the earlier one. The CharityJob listing gives 15 Jan 2027 but the advert text says 18 Jan 2027 (9am); check on the employer's page and work to the earlier date. The posting gives a 15 Jan closing date but the job description says 18 Jan; check with the employer and aim for 15 Jan.",
       "first_seen": "2026-12-17T06:54:18Z"
     },
     {
@@ -514,17 +514,17 @@
     },
     {
       "sector": "Other sectors",
-      "status": "unconfirmed",
+      "status": "live",
       "title": "Head of Fundraising and Communications",
       "employer": "Depaul UK",
       "location": "London (hybrid)",
       "brief": "Head-level role combining fundraising and communications at the youth homelessness charity. Adjacent role: comms is half the remit, alongside fundraising.",
       "salary": "£66,000",
-      "closes": "Not stated",
-      "closes_on": null,
+      "closes": "3 January 2027, 23:30",
+      "closes_on": "2027-01-03",
       "link": "https://www.charityjob.co.uk/jobs/depaul-uk/head-of-fundraising-and-communications/1095025",
       "link_label": "View on CharityJob",
-      "note": "Unconfirmed: posted on CharityJob 22 Dec, but no closing date seen yet. An NFP People advert on Totaljobs for an unnamed homelessness charity (Bermondsey, £66,000) looks like the same role. Check the closing date on the CharityJob page.",
+      "note": "Confirmed on the CharityJob posting (copy 24 Dec): posted 22 Dec, £66,000, London hybrid, permanent, closes 3 Jan 2027. Fundraising-led, with communications and brand in scope.",
       "first_seen": "2026-12-23T06:56:25Z"
     },
     {
@@ -739,19 +739,19 @@
   "checked": [
     {
       "label": "Sport",
-      "note": "Behind Sport: no new round-up since 21 Dec (next due Mon 28 Dec). Web searches for London sport head of comms, fan engagement and brand roles (24 Dec) found nothing new apart from the Teneo sports financial comms director (listed under Other sectors). Brentford Head of Fan Engagement still has no dates, so stays unconfirmed. Glassdoor sports PR search could not be opened."
+      "note": "UK Sport jobs board communications search (page 1 of 4 read): no head or director level London comms roles; ECB Public Policy and Government Relations Manager at Lord's (closes 6 Jan, salary competitive) left out as manager level. Behind Sport: no new round-up since 21 Dec. Web searches for London sport head of comms, fan engagement and brand roles found nothing new. Brentford Head of Fan Engagement still has no dates, so stays unconfirmed."
     },
     {
       "label": "Government",
-      "note": "civiljobs London list (about two-thirds read, remainder summarised) and Cabinet Office page (copy 23 Dec): no new senior comms roles. Head of Civil Service Communications has now closed. Left out as below the floor or junior: DCMS Head of Media Prominence (Grade 7, from £56,582), Cabinet Office Senior Communications Officer - Public Services, MoJ External Communications Officer, No10 Newsdesk Communications Officer. Individual civiljobs pages could not be re-opened this run; roles not re-read keep their status from the last check."
+      "note": "civiljobs London list (copy 24 Dec 06:08 UTC, about three-quarters read) and Cabinet Office page (copy 24 Dec, read in full): all listed senior roles still open, no new senior comms roles. Left out as below the floor or junior: DCMS Head of Media Prominence (Grade 7, from £56,582), MoJ Head of Creative (Digital) (UK-wide, base not shown), Cabinet Office Senior Communications Officer - Public Services, No10 Newsdesk Communications Officer and several SEO/HEO comms roles. An MOD Deputy Director Communications and Engagement, Security advert surfaced on jobsgopublic but closed 19 April 2026."
     },
     {
       "label": "Other sectors",
-      "note": "CharityJob head of communications search (copy 23 Dec), Hanson Search corporate comms page, Totaljobs head of corporate comms London (page 1 of 11, live), Jobijoba and Indeed (old stored copies, Oct and Nov, used only for leads). Left out: The Difference Head of Communications and Institute of Conservation Head of Membership and Communications (below floor), Institute of Osteopathy (Luton/remote), Charities Aid Foundation Director of Communications (Kent HQ, London base not shown), Irwin Mitchell Head of Brand, Content and Reputation (listed as South East, London base not confirmed), WeWork Senior Manager, Corporate Communications (manager level, no salary). Hanson's Superstruct and professional-services director roles date from Sept to Nov with no closing date, so not added."
+      "note": "CharityJob director of communications (page 1 of 2) and director of communications and marketing searches (copy 23 Dec), CharityJob head of public engagement and communications London (no results). Depaul UK, Sense and Imperial College Union postings re-read and confirmed. Left out: Lifescape Project, Health Data Research UK and Doing Good Recruitment comms director/head roles (remote, not London), Amna (remote, below floor), Durrell (Jersey), Terrence Higgins Trust Head of Marketing (below floor)."
     },
     {
       "label": "Could not open",
-      "note": "Totaljobs individual postings, Glassdoor, individual civiljobs pages, restless.co.uk. Roles not re-read this run keep their status from the last check."
+      "note": "Jobs In Football, motorsportjobs.com, premierjobsearch.co.uk, one civiljobs posting page. Roles not re-read this run keep their status from the last check."
     },
     {
       "label": "Caveat",
