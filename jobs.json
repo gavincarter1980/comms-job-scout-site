@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T12:53:40Z",
-  "headline": "37 London roles listed (18 confirmed live, 19 unconfirmed). Nothing new since this morning; Depaul UK Head of Fundraising and Communications is now confirmed (£66,000, closes 3 Jan). Standouts remain DWP Director of Communications (£150,000+, closes 22 Jan) and MOD Director Communications (closes 8 Jan).",
+  "updated": "2026-12-25T07:20:00Z",
+  "headline": "39 London roles listed (19 confirmed live, 20 unconfirmed). New today: DHSC Director of Media and Ministerial Communications (£105,000+, closes about 29 Jan). Standouts remain DWP Director of Communications (£150,000+, closes 22 Jan) and MOD Director Communications (closes 8 Jan).",
   "roles": [
     {
       "sector": "Sport",
@@ -16,6 +16,21 @@
       "link_label": "View on Jobs In Football",
       "note": "Unconfirmed. The Jobs In Football copy (last read 14 Dec) shows no posting or closing date and no closed notice; it could not be reopened on 16 Dec. It reports to the Fan and Community Relations Director. Check Brentford's careers page before applying.",
       "first_seen": "2026-12-12T06:54:27Z"
+    },
+    {
+      "sector": "Government",
+      "status": "live",
+      "title": "Director of Media and Ministerial Communications",
+      "employer": "Department of Health and Social Care",
+      "location": "London",
+      "brief": "Senior Civil Service director (SCS pay band 2) running DHSC's press office and communications for ministers, one of the top comms posts in the department.",
+      "salary": "£105,000+",
+      "closes": "About 29 Jan 2027 (board countdown; check the official advert)",
+      "closes_on": "2027-01-29",
+      "link": "https://civiljobs.co.uk/jobs/director-of-media-and-ministerial-communications-ref-497027/",
+      "link_label": "View advert copy",
+      "note": "First seen on civiljobs on 24 Dec (list checked 24 Dec), London base. Search Civil Service Jobs for the title to apply; check clearance and nationality rules in the full advert.",
+      "first_seen": "2026-12-25T07:20:00Z"
     },
     {
       "sector": "Government",
@@ -224,7 +239,7 @@
       "closes_on": "2027-01-15",
       "link": "https://www.charityjob.co.uk/jobs/imperial-college-union/director-of-marketing-and-communications/1094126",
       "link_label": "View posting (CharityJob)",
-      "note": "Posted 16 Dec on CharityJob; still in CharityJob's director listing (copy captured 12:10 UTC, 17 Dec). The listing (15 Jan, 23:30) and the advert text (18 Jan, 9am) disagree on the closing date; check Imperial College Union's own page and work to the earlier one. The CharityJob listing gives 15 Jan 2027 but the advert text says 18 Jan 2027 (9am); check on the employer's page and work to the earlier date. The posting gives a 15 Jan closing date but the job description says 18 Jan; check with the employer and aim for 15 Jan.",
+      "note": "Posted 16 Dec on CharityJob; still in CharityJob's director listing (copy captured 12:10 UTC, 17 Dec). The listing (15 Jan, 23:30) and the advert text (18 Jan, 9am) disagree on the closing date; check Imperial College Union's own page and work to the earlier one. The CharityJob listing gives 15 Jan 2027 but the advert text says 18 Jan 2027 (9am); check on the employer's page and work to the earlier date. The posting gives a 15 Jan closing date but the job description says 18 Jan; check with the employer and aim for 15 Jan. Posting gives two closing dates (15 Jan 23:30 in the summary, 18 Jan in the text); treat 15 Jan as the deadline.",
       "first_seen": "2026-12-17T06:54:18Z"
     },
     {
@@ -556,6 +571,21 @@
       "link_label": "View on Totaljobs",
       "note": "Unconfirmed: Totaljobs showed it as posted about 15 hours before this run, but an aggregator copy dates the advert to 26 Oct, so it may be a repost. The Totaljobs page could not be opened. Check it is open on Teneo's careers page.",
       "first_seen": "2026-12-24T06:55:26Z"
+    },
+    {
+      "sector": "Other sectors",
+      "status": "unconfirmed",
+      "title": "Deputy Director, Programme Communications",
+      "employer": "Gatsby Africa",
+      "location": "City of Westminster, London",
+      "brief": "Deputy director leading communications for Gatsby Africa's programmes; director-tier title at a foundation, but level and pay should be checked against the full advert.",
+      "salary": "Not stated",
+      "closes": "8 Jan 2027",
+      "closes_on": "2027-01-08",
+      "link": "https://www.workincharities.co.uk/job/deputy-director-programme-communications-526a9a97",
+      "link_label": "View advert copy",
+      "note": "Seen on Work in Charities only; employer page not opened. Check salary meets the £65k floor and the seniority on Gatsby's own careers page.",
+      "first_seen": "2026-12-25T07:20:00Z"
     }
   ],
   "empty_notes": {},
@@ -739,19 +769,19 @@
   "checked": [
     {
       "label": "Sport",
-      "note": "UK Sport jobs board communications search (page 1 of 4 read): no head or director level London comms roles; ECB Public Policy and Government Relations Manager at Lord's (closes 6 Jan, salary competitive) left out as manager level. Behind Sport: no new round-up since 21 Dec. Web searches for London sport head of comms, fan engagement and brand roles found nothing new. Brentford Head of Fan Engagement still has no dates, so stays unconfirmed."
+      "note": "UK Sport jobs board communications search (all 4 pages, 37 results): no head or director level London comms roles; British Triathlon Head of Content & Communications is Loughborough and under £50k. Behind Sport round-up of 21 Dec read in full: no open senior London comms roles (West Ham Senior Social Media Manager closed 18 Dec and below floor). Brentford Head of Fan Engagement still shows on Jobs In Football with no closing date. Web searches for London sport comms and fan engagement roles found nothing new."
     },
     {
       "label": "Government",
-      "note": "civiljobs London list (copy 24 Dec 06:08 UTC, about three-quarters read) and Cabinet Office page (copy 24 Dec, read in full): all listed senior roles still open, no new senior comms roles. Left out as below the floor or junior: DCMS Head of Media Prominence (Grade 7, from £56,582), MoJ Head of Creative (Digital) (UK-wide, base not shown), Cabinet Office Senior Communications Officer - Public Services, No10 Newsdesk Communications Officer and several SEO/HEO comms roles. An MOD Deputy Director Communications and Engagement, Security advert surfaced on jobsgopublic but closed 19 April 2026."
+      "note": "civiljobs London list (checked 24 Dec, about 92% read) and Cabinet Office page (copy 24 Dec 08:33 UTC, read in full). New: DHSC Director of Media and Ministerial Communications. All previously listed senior roles still open. Left out as below the floor or junior: DCMS Head of Media Prominence (Grade 7, from £56,582), FCDO and DSIT Grade 7 engagement roles (under £60k), and SEO/HEO comms roles at Cabinet Office, MoJ, Defra and others. MOD Deputy Director Communications and Engagement, Security (jobsgopublic) closed in April 2026."
     },
     {
       "label": "Other sectors",
-      "note": "CharityJob director of communications (page 1 of 2) and director of communications and marketing searches (copy 23 Dec), CharityJob head of public engagement and communications London (no results). Depaul UK, Sense and Imperial College Union postings re-read and confirmed. Left out: Lifescape Project, Health Data Research UK and Doing Good Recruitment comms director/head roles (remote, not London), Amna (remote, below floor), Durrell (Jersey), Terrence Higgins Trust Head of Marketing (below floor)."
+      "note": "CharityJob director of communications (pages 1 and 2) and director of marketing communications in London (copy 24 Dec): Sense and Imperial College Union still listed. Work in Charities communications pages 1 and 2: added Gatsby Africa Deputy Director, Programme Communications. Left out: Environmental Law Foundation director role (remote, closed 1 Nov), Amna Director of Fundraising and Communications (remote UK or Europe), Terrence Higgins Trust Head of Marketing (location unclear, under £65k), English National Opera and C40 manager roles (below floor)."
     },
     {
       "label": "Could not open",
-      "note": "Jobs In Football, motorsportjobs.com, premierjobsearch.co.uk, one civiljobs posting page. Roles not re-read this run keep their status from the last check."
+      "note": "motorsportjobs.com (Global Fan Engagement Head, London, could not be read), one civiljobs posting page (Deputy Director of Communications and Engagement, ref 479642). Roles not re-read this run keep their status from the last check."
     },
     {
       "label": "Caveat",
