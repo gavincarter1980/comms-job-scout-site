@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T12:50:22Z",
-  "headline": "39 London roles listed (19 confirmed live, 20 unconfirmed); nothing new on Boxing Day afternoon. Standouts: DWP Director of Communications (£150,000+, closes 22 Jan), DHSC Director of Media and Ministerial Communications (£105,000+, closes about 29 Jan) and MOD Director Communications (closes 8 Jan).",
+  "updated": "2026-12-27T06:50:21Z",
+  "headline": "39 London roles listed (19 confirmed live, 20 unconfirmed); nothing new at senior level in the 27 Dec sweep. Standouts: DWP Director of Communications (£150,000+, closes 22 Jan), DHSC Director of Media and Ministerial Communications (£105,000+, closes about 29 Jan) and MOD Director Communications (closes 8 Jan).",
   "roles": [
     {
       "sector": "Sport",
@@ -235,7 +235,7 @@
       "location": "South Kensington, London (hybrid)",
       "brief": "Leads the students' union's marketing and communications team at director level, covering brand, campaigns and member communications.",
       "salary": "£71,793 to £82,031",
-      "closes": "15 Jan 2027 (CharityJob); the advert text says 18 Jan 2027, 9am",
+      "closes": "15 January 2027 (job description says 18 January; go by the earlier date)",
       "closes_on": "2027-01-15",
       "link": "https://www.charityjob.co.uk/jobs/imperial-college-union/director-of-marketing-and-communications/1094126",
       "link_label": "View posting (CharityJob)",
@@ -589,8 +589,27 @@
     }
   ],
   "empty_notes": {},
-  "closing_soon": [],
+  "closing_soon": [
+    {
+      "label": "Head of Communications, Blue Marine Foundation",
+      "date": "2027-01-03",
+      "note": "3 Jan 2027 (may close early)",
+      "sector": "Other sectors"
+    },
+    {
+      "label": "Head of Fundraising and Communications, Depaul UK",
+      "date": "2027-01-03",
+      "note": "3 January 2027, 23:30",
+      "sector": "Other sectors"
+    }
+  ],
   "recently_closed": [
+    {
+      "label": "Director of Communications, Insight and Policy, EngineeringUK (via Prospectus)",
+      "date": "Closed 22 Nov",
+      "note": "London hybrid, £115,000 to £127,000. Found on the recruiter's stored copy this run; closing date gave no year but it has passed.",
+      "sector": "Other sectors"
+    },
     {
       "label": "Head of Civil Service Communications, Cabinet Office",
       "date": "Closed 23 Dec",
@@ -769,19 +788,19 @@
   "checked": [
     {
       "label": "Sport",
-      "note": "Boxing Day afternoon sweep. Searches for London sport head of communications, fan engagement and brand roles returned only previously seen listings and older Behind Sport round-ups; nothing new at senior level."
+      "note": "27 Dec sweep. Behind Sport round-ups of 14 and 21 Dec (no 28 Dec edition yet): London senior roles there have closed (Surrey CCC Head of Marketing) or pay below the floor (West Ham Senior Social Media Manager £46k to £50k, Formula E Social Media Manager). DAZN Head of CRM (London) is a CRM role, not listed. Brentford Head of Fan Engagement and Experience still shown on Jobs in Football (£65,000, no closing date). Leyton Orient Head of Marketing, Fan Growth and Brand Strategy appeared only on an aggregator copy from 29 Oct with an estimated salary, so it is not listed. Outside London and left out: Warwickshire CCC Marketing Director (Birmingham), British Triathlon Head of Content and Comms (Loughborough). A motorsport Global Fan Engagement Head lead could not be opened."
     },
     {
       "label": "Government",
-      "note": "civiljobs London list (stored copy 26 Dec 06:32 UTC, 365 vacancies; about 40% read verbatim): previously listed senior roles still shown, nothing new at senior comms level. Below the floor and left out: DCMS Head of Media Prominence (Grade 7, £56,582+), Cabinet Office Senior Communications Officer, MoJ External Communications Officer. GDS Deputy Director, One Login Policy, Inclusion and Engagement (£86,000+) is a policy role, left out. A Scotland Office Director of Communication lead appeared in search but the copies could not be opened, so it is not listed. CPS Director of Communications (any CPS area, £105,000) closed 7 Dec."
+      "note": "civiljobs London list (367 vacancies; about two thirds read verbatim, the rest from a summary): all previously listed senior roles still shown, nothing new at senior comms level. Below the floor and left out: DCMS Head of Media Prominence (Grade 7, £56,582+), Cabinet Office Senior Communications Officer, MoJ Communications and Engagement Manager, Natural England Senior Communications Officer. Policy-led Deputy Director roles at GDS and MoJ with 'engagement' in the title are left out. Wandsworth Deputy Head of Communications closed in Nov 2025."
     },
     {
       "label": "Other sectors",
-      "note": "CharityJob director of communications list (page 1 of 2, stored copy 26 Dec 07:24 UTC): Sense and Imperial College Union still listed. Health Data Research UK Director of Strategic Communications and Engagement (£95,000 to £100,000, posted 2 Dec, closes 1 Jan or 5 Jan; the page disagrees) is advertised as Remote with no London base stated, so it is left out; check with HDR UK if a London base matters. Environmental Law Foundation director role closed 1 Nov and paid below the floor. Remote roles (Lifescape Project, Amna) left out."
+      "note": "CharityJob director of communications list (page 1 of 2, stored copy 26 Dec 07:24 UTC) and London marketing-communications list (24 Dec): Sense, Imperial College Union still listed; Imperial's closing date is 15 Jan in the metadata and 18 Jan in the text. Remote roles (Health Data Research UK, Lifescape Project, Amna) left out as no London base is stated. IFPI has only a Senior Communications Executive (below Head level). PRWeek Jobs searched; nothing new surfaced."
     },
     {
       "label": "Could not open",
-      "note": "londonpublic-jobs.co.uk (refused), restless.co.uk and dreamworkhq copies of the Scotland Office role, civiljobs rows 41 to 78. Roles not re-read this run keep their status from the last check."
+      "note": "motorsportjobs.com, londonpublic-jobs.co.uk, CharityJob page 2, the last third of the civiljobs London list verbatim. Roles not re-read this run keep their status from the last check."
     },
     {
       "label": "Caveat",
