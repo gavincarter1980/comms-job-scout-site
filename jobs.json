@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T12:49:16Z",
-  "headline": "39 London roles listed (19 confirmed live, 20 unconfirmed); nothing new at senior level in the 27 Dec afternoon sweep. Standouts: DWP Director of Communications (£150,000+, closes 22 Jan), DHSC Director of Media and Ministerial Communications (£105,000+, closes about 29 Jan) and MOD Director Communications (closes 8 Jan).",
+  "updated": "2026-12-28T07:10:00Z",
+  "headline": "40 London roles listed (19 confirmed live, 21 unconfirmed); one new senior lead in the 28 Dec morning sweep: Freshfields Global Head of Internal Communications. Standouts: DWP Director of Communications (£150,000+, closes 22 Jan), DHSC Director of Media and Ministerial Communications (£105,000+, closes about 29 Jan) and MOD Director Communications (closes 8 Jan).",
   "roles": [
     {
       "sector": "Sport",
@@ -239,7 +239,7 @@
       "closes_on": "2027-01-15",
       "link": "https://www.charityjob.co.uk/jobs/imperial-college-union/director-of-marketing-and-communications/1094126",
       "link_label": "View posting (CharityJob)",
-      "note": "Posted 16 Dec on CharityJob; still in CharityJob's director listing (copy captured 12:10 UTC, 17 Dec). The listing (15 Jan, 23:30) and the advert text (18 Jan, 9am) disagree on the closing date; check Imperial College Union's own page and work to the earlier one. The CharityJob listing gives 15 Jan 2027 but the advert text says 18 Jan 2027 (9am); check on the employer's page and work to the earlier date. The posting gives a 15 Jan closing date but the job description says 18 Jan; check with the employer and aim for 15 Jan. Posting gives two closing dates (15 Jan 23:30 in the summary, 18 Jan in the text); treat 15 Jan as the deadline.",
+      "note": "Posted 16 Dec on CharityJob; still in CharityJob's director listing (copy captured 12:10 UTC, 17 Dec). The listing (15 Jan, 23:30) and the advert text (18 Jan, 9am) disagree on the closing date; check Imperial College Union's own page and work to the earlier one. The CharityJob listing gives 15 Jan 2027 but the advert text says 18 Jan 2027 (9am); check on the employer's page and work to the earlier date. The posting gives a 15 Jan closing date but the job description says 18 Jan; check with the employer and aim for 15 Jan. Posting gives two closing dates (15 Jan 23:30 in the summary, 18 Jan in the text); treat 15 Jan as the deadline. Closing date conflict on CharityJob (28 Dec read): metadata says 15 January 2027, advert body says 18 January 2027; check before relying on either.",
       "first_seen": "2026-12-17T06:54:18Z"
     },
     {
@@ -586,6 +586,21 @@
       "link_label": "View advert copy",
       "note": "Seen on Work in Charities only; employer page not opened. Check salary meets the £65k floor and the seniority on Gatsby's own careers page.",
       "first_seen": "2026-12-25T07:20:00Z"
+    },
+    {
+      "sector": "Other sectors",
+      "status": "unconfirmed",
+      "title": "Global Head of Internal Communications",
+      "employer": "Freshfields Bruckhaus Deringer",
+      "location": "London",
+      "brief": "Leads internal communications across the global law firm's offices; a senior head-of-function role in-house at a magic circle firm.",
+      "salary": "Not stated",
+      "closes": "Not stated",
+      "closes_on": null,
+      "link": "https://www.totaljobs.com/job/global-head-of-internal-communications/freshfields-bruckhaus-deringer-job108506643",
+      "link_label": "View posting (Totaljobs copy)",
+      "note": "Seen on Totaljobs on 28 Dec, shown as posted about a day earlier. No salary or closing date on the board; check the Freshfields careers site for the full advert and deadline.",
+      "first_seen": "2026-12-28T07:10:00Z"
     }
   ],
   "empty_notes": {},
@@ -601,6 +616,30 @@
       "date": "2027-01-03",
       "note": "3 January 2027, 23:30",
       "sector": "Other sectors"
+    },
+    {
+      "label": "Head of Communications, Centre for British Progress",
+      "date": "2027-01-04",
+      "note": "4 January 2027",
+      "sector": "Other sectors"
+    },
+    {
+      "label": "Press Secretary to the Secretary of State, DEFRA",
+      "date": "2027-01-04",
+      "note": "About 4 Jan (civiljobs countdown)",
+      "sector": "Government"
+    },
+    {
+      "label": "Risk Communications and Engagement Specialist (Reserve Cadre), UKHSA",
+      "date": "2027-01-04",
+      "note": "About 4 Jan (civiljobs countdown)",
+      "sector": "Government"
+    },
+    {
+      "label": "Campaigns & Behaviour Change Lead, DEFRA (PackUK)",
+      "date": "2027-01-04",
+      "note": "About 4 Jan (civiljobs countdown)",
+      "sector": "Government"
     }
   ],
   "recently_closed": [
@@ -788,19 +827,19 @@
   "checked": [
     {
       "label": "Sport",
-      "note": "27 Dec afternoon sweep. Behind Sport round-up of 21 Dec re-read (no 28 Dec edition yet): its five London roles are below senior level or closed (West Ham Senior Social Media Manager £46k to £50k, closed 18 Dec). Brentford Head of Fan Engagement and Experience still shown on Jobs in Football (£65,000, no dates). Leads for a Head of Communications and Media (London) on a club jobs feed, a motorsport Global Fan Engagement Head and a London City Lionesses Communications Manager could not be opened."
+      "note": "28 Dec morning sweep. No 28 Dec Behind Sport round-up indexed yet; the 21 Dec edition's five London roles are below senior level or closed (West Ham Senior Social Media Manager £46k to £50k, closed 18 Dec). Brentford Head of Fan Engagement and Experience still shown on Jobs in Football (£65,000, no dates). EFL Media and Communications Manager (Barnet, no salary, Manager title) seen on Totaljobs and left out as below senior level."
     },
     {
       "label": "Government",
-      "note": "civiljobs London list (stored copy 27 Dec 06:33 UTC, 367 vacancies, about a third read verbatim): previously listed senior roles still shown, nothing new at senior comms level. DCMS Head of Media Prominence (Grade 7, £56,582+) is below the floor. An MOD Deputy Director Communications and Engagement, Security advert on jobsgopublic closed in April 2026 and is not listed."
+      "note": "civiljobs London list read in full (data last checked 27 Dec, 367 vacancies, 79 new in 7 days): previously listed senior roles all still shown with matching countdowns; nothing new at senior comms level. New but below the floor or out of scope: DESNZ Senior Policy Advisor Investor Engagement (SEO), DBT Senior Video Editor (SEO), QEII Centre Head of AV & Production (production, not comms)."
     },
     {
       "label": "Other sectors",
-      "note": "CharityJob director of communications, head of communications and London marketing-communications lists read in full (27 Dec copies). Sense, Imperial College Union, Depaul UK and Foundations (NFP People) still listed. New London Head roles below the floor and left out: The Difference Head of Communications (£55k to £60k), Institute of Conservation Head of Membership and Communications (£51k). Remote roles with no London base (Health Data Research UK, Lifescape Project, Amna, Doing Good Recruitment) left out."
+      "note": "CharityJob director of communications (page 1 of 2) and London director of marketing-communications lists read (26 to 27 Dec copies); Totaljobs Head of Communications in London page 1 of 16 read live on 28 Dec. Sense, Imperial College Union, Depaul UK and Foundations (NFP People) still listed. New: Freshfields Global Head of Internal Communications. Left out: Terrence Higgins Trust Head of Marketing (£58k to £62k, below floor); remote roles with no London base (Health Data Research UK, Lifescape Project, Amna); Durrell (Jersey)."
     },
     {
       "label": "Could not open",
-      "note": "jobsinfootball Communications Manager page, a club jobs-feed Head of Communications and Media page, motorsportjobs.com, the last two thirds of the civiljobs London list verbatim. Roles not re-read this run keep their status from the last check."
+      "note": "CharityJob director-of-communications page 2, Totaljobs pages 2 to 16, Sport club and motorsport boards not re-read this run. Roles not re-read keep their status from the last check."
     },
     {
       "label": "Caveat",
