@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T07:10:00Z",
-  "headline": "40 London roles listed (19 confirmed live, 21 unconfirmed); one new senior lead in the 28 Dec morning sweep: Freshfields Global Head of Internal Communications. Standouts: DWP Director of Communications (£150,000+, closes 22 Jan), DHSC Director of Media and Ministerial Communications (£105,000+, closes about 29 Jan) and MOD Director Communications (closes 8 Jan).",
+  "updated": "2026-12-28T12:55:00Z",
+  "headline": "41 London roles listed (19 confirmed live, 22 unconfirmed); the 28 Dec midday sweep found no new confirmed senior comms role, only an interim Head of Marketing and Communications via Ashdown Group (unconfirmed). Standouts: DWP Director of Communications (£150,000+, closes 22 Jan), DHSC Director of Media and Ministerial Communications (£105,000+, closes about 29 Jan) and MOD Director Communications (closes 8 Jan).",
   "roles": [
     {
       "sector": "Sport",
@@ -601,6 +601,21 @@
       "link_label": "View posting (Totaljobs copy)",
       "note": "Seen on Totaljobs on 28 Dec, shown as posted about a day earlier. No salary or closing date on the board; check the Freshfields careers site for the full advert and deadline.",
       "first_seen": "2026-12-28T07:10:00Z"
+    },
+    {
+      "sector": "Other sectors",
+      "status": "unconfirmed",
+      "title": "Head of Marketing and Communications (interim)",
+      "employer": "Ashdown Group (recruiter, client not named)",
+      "location": "Central London",
+      "brief": "Interim head-of-function contract leading combined marketing and communications for an unnamed client; partly adjacent (marketing-led).",
+      "salary": "£490 a day (about £108,000 a year full-time equivalent at 220 days; my conversion)",
+      "closes": "Not stated",
+      "closes_on": null,
+      "link": "https://www.totaljobs.com/job/head-of-marketing-and-communications/ashdown-group-job108387208",
+      "link_label": "View posting (Totaljobs)",
+      "note": "Recruiter-led, client unnamed. Totaljobs showed it as posted about a month ago, so check it is still open before applying. First picked up in this run.",
+      "first_seen": "2026-12-28T12:55:00Z"
     }
   ],
   "empty_notes": {},
@@ -827,19 +842,19 @@
   "checked": [
     {
       "label": "Sport",
-      "note": "28 Dec morning sweep. No 28 Dec Behind Sport round-up indexed yet; the 21 Dec edition's five London roles are below senior level or closed (West Ham Senior Social Media Manager £46k to £50k, closed 18 Dec). Brentford Head of Fan Engagement and Experience still shown on Jobs in Football (£65,000, no dates). EFL Media and Communications Manager (Barnet, no salary, Manager title) seen on Totaljobs and left out as below senior level."
+      "note": "28 Dec midday sweep. Latest Behind Sport round-up is still 21 Dec: no London role at senior level or £65k+ (Warwickshire Marketing Director is Birmingham; British Triathlon Head of Content and Communications is Loughborough, up to £50k). UK Sport jobs board page 1 of 4 for 'communications' read: closest London match is ECB Public Policy and Government Relations Manager at Lord's (Manager title, salary 'Competitive', closes 6 Jan), left out as below senior level. Brentford Head of Fan Engagement and Experience still shown on Jobs in Football (£65,000, no dates)."
     },
     {
       "label": "Government",
-      "note": "civiljobs London list read in full (data last checked 27 Dec, 367 vacancies, 79 new in 7 days): previously listed senior roles all still shown with matching countdowns; nothing new at senior comms level. New but below the floor or out of scope: DESNZ Senior Policy Advisor Investor Engagement (SEO), DBT Senior Video Editor (SEO), QEII Centre Head of AV & Production (production, not comms)."
+      "note": "civiljobs London list read in full (copy retrieved 28 Dec 06:33 UTC, data last checked 27 Dec, 367 vacancies): every previously listed senior role still shown with matching countdowns; nothing new at senior comms level. Left out: GDS Deputy Director One Login Policy, Inclusion and Engagement and MoJ Deputy Director Local Growth, Place and Engagement (policy roles, not comms); DCMS Head of Media Prominence (Grade 7, £56,582, media policy). An MoD Deputy Director Communications and Engagement, Security advert on JobsGoPublic is a stale copy that closed 19 April 2026."
     },
     {
       "label": "Other sectors",
-      "note": "CharityJob director of communications (page 1 of 2) and London director of marketing-communications lists read (26 to 27 Dec copies); Totaljobs Head of Communications in London page 1 of 16 read live on 28 Dec. Sense, Imperial College Union, Depaul UK and Foundations (NFP People) still listed. New: Freshfields Global Head of Internal Communications. Left out: Terrence Higgins Trust Head of Marketing (£58k to £62k, below floor); remote roles with no London base (Health Data Research UK, Lifescape Project, Amna); Durrell (Jersey)."
+      "note": "CharityJob director-of-communications page 1 (copy 28 Dec 10:11 UTC) and Totaljobs director-of-communications in London page 1 of 14 read. Sense, Imperial College Union, Foundations (NFP People), Depaul UK, JLL, Freshfields, JW Marriott and Teneo still listed. New: Ashdown Group interim Head of Marketing and Communications (£490 a day). Left out: Terrence Higgins Trust Head of Marketing (£58k to £62k, below floor); remote roles with no London base (Health Data Research UK, Lifescape Project, Amna). FTI Consulting director roles and Reapit Communications Director FTC are listed as South East with London in some descriptions; not added until the base is confirmed."
     },
     {
       "label": "Could not open",
-      "note": "CharityJob director-of-communications page 2, Totaljobs pages 2 to 16, Sport club and motorsport boards not re-read this run. Roles not re-read keep their status from the last check."
+      "note": "Barclays UK Regional Head of Corporate Affairs (ZipRecruiter) and two Motorsport Jobs London listings (Head of Communications, Global Fan Engagement Head) could not be opened; Funding Circle Head of Corporate Affairs link now redirects to Jobvite's invalid-job page. CharityJob and Totaljobs page 2 onwards not read. Roles not re-read keep their status from the last check."
     },
     {
       "label": "Caveat",
