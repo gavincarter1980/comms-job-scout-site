@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T07:15:00Z",
-  "headline": "41 London roles listed (19 confirmed live, 22 unconfirmed); the 29 Dec morning sweep found no new senior comms role. Standouts: DWP Director of Communications (£150,000+, closes 22 Jan), DHSC Director of Media and Ministerial Communications (£105,000+, closes about 29 Jan) and MOD Director Communications (closes 8 Jan). Six roles close by 4 Jan.",
+  "updated": "2026-12-29T12:55:00Z",
+  "headline": "41 London roles listed (19 confirmed live, 22 unconfirmed); the 29 Dec midday sweep found no new senior comms role. Standouts: DWP Director of Communications (£150,000+, closes 22 Jan), DHSC Director of Media and Ministerial Communications (£105,000+, closes about 29 Jan) and MOD Director Communications (£150,000+, closes 8 Jan). Six roles close by 4 Jan.",
   "roles": [
     {
       "sector": "Sport",
@@ -848,19 +848,19 @@
   "checked": [
     {
       "label": "Sport",
-      "note": "29 Dec morning sweep. Latest Behind Sport round-up is still 21 Dec (no 28 Dec edition found): only London comms entry is West Ham Senior Social Media Manager (£46k to £50k, closed 18 Dec), below floor; agency account and social roles left out as junior. Sporting Jobs lists a British & Irish Lions Head of Communications as 'UK or Ireland (Hybrid)', not added until a London base is confirmed. Brentford Head of Fan Engagement and Experience kept as unconfirmed."
+      "note": "29 Dec midday sweep. Latest Behind Sport round-up found is still 21 Dec (no 28 Dec edition indexed). Searches for London sport head-of-comms, fan engagement and audience roles turned up nothing new. An EFL-advertised Media and Communications Manager (Barnet, no salary, posted about 27 Dec) was seen on Totaljobs but could not be opened; left out as manager level with no stated pay. British & Irish Lions Head of Communications still not added (no London base confirmed). Brentford Head of Fan Engagement and Experience kept as unconfirmed."
     },
     {
       "label": "Government",
-      "note": "civiljobs London list read in full (data last checked 28 Dec, 367 vacancies): all 12 listed government roles still shown with matching countdowns. No senior comms role first seen in the last two days. Left out: GDS and MoJ Deputy Director engagement roles (policy, not comms); DCMS Head of Media Prominence (£56,582); MoJ Head of Creative (Digital) (£60,559); officer and SEO comms roles below floor."
+      "note": "civiljobs London list read (stored copy from 29 Dec 06:35 UTC, 367 vacancies): all listed government roles still shown with countdowns matching their closing dates; no senior comms role first seen in the last two days. Left out: GDS and MoJ Deputy Director engagement roles (policy, not comms); DCMS Head of Media Prominence (£56,582); DSIT Investment and Engagement Lead (£58,275); officer, SEO and HEO comms roles below the floor."
     },
     {
       "label": "Other sectors",
-      "note": "Glassdoor London head-of-communications search read (551 results, about 60% verbatim): nothing new at senior comms level in London; IWM, JPMorganChase and DWP entries match existing listings. Daisy Group Head of Customer Communications (£70k) seen in summary only with no location, not added. CharityJob director-of-communications London pages read (page 1 a stored copy from 11 Dec): Sense, Imperial College Union and Depaul UK still listed; Choose Love Director of Comms & Digital found closed (19 Nov). Remote-only roles (Health Data Research UK, Oak National Academy, Lifescape Project, Amna) left out."
+      "note": "CharityJob director-of-communications (page 1, copy from 29 Dec) and head-of-communications (page 1, copy from 28 Dec) pages read: Sense, Imperial College Union, Depaul UK and Foundations still listed; nothing new at senior level in London. Totaljobs London head-of-communications page 1 of 16 read: Freshfields, Ashdown, Foundations and JW Marriott entries still listed; other new head roles there are marketing, governance or digital, not comms. Remote-only roles (Health Data Research UK, Amna, Lifescape Project) left out."
     },
     {
       "label": "Could not open",
-      "note": "Totaljobs served a bot challenge; londonpublic-jobs.co.uk refuses automated reads; two aggregator leads titled Head of Communications, London and Head of Public Affairs, London (jobs.cu-fc.com, forcesfamiliesjobs.co.uk) could not be opened. Roles not re-read this run (including Totaljobs-only listings such as JLL, Freshfields, Teneo and Ashdown) keep their status from the last check."
+      "note": "londonpublic-jobs.co.uk refuses automated reads; the EFL Totaljobs posting and the jobs.cu-fc.com Head of Communications, London lead could not be opened. Roles not re-read this run keep their status from the last check."
     },
     {
       "label": "Caveat",
