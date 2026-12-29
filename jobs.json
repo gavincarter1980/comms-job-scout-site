@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T12:55:00Z",
-  "headline": "41 London roles listed (19 confirmed live, 22 unconfirmed); the 28 Dec midday sweep found no new confirmed senior comms role, only an interim Head of Marketing and Communications via Ashdown Group (unconfirmed). Standouts: DWP Director of Communications (£150,000+, closes 22 Jan), DHSC Director of Media and Ministerial Communications (£105,000+, closes about 29 Jan) and MOD Director Communications (closes 8 Jan).",
+  "updated": "2026-12-29T07:15:00Z",
+  "headline": "41 London roles listed (19 confirmed live, 22 unconfirmed); the 29 Dec morning sweep found no new senior comms role. Standouts: DWP Director of Communications (£150,000+, closes 22 Jan), DHSC Director of Media and Ministerial Communications (£105,000+, closes about 29 Jan) and MOD Director Communications (closes 8 Jan). Six roles close by 4 Jan.",
   "roles": [
     {
       "sector": "Sport",
@@ -659,6 +659,12 @@
   ],
   "recently_closed": [
     {
+      "label": "Director of Comms & Digital (FTC), Choose Love",
+      "date": "Closed 19 Nov, noon",
+      "note": "London hybrid, £75,000 to £85,000, six-month interim cover. Found this run; the CharityJob page says the job is closed.",
+      "sector": "Other sectors"
+    },
+    {
       "label": "Director of Communications, Insight and Policy, EngineeringUK (via Prospectus)",
       "date": "Closed 22 Nov",
       "note": "London hybrid, £115,000 to £127,000. Found on the recruiter's stored copy this run; closing date gave no year but it has passed.",
@@ -842,19 +848,19 @@
   "checked": [
     {
       "label": "Sport",
-      "note": "28 Dec midday sweep. Latest Behind Sport round-up is still 21 Dec: no London role at senior level or £65k+ (Warwickshire Marketing Director is Birmingham; British Triathlon Head of Content and Communications is Loughborough, up to £50k). UK Sport jobs board page 1 of 4 for 'communications' read: closest London match is ECB Public Policy and Government Relations Manager at Lord's (Manager title, salary 'Competitive', closes 6 Jan), left out as below senior level. Brentford Head of Fan Engagement and Experience still shown on Jobs in Football (£65,000, no dates)."
+      "note": "29 Dec morning sweep. Latest Behind Sport round-up is still 21 Dec (no 28 Dec edition found): only London comms entry is West Ham Senior Social Media Manager (£46k to £50k, closed 18 Dec), below floor; agency account and social roles left out as junior. Sporting Jobs lists a British & Irish Lions Head of Communications as 'UK or Ireland (Hybrid)', not added until a London base is confirmed. Brentford Head of Fan Engagement and Experience kept as unconfirmed."
     },
     {
       "label": "Government",
-      "note": "civiljobs London list read in full (copy retrieved 28 Dec 06:33 UTC, data last checked 27 Dec, 367 vacancies): every previously listed senior role still shown with matching countdowns; nothing new at senior comms level. Left out: GDS Deputy Director One Login Policy, Inclusion and Engagement and MoJ Deputy Director Local Growth, Place and Engagement (policy roles, not comms); DCMS Head of Media Prominence (Grade 7, £56,582, media policy). An MoD Deputy Director Communications and Engagement, Security advert on JobsGoPublic is a stale copy that closed 19 April 2026."
+      "note": "civiljobs London list read in full (data last checked 28 Dec, 367 vacancies): all 12 listed government roles still shown with matching countdowns. No senior comms role first seen in the last two days. Left out: GDS and MoJ Deputy Director engagement roles (policy, not comms); DCMS Head of Media Prominence (£56,582); MoJ Head of Creative (Digital) (£60,559); officer and SEO comms roles below floor."
     },
     {
       "label": "Other sectors",
-      "note": "CharityJob director-of-communications page 1 (copy 28 Dec 10:11 UTC) and Totaljobs director-of-communications in London page 1 of 14 read. Sense, Imperial College Union, Foundations (NFP People), Depaul UK, JLL, Freshfields, JW Marriott and Teneo still listed. New: Ashdown Group interim Head of Marketing and Communications (£490 a day). Left out: Terrence Higgins Trust Head of Marketing (£58k to £62k, below floor); remote roles with no London base (Health Data Research UK, Lifescape Project, Amna). FTI Consulting director roles and Reapit Communications Director FTC are listed as South East with London in some descriptions; not added until the base is confirmed."
+      "note": "Glassdoor London head-of-communications search read (551 results, about 60% verbatim): nothing new at senior comms level in London; IWM, JPMorganChase and DWP entries match existing listings. Daisy Group Head of Customer Communications (£70k) seen in summary only with no location, not added. CharityJob director-of-communications London pages read (page 1 a stored copy from 11 Dec): Sense, Imperial College Union and Depaul UK still listed; Choose Love Director of Comms & Digital found closed (19 Nov). Remote-only roles (Health Data Research UK, Oak National Academy, Lifescape Project, Amna) left out."
     },
     {
       "label": "Could not open",
-      "note": "Barclays UK Regional Head of Corporate Affairs (ZipRecruiter) and two Motorsport Jobs London listings (Head of Communications, Global Fan Engagement Head) could not be opened; Funding Circle Head of Corporate Affairs link now redirects to Jobvite's invalid-job page. CharityJob and Totaljobs page 2 onwards not read. Roles not re-read keep their status from the last check."
+      "note": "Totaljobs served a bot challenge; londonpublic-jobs.co.uk refuses automated reads; two aggregator leads titled Head of Communications, London and Head of Public Affairs, London (jobs.cu-fc.com, forcesfamiliesjobs.co.uk) could not be opened. Roles not re-read this run (including Totaljobs-only listings such as JLL, Freshfields, Teneo and Ashdown) keep their status from the last check."
     },
     {
       "label": "Caveat",
