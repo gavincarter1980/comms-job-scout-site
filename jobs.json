@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T06:51:18Z",
-  "headline": "41 London roles listed (19 confirmed live, 22 unconfirmed); the 30 Dec morning sweep found no new senior comms role. Standouts: DWP Director of Communications (£150,000+, closes 22 Jan), DHSC Director of Media and Ministerial Communications (£105,000+, closes about 29 Jan) and MOD Director Communications (£150,000+, closes 8 Jan). Six roles close by 4 Jan.",
+  "updated": "2026-12-30T12:49:07Z",
+  "headline": "41 London roles listed (19 confirmed live, 22 unconfirmed); the 30 Dec midday sweep found no new senior comms role. Standouts: DWP Director of Communications (£150,000+, closes 22 Jan), DHSC Director of Media and Ministerial Communications (£105,000+, closes about 29 Jan) and MOD Director Communications (£150,000+, closes 8 Jan). Six roles close by 4 Jan.",
   "roles": [
     {
       "sector": "Sport",
@@ -854,19 +854,19 @@
   "checked": [
     {
       "label": "Sport",
-      "note": "30 Dec morning sweep. Latest Behind Sport round-up is still 21 Dec (no 28 Dec edition indexed); its only senior London role, West Ham Senior Social Media Manager, paid £46,000 to £50,000 and closed 18 Dec. Searches for London sport head-of-comms, fan engagement, audience and brand roles found nothing new. EFL Media and Communications Manager (The Hive, Barnet, no salary) seen again on Totaljobs; left out as manager level with no stated pay. Brentford Head of Fan Engagement and Experience kept as unconfirmed."
+      "note": "30 Dec midday sweep. Latest Behind Sport round-up indexed is still 21 Dec. UK Sport jobs board communications search, first 10 of 34 results read: Head of Content & Communications at British Triathlon is Loughborough and up to £50,000, ECB Public Policy and Government Relations Manager (Lord's, closes 6 Jan) is manager level with pay 'Competitive', so both left out. Fan engagement, audience and brand searches found nothing new in London. Brentford Head of Fan Engagement and Experience kept as unconfirmed."
     },
     {
       "label": "Government",
-      "note": "civiljobs London list read (363 vacancies): listed government roles still show countdowns matching their closing dates; no senior comms role new since the last run. A search turned up an MOD Deputy Director Communications and Engagement (Security) advert, but it closed in April 2026 (see Recently closed). Left out: DCMS Head of Media Prominence (£56,582), GDS One Login engagement Deputy Director (policy, not comms), Environment Agency Deputy Director Security (not comms), and officer, SEO and HEO comms roles below the floor."
+      "note": "Searches for London director and deputy director communications roles found nothing new since the morning run; listed government roles keep the closing dates read earlier today. The old civiljobs Deputy Director of Communications and Engagement (ref 479642) surfaced again in search but is an old advert."
     },
     {
       "label": "Other sectors",
-      "note": "CharityJob head-of-communications (copy from 29 Dec) and communication-director (copy from 28 Dec) page 1 read: Sense, Imperial College Union, Depaul UK and Foundations still listed; nothing new at senior level in London. Totaljobs London director-of-communications and head-of-corporate-communications page 1 read: JLL, Foundations, Ashdown and JW Marriott still listed; new items are manager level (Summer-Browning day-rate Communications Manager, WeWork Senior Manager, no salary). Remote-only roles (Health Data Research UK, Amna, Lifescape Project) left out."
+      "note": "CharityJob director-of-communications (copy from 29 Dec) and director-of-marketing-communications London (copy from 27 Dec) read: Sense and Imperial College Union still listed; nothing new at senior level in London. WorkInCharities communications page 1: Foundations Head of Communications (closes 17 Jan) still listed; HQIP Deputy Director of Communications is remote, left out. Totaljobs London director-of-communications page 1: JLL, Foundations, NFP People, Ashdown and JW Marriott still listed; nothing new at senior level. Remote-only roles (Health Data Research UK, Amna, Lifescape Project) left out."
     },
     {
       "label": "Could not open",
-      "note": "Totaljobs public-relations-director page returned a bot check; an old civiljobs Deputy Director of Communications and Engagement page (ref 479642) returned an error. londonpublic-jobs.co.uk not tried (refuses automated reads). Roles not re-read this run keep their status from the last check."
+      "note": "A Barclays UK Regional Head of Corporate Affairs (London) appeared in search, but the ZipRecruiter copy refused the fetch, so it is not listed; check Barclays careers. A Funding Circle Head of Corporate Affairs link now redirects to a Jobvite 'invalid job' page, so it is probably closed. Roles not re-read this run keep their status from the last check."
     },
     {
       "label": "Caveat",
