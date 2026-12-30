@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T12:55:00Z",
-  "headline": "41 London roles listed (19 confirmed live, 22 unconfirmed); the 29 Dec midday sweep found no new senior comms role. Standouts: DWP Director of Communications (£150,000+, closes 22 Jan), DHSC Director of Media and Ministerial Communications (£105,000+, closes about 29 Jan) and MOD Director Communications (£150,000+, closes 8 Jan). Six roles close by 4 Jan.",
+  "updated": "2026-12-30T06:51:18Z",
+  "headline": "41 London roles listed (19 confirmed live, 22 unconfirmed); the 30 Dec morning sweep found no new senior comms role. Standouts: DWP Director of Communications (£150,000+, closes 22 Jan), DHSC Director of Media and Ministerial Communications (£105,000+, closes about 29 Jan) and MOD Director Communications (£150,000+, closes 8 Jan). Six roles close by 4 Jan.",
   "roles": [
     {
       "sector": "Sport",
@@ -659,6 +659,12 @@
   ],
   "recently_closed": [
     {
+      "label": "Deputy Director Communications and Engagement, Security, Ministry of Defence",
+      "date": "Closed 19 Apr 2026",
+      "note": "SCS1, £98,500, Horse Guards Avenue, hybrid; developed vetting and UK nationals only. Surfaced in search this run via a stale JobsGoPublic copy; its own text gives a closing date in April. Worth watching for a repost.",
+      "sector": "Government"
+    },
+    {
       "label": "Director of Comms & Digital (FTC), Choose Love",
       "date": "Closed 19 Nov, noon",
       "note": "London hybrid, £75,000 to £85,000, six-month interim cover. Found this run; the CharityJob page says the job is closed.",
@@ -848,19 +854,19 @@
   "checked": [
     {
       "label": "Sport",
-      "note": "29 Dec midday sweep. Latest Behind Sport round-up found is still 21 Dec (no 28 Dec edition indexed). Searches for London sport head-of-comms, fan engagement and audience roles turned up nothing new. An EFL-advertised Media and Communications Manager (Barnet, no salary, posted about 27 Dec) was seen on Totaljobs but could not be opened; left out as manager level with no stated pay. British & Irish Lions Head of Communications still not added (no London base confirmed). Brentford Head of Fan Engagement and Experience kept as unconfirmed."
+      "note": "30 Dec morning sweep. Latest Behind Sport round-up is still 21 Dec (no 28 Dec edition indexed); its only senior London role, West Ham Senior Social Media Manager, paid £46,000 to £50,000 and closed 18 Dec. Searches for London sport head-of-comms, fan engagement, audience and brand roles found nothing new. EFL Media and Communications Manager (The Hive, Barnet, no salary) seen again on Totaljobs; left out as manager level with no stated pay. Brentford Head of Fan Engagement and Experience kept as unconfirmed."
     },
     {
       "label": "Government",
-      "note": "civiljobs London list read (stored copy from 29 Dec 06:35 UTC, 367 vacancies): all listed government roles still shown with countdowns matching their closing dates; no senior comms role first seen in the last two days. Left out: GDS and MoJ Deputy Director engagement roles (policy, not comms); DCMS Head of Media Prominence (£56,582); DSIT Investment and Engagement Lead (£58,275); officer, SEO and HEO comms roles below the floor."
+      "note": "civiljobs London list read (363 vacancies): listed government roles still show countdowns matching their closing dates; no senior comms role new since the last run. A search turned up an MOD Deputy Director Communications and Engagement (Security) advert, but it closed in April 2026 (see Recently closed). Left out: DCMS Head of Media Prominence (£56,582), GDS One Login engagement Deputy Director (policy, not comms), Environment Agency Deputy Director Security (not comms), and officer, SEO and HEO comms roles below the floor."
     },
     {
       "label": "Other sectors",
-      "note": "CharityJob director-of-communications (page 1, copy from 29 Dec) and head-of-communications (page 1, copy from 28 Dec) pages read: Sense, Imperial College Union, Depaul UK and Foundations still listed; nothing new at senior level in London. Totaljobs London head-of-communications page 1 of 16 read: Freshfields, Ashdown, Foundations and JW Marriott entries still listed; other new head roles there are marketing, governance or digital, not comms. Remote-only roles (Health Data Research UK, Amna, Lifescape Project) left out."
+      "note": "CharityJob head-of-communications (copy from 29 Dec) and communication-director (copy from 28 Dec) page 1 read: Sense, Imperial College Union, Depaul UK and Foundations still listed; nothing new at senior level in London. Totaljobs London director-of-communications and head-of-corporate-communications page 1 read: JLL, Foundations, Ashdown and JW Marriott still listed; new items are manager level (Summer-Browning day-rate Communications Manager, WeWork Senior Manager, no salary). Remote-only roles (Health Data Research UK, Amna, Lifescape Project) left out."
     },
     {
       "label": "Could not open",
-      "note": "londonpublic-jobs.co.uk refuses automated reads; the EFL Totaljobs posting and the jobs.cu-fc.com Head of Communications, London lead could not be opened. Roles not re-read this run keep their status from the last check."
+      "note": "Totaljobs public-relations-director page returned a bot check; an old civiljobs Deputy Director of Communications and Engagement page (ref 479642) returned an error. londonpublic-jobs.co.uk not tried (refuses automated reads). Roles not re-read this run keep their status from the last check."
     },
     {
       "label": "Caveat",
