@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T12:49:07Z",
-  "headline": "41 London roles listed (19 confirmed live, 22 unconfirmed); the 30 Dec midday sweep found no new senior comms role. Standouts: DWP Director of Communications (£150,000+, closes 22 Jan), DHSC Director of Media and Ministerial Communications (£105,000+, closes about 29 Jan) and MOD Director Communications (£150,000+, closes 8 Jan). Six roles close by 4 Jan.",
+  "updated": "2026-12-31T07:15:00Z",
+  "headline": "41 London roles listed (19 confirmed live, 22 unconfirmed); the 31 Dec morning sweep found no new senior comms role. Standouts: DWP Director of Communications (£150,000+, closes 22 Jan), DHSC Director of Media and Ministerial Communications (£105,000+, closes about 29 Jan) and MOD Director Communications (£150,000+, closes 8 Jan). Seven roles close by 7 Jan.",
   "roles": [
     {
       "sector": "Sport",
@@ -239,7 +239,7 @@
       "closes_on": "2027-01-15",
       "link": "https://www.charityjob.co.uk/jobs/imperial-college-union/director-of-marketing-and-communications/1094126",
       "link_label": "View posting (CharityJob)",
-      "note": "Posted 16 Dec on CharityJob; still in CharityJob's director listing (copy captured 12:10 UTC, 17 Dec). The listing (15 Jan, 23:30) and the advert text (18 Jan, 9am) disagree on the closing date; check Imperial College Union's own page and work to the earlier one. The CharityJob listing gives 15 Jan 2027 but the advert text says 18 Jan 2027 (9am); check on the employer's page and work to the earlier date. The posting gives a 15 Jan closing date but the job description says 18 Jan; check with the employer and aim for 15 Jan. Posting gives two closing dates (15 Jan 23:30 in the summary, 18 Jan in the text); treat 15 Jan as the deadline. Closing date conflict on CharityJob (28 Dec read): metadata says 15 January 2027, advert body says 18 January 2027; check before relying on either.",
+      "note": "Posted 16 Dec on CharityJob and still listed in the 27 and 30 Dec copies. The listing says 15 Jan 2027 (23:30) but the advert text says 18 Jan 2027 (9am); check Imperial College Union's own page and work to the earlier date.",
       "first_seen": "2026-12-17T06:54:18Z"
     },
     {
@@ -655,6 +655,12 @@
       "date": "2027-01-04",
       "note": "About 4 Jan (civiljobs countdown)",
       "sector": "Government"
+    },
+    {
+      "label": "AI Security Institute Parliamentary Lead, DSIT",
+      "date": "2027-01-07",
+      "note": "About 7 Jan (civiljobs countdown)",
+      "sector": "Government"
     }
   ],
   "recently_closed": [
@@ -854,19 +860,19 @@
   "checked": [
     {
       "label": "Sport",
-      "note": "30 Dec midday sweep. Latest Behind Sport round-up indexed is still 21 Dec. UK Sport jobs board communications search, first 10 of 34 results read: Head of Content & Communications at British Triathlon is Loughborough and up to £50,000, ECB Public Policy and Government Relations Manager (Lord's, closes 6 Jan) is manager level with pay 'Competitive', so both left out. Fan engagement, audience and brand searches found nothing new in London. Brentford Head of Fan Engagement and Experience kept as unconfirmed."
+      "note": "31 Dec morning sweep. Latest Behind Sport round-up indexed is still 21 Dec (stored copy from 30 Dec); its only London senior-ish comms entry, West Ham Senior Social Media Manager, pays under £65,000 and closed 18 Dec. UK Sport jobs board communications search, first 10 of 35 results read: nothing new at senior level in London (British Triathlon roles are Loughborough and under £65,000; ECB Public Policy and Government Relations Manager is manager level, pay 'Competitive'). A motorsportjobs.com 'Global Fan Engagement Head - London' lead appeared in search but the page could not be opened, so it is not listed. Brentford Head of Fan Engagement and Experience kept as unconfirmed."
     },
     {
       "label": "Government",
-      "note": "Searches for London director and deputy director communications roles found nothing new since the morning run; listed government roles keep the closing dates read earlier today. The old civiljobs Deputy Director of Communications and Engagement (ref 479642) surfaced again in search but is an old advert."
+      "note": "civiljobs London page (about half read, rendered around 30 Dec) confirms MOD Director Communications, MHCLG DG Strategy, Equalities and Communications, DBT Deputy Director Exports Engagement and Events, DSIT AI Security Institute Parliamentary Lead, UKHSA Risk Communications Specialist and DEFRA Campaigns & Behaviour Change Lead still open with unchanged countdowns. DCMS Head of Media Prominence (Grade 7, from £56,582, Manchester or London) is a media policy role rather than communications, so left out. Below-floor SEO/HEO comms roles left out."
     },
     {
       "label": "Other sectors",
-      "note": "CharityJob director-of-communications (copy from 29 Dec) and director-of-marketing-communications London (copy from 27 Dec) read: Sense and Imperial College Union still listed; nothing new at senior level in London. WorkInCharities communications page 1: Foundations Head of Communications (closes 17 Jan) still listed; HQIP Deputy Director of Communications is remote, left out. Totaljobs London director-of-communications page 1: JLL, Foundations, NFP People, Ashdown and JW Marriott still listed; nothing new at senior level. Remote-only roles (Health Data Research UK, Amna, Lifescape Project) left out."
+      "note": "CharityJob director-of-communications page 1 of 2 (copy from 30 Dec) and director-of-marketing-communications London (copy from 27 Dec) read: Sense and Imperial College Union still listed; nothing new at senior level in London. Imperial College Union advert gives both 15 and 18 January as closing date; the earlier is used. Terrence Higgins Trust Head of Marketing left out (multiple locations, top of range under £65,000). Remote-only roles (Amna, Lifescape Project) left out. General searches for London director of communications and head of corporate affairs roles surfaced nothing new."
     },
     {
       "label": "Could not open",
-      "note": "A Barclays UK Regional Head of Corporate Affairs (London) appeared in search, but the ZipRecruiter copy refused the fetch, so it is not listed; check Barclays careers. A Funding Circle Head of Corporate Affairs link now redirects to a Jobvite 'invalid job' page, so it is probably closed. Roles not re-read this run keep their status from the last check."
+      "note": "motorsportjobs.com Global Fan Engagement Head (London) refused the fetch. Barclays UK Regional Head of Corporate Affairs (London) still only on ZipRecruiter, not listed; check Barclays careers. Roles not re-read this run keep their status from the last check."
     },
     {
       "label": "Caveat",
