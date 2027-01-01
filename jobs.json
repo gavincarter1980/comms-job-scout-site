@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T06:53:00Z",
- "headline": "42 London roles listed (19 confirmed live, 23 unconfirmed); the 1 Jan sweep added one adjacent role, Southwark Council Head of Campaigns (£61,491 to £76,485). Standouts remain DWP Director of Communications (£150,000, closes 22 Jan), DHSC Director of Media and Ministerial Communications (£105,000+, closes about 29 Jan) and MOD Director Communications (£105,000 to £150,000, closes about 8 Jan). Nine roles close by 8 Jan.",
+ "updated": "2027-01-01T11:21:00Z",
+ "headline": "43 London roles listed (20 confirmed live, 23 unconfirmed); new today: Southwark Council Head of Campaigns (adjacent, £61,491 to £76,485, closes 17 Jan) and BBC Nations Head of Internal Communications (£59,000 to £65,000, closes 3 Jan). Standouts: DWP Director of Communications (£150,000, closes 22 Jan), DHSC Director of Media and Ministerial Communications (£105,000+, closes 29 Jan) and MOD Director Communications (£150,000+, closes noon 8 Jan). Nine roles close by 8 Jan.",
  "roles": [
   {
    "sector": "Sport",
@@ -70,10 +70,10 @@
    "location": "London",
    "brief": "Senior Civil Service Pay Band 2 director role leading MoD communications.",
    "salary": "£150,000+",
-   "closes": "Noon, Fri 8 Jan 2027",
+   "closes": "Noon, Friday 8 January 2027",
    "link": "https://civiljobs.co.uk/jobs/director-communications-ref-490563/",
    "link_label": "View advert copy",
-   "note": "Still listed on civiljobs.co.uk's London page (copy retrieved 04:34 UTC on 16 Dec), with about 25 days to go. Apply on Civil Service Jobs, reference 2024626. Needs DV clearance, UK nationals only.",
+   "note": "Rechecked on civiljobs on 1 Jan: still open, closes noon 8 Jan. Apply on Civil Service Jobs, reference 2024626. Needs DV clearance, UK nationals only.",
    "first_seen": "2026-12-10T13:00:00Z",
    "closes_on": "2027-01-08"
   },
@@ -100,11 +100,11 @@
    "location": "London (hybrid; interviews at Defra's London office)",
    "brief": "Grade 6 role running all communications for the Environment Secretary from inside the private office, including an out-of-hours rota and ministerial travel.",
    "salary": "£75,543+ (top of band not shown)",
-   "closes": "4 Jan 2027",
-   "closes_on": "2027-01-04",
+   "closes": "11 January 2027",
+   "closes_on": "2027-01-11",
    "link": "https://civiljobs.co.uk/jobs/press-secretary-to-the-secretary-of-state-ref-496430/",
    "link_label": "View on civiljobs",
-   "note": "Confirmed on the civiljobs copy: permanent, open to external candidates, CTC clearance, Civil Service nationality rules apply. Search Civil Service Jobs for reference 2026060.",
+   "note": "Confirmed on the civiljobs copy: permanent, open to external candidates, CTC clearance, Civil Service nationality rules apply. Search Civil Service Jobs for reference 2026060. Rechecked 1 Jan: civiljobs now gives 11 Jan 2027 as the closing date (earlier countdown suggested about 4 Jan).",
    "first_seen": "2026-12-19T06:50:02Z"
   },
   {
@@ -624,12 +624,12 @@
    "employer": "Southwark Council",
    "location": "Southwark, London (on-site)",
    "brief": "Senior lead for the council's public campaigns. Adjacent role: campaigns and behaviour change rather than press or corporate comms.",
-   "salary": "£61,491 to £76,485",
-   "closes": "Not stated (board showed under 3 weeks left, about 31 Dec)",
-   "closes_on": null,
+   "salary": "£61,491 to £76,485 (plus £2,724 a year in extra benefits)",
+   "closes": "17 January 2027, 23:59",
+   "closes_on": "2027-01-17",
    "link": "https://www.jobsgopublic.com/job/head-campaigns-144009",
    "link_label": "View posting (Jobs Go Public)",
-   "note": "Adjacent. Seen only on the Jobs Go Public London communications listing; open the posting for the exact closing date and grade. Top of range clears the £65,000 floor.",
+   "note": "Adjacent. Full advert on Jobs Go Public gives the closing date; interviews 26 to 29 Jan; no visa sponsorship. Posting date not shown, so check on the Southwark careers site. Top of range clears the £65,000 floor.",
    "first_seen": "2027-01-01T06:53:00Z"
   },
   {
@@ -675,12 +675,6 @@
    "sector": "Other sectors"
   },
   {
-   "label": "Press Secretary to the Secretary of State, DEFRA",
-   "date": "2027-01-04",
-   "note": "About 4 Jan (civiljobs countdown)",
-   "sector": "Government"
-  },
-  {
    "label": "Risk Communications and Engagement Specialist (Reserve Cadre), UKHSA",
    "date": "2027-01-04",
    "note": "About 4 Jan (civiljobs countdown)",
@@ -701,7 +695,7 @@
   {
    "label": "Director Communications, Ministry of Defence",
    "date": "2027-01-08",
-   "note": "About 8 Jan (board countdown)",
+   "note": "Noon, Fri 8 Jan (confirmed 1 Jan)",
    "sector": "Government"
   },
   {
@@ -908,7 +902,7 @@
  "checked": [
   {
    "label": "Sport",
-   "note": "1 Jan sweep (bank holiday, little new posting). No Behind Sport round-up after 21 Dec was found. UK Sport jobs board communications search: page 1 of 35 results read, nothing senior in London (British Triathlon Head of Content & Communications is Loughborough, up to £50,000); pages 2 to 4 could not be opened. Brentford Head of Fan Engagement and Experience description re-read (Vantage, London, £65,000, no dates shown), kept as unconfirmed. The motorsportjobs.com Global Fan Engagement Head (London) page failed to open, so it is still not listed. The UK Sport news item on a Director of Fan Engagement is the ParalympicsGB role that closed 14 Dec."
+   "note": "1 Jan recheck. UK Sport jobs board communications search: all 35 results read; nothing senior in London (ECB Public Policy and Government Relations Manager at Lord's is manager level; ParalympicsGB Content Officer, Commonwealth Games England coordinator and UK Sport Communications Officer are junior; British Triathlon roles are Loughborough). Behind Sport 21 Dec round-up re-read in full: London entries are manager level or below, and West Ham Senior Social Media Manager closed 18 Dec; no later round-up found. Brentford Head of Fan Engagement and Experience kept as unconfirmed (no dates on the copy). The UK Sport news item on a Director of Fan Engagement is the ParalympicsGB role that closed 14 Dec."
   },
   {
    "label": "Government",
@@ -920,7 +914,7 @@
   },
   {
    "label": "Could not open",
-   "note": "Fetches of employer and board pages for roles closing soon (Blue Marine Foundation, Depaul UK, Centre for British Progress, civiljobs pages for DEFRA, MOD and DHSC) were refused this run, so their dates are carried from the last check. motorsportjobs.com lead and UK Sport search pages 2 to 4 also could not be opened. Roles not re-read this run keep their status from the last check."
+   "note": "motorsportjobs.com Global Fan Engagement Head (London) page fails to open, so it is still not listed. Rechecked 1 Jan and still open: Blue Marine Foundation (3 Jan), Depaul UK (3 Jan, copy from 31 Dec), Centre for British Progress (6pm 4 Jan), MOD (noon 8 Jan), DEFRA Press Secretary (now 11 Jan) and DHSC (29 Jan). Roles not re-read keep their status from the last check."
   },
   {
    "label": "Caveat",
