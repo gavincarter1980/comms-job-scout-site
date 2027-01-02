@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T12:55:00Z",
- "headline": "44 London roles listed (20 confirmed live, 24 unconfirmed); new this run: a trade union Head of Communications via Cameron James (£65,500 to £67,500, unconfirmed, interviews may be done). Standouts: DWP Director of Communications (£150,000, closes 5pm 21 Jan), DHSC Director of Media and Ministerial Communications (£105,000+, closes 29 Jan) and MOD Director Communications (£150,000+, closes noon 8 Jan). Nine roles close by 8 Jan; BBC Nations, Blue Marine and Depaul close on 3 Jan.",
+ "updated": "2027-01-02T07:10:00Z",
+ "headline": "47 London roles listed (21 confirmed live, 26 unconfirmed); new this run: General Dental Council Senior Digital Communications Manager (£61,136 to £71,131, closes 17 Jan), a Robert Half director role in energy and sustainability comms, and IWM Head of Integrated Marketing (adjacent). Standouts: DWP Director of Communications (£150,000, closes 21 Jan), DHSC Director of Media and Ministerial Communications (£105,000+, closes 29 Jan) and MOD Director Communications (£150,000+, closes noon 8 Jan). BBC Nations, Blue Marine and Depaul close tomorrow, 3 Jan.",
  "roles": [
   {
    "sector": "Sport",
@@ -254,7 +254,7 @@
    "closes_on": "2027-01-04",
    "link": "https://www.publicaffairsnetworking.com/vacancy/head-of-communications-261-26-pubaffairs",
    "link_label": "View advert copy (PubAffairs)",
-   "note": "PubAffairs advert (copy from 15 Dec) shows it open, ref 261/26/PubAffairs. Top of band clears £65,000; the bottom does not, so check where you would land.",
+   "note": "PubAffairs advert (copy from 15 Dec) shows it open, ref 261/26/PubAffairs. Top of band clears £65,000; the bottom does not, so check where you would land. Rechecked 2 Jan on the employer page: still open, closes 6pm Mon 4 Jan; £55,000 to £75,000; 80 Strand, four days a week in the office.",
    "first_seen": "2026-12-15T13:05:00Z"
   },
   {
@@ -477,9 +477,9 @@
    "salary": "Not stated",
    "closes": "Not stated",
    "closes_on": null,
-   "link": "https://www.totaljobs.com/job/senior-director-marketing-communications-europe/apple-job108485983",
+   "link": "https://www.totaljobs.com/job/senior-director-marketing-communications-europe/apple-job108514465",
    "link_label": "View posting (Totaljobs copy)",
-   "note": "Adjacent (marketing). Seen only on a Totaljobs search card, posted about a day before 22 Dec. Check Apple's jobs site for the live advert.",
+   "note": "Adjacent (marketing). Seen only on a Totaljobs search card, posted about a day before 22 Dec. Check Apple's jobs site for the live advert. 2 Jan: relisted on Totaljobs under a newer advert number (shown as 2 days old); link updated.",
    "first_seen": "2026-12-22T06:55:09Z"
   },
   {
@@ -597,9 +597,9 @@
    "salary": "Not stated",
    "closes": "Not stated",
    "closes_on": null,
-   "link": "https://www.totaljobs.com/job/global-head-of-internal-communications/freshfields-bruckhaus-deringer-job108506643",
+   "link": "https://www.totaljobs.com/job/global-head-of-internal-communications/freshfields-bruckhaus-deringer-job108514320",
    "link_label": "View posting (Totaljobs copy)",
-   "note": "Seen on Totaljobs on 28 Dec, shown as posted about a day earlier. No salary or closing date on the board; check the Freshfields careers site for the full advert and deadline.",
+   "note": "Seen on Totaljobs on 28 Dec, shown as posted about a day earlier. No salary or closing date on the board; check the Freshfields careers site for the full advert and deadline. 2 Jan: now listed on Totaljobs under a newer advert number, shown as posted 2 days ago; link updated.",
    "first_seen": "2026-12-28T07:10:00Z"
   },
   {
@@ -659,8 +659,53 @@
    "closes_on": null,
    "link": "https://www.cameron-james.co.uk/vacancy/head-of-communications1.php",
    "link_label": "View recruiter listing",
-   "note": "Recruiter ref 51713550. The listing still invites applications but says interviews were in December and the start is early January, so the process may be well advanced. Ask Cameron James whether it is still open.",
+   "note": "Recruiter ref 51713550. The listing still invites applications but says interviews were in December and the start is early January, so the process may be well advanced. Ask Cameron James whether it is still open. 2 Jan: advert still up with no closing date, but it says interviews were held in December, so check with Cameron James before applying.",
    "first_seen": "2027-01-01T12:55:00Z"
+  },
+  {
+   "sector": "Other sectors",
+   "status": "live",
+   "title": "Senior Digital Communications Manager",
+   "employer": "General Dental Council",
+   "location": "London (hybrid, two days a week in the office)",
+   "brief": "Leads the regulator's digital communications as a senior manager: channels, content and online engagement. A 12 to 14 month maternity cover, pitched below head level.",
+   "salary": "£61,136 to £71,131 (includes £4,500 London allowance)",
+   "closes": "11:59pm Sun 17 Jan 2027",
+   "closes_on": "2027-01-17",
+   "link": "https://www.reed.co.uk/jobs/senior-digital-communications-manager/57708532",
+   "link_label": "View advert copy (Reed)",
+   "note": "Advert read on Reed 2 Jan, posted 23 Dec, closing 17 Jan. Fixed-term maternity cover. Check the GDC careers page to apply.",
+   "first_seen": "2027-01-02T07:10:00Z"
+  },
+  {
+   "sector": "Other sectors",
+   "status": "unconfirmed",
+   "title": "Director, Energy & Sustainability Communications",
+   "employer": "Consultancy, not named (recruiter: Robert Half)",
+   "location": "London",
+   "brief": "Director-level communications for energy and sustainability clients at an unnamed consultancy. A 12-month parental leave cover on a day rate or fixed-term contract.",
+   "salary": "Not stated (negotiable)",
+   "closes": "Not stated",
+   "closes_on": null,
+   "link": "https://www.reed.co.uk/jobs/director-energy-sustainability-communications/57623431",
+   "link_label": "View advert copy (Reed)",
+   "note": "Recruiter advert posted 30 Nov with no closing date; not marked closed on 2 Jan. Ask Robert Half whether it is still open.",
+   "first_seen": "2027-01-02T07:10:00Z"
+  },
+  {
+   "sector": "Other sectors",
+   "status": "unconfirmed",
+   "title": "Head of Integrated Marketing",
+   "employer": "Imperial War Museums",
+   "location": "London",
+   "brief": "Adjacent: leads integrated marketing campaigns across the museums rather than press or corporate communications. Sits alongside the Head of Integrated Communications role.",
+   "salary": "£60,000 to £75,000",
+   "closes": "Not stated",
+   "closes_on": null,
+   "link": "https://www.reed.co.uk/jobs/head-of-integrated-marketing/57693734",
+   "link_label": "View advert copy (Reed)",
+   "note": "Seen on a Reed London search (posted 17 Dec); the advert page would not open, so check the IWM careers page for the closing date.",
+   "first_seen": "2027-01-02T07:10:00Z"
   }
  ],
  "empty_notes": {},
@@ -917,19 +962,19 @@
  "checked": [
   {
    "label": "Sport",
-   "note": "1 Jan 12:55 recheck: Behind Sport round-up of 21 Dec has no senior London comms role (West Ham Senior Social Media Manager, £46,000 to £50,000, closed 18 Dec). 1 Jan recheck. UK Sport jobs board communications search: all 35 results read; nothing senior in London (ECB Public Policy and Government Relations Manager at Lord's is manager level; ParalympicsGB Content Officer, Commonwealth Games England coordinator and UK Sport Communications Officer are junior; British Triathlon roles are Loughborough). Behind Sport 21 Dec round-up re-read in full: London entries are manager level or below, and West Ham Senior Social Media Manager closed 18 Dec; no later round-up found. Brentford Head of Fan Engagement and Experience kept as unconfirmed (no dates on the copy). The UK Sport news item on a Director of Fan Engagement is the ParalympicsGB role that closed 14 Dec."
+   "note": "2 Jan 07:10 check: Jobs In Football London communications page (stored copy) shows only February 2026 adverts, all stale; no new Behind Sport round-up after 21 Dec found; searches for London fan engagement and sport communications director roles found nothing new. Brentford Head of Fan Engagement and Experience kept as unconfirmed. 1 Jan 12:55 recheck: Behind Sport round-up of 21 Dec has no senior London comms role (West Ham Senior Social Media Manager, £46,000 to £50,000, closed 18 Dec). 1 Jan recheck. UK Sport jobs board communications search: all 35 results read; nothing senior in London (ECB Public Policy and Government Relations Manager at Lord's is manager level; ParalympicsGB Content Officer, Commonwealth Games England coordinator and UK Sport Communications Officer are junior; British Triathlon roles are Loughborough). Behind Sport 21 Dec round-up re-read in full: London entries are manager level or below, and West Ham Senior Social Media Manager closed 18 Dec; no later round-up found. Brentford Head of Fan Engagement and Experience kept as unconfirmed (no dates on the copy). The UK Sport news item on a Director of Fan Engagement is the ParalympicsGB role that closed 14 Dec."
   },
   {
    "label": "Government",
-   "note": "1 Jan 12:55 recheck: DWP Director of Communications confirmed open on eFinancialCareers (closing 21 or 22 Jan). GLA Media and Communications Lead (£52,305 plus on-call allowance) left out as below the floor; Wandsworth Deputy Head of Communications closed Nov 2025. Jobs Go Public Greater London communications listing, both pages (copy from 31 Dec): DWP, MOD and DHSC director roles and DEFRA Press Secretary still listed. New: Southwark Council Head of Campaigns (adjacent, added as unconfirmed). Waltham Forest Media Lead (£50,676 to £53,919), Southwark Transformation Communication Manager (£56,154 to £63,723) and Cabinet Office Senior Communications Officer (£49,458) are under the £65,000 floor, so left out. MoJ Head of Creative (Digital) lists Stafford and other places, not London as shown, so left out. GCS careers page has no individual postings."
+   "note": "2 Jan 07:10 check: civiljobs London page (data checked 1 Jan, 377 vacancies) read in full. All listed government roles still shown, with countdowns matching. Nothing new at senior level above £65,000: new comms roles seen are SEO/HEO level (Cabinet Office No10 Newsdesk, MoJ media and press, DEFRA Campaign Specialist) or below the floor (DCMS Head of Media Prominence £56,582). Moorfields Director of Corporate Affairs and City of London Assistant Director Corporate Affairs leads are closed or unavailable. 1 Jan 12:55 recheck: DWP Director of Communications confirmed open on eFinancialCareers (closing 21 or 22 Jan). GLA Media and Communications Lead (£52,305 plus on-call allowance) left out as below the floor; Wandsworth Deputy Head of Communications closed Nov 2025. Jobs Go Public Greater London communications listing, both pages (copy from 31 Dec): DWP, MOD and DHSC director roles and DEFRA Press Secretary still listed. New: Southwark Council Head of Campaigns (adjacent, added as unconfirmed). Waltham Forest Media Lead (£50,676 to £53,919), Southwark Transformation Communication Manager (£56,154 to £63,723) and Cabinet Office Senior Communications Officer (£49,458) are under the £65,000 floor, so left out. MoJ Head of Creative (Digital) lists Stafford and other places, not London as shown, so left out. GCS careers page has no individual postings."
   },
   {
    "label": "Other sectors",
-   "note": "1 Jan 12:55 recheck: searches for Head/Director of Communications, Corporate Affairs and Public Affairs in London. New: Cameron James trade union Head of Communications (added as unconfirmed). Ruled out: Third Solutions Head of Communications (advert removed), Environmental Law Foundation Director of Communications (home-based, £52,000 to £60,000, closed 1 Nov), The Difference careers page (would not load). CharityJob communication director search (copy from 31 Dec, 15 results): Sense and Imperial College Union still listed; nothing new at senior level in London. Lifescape Project Strategic Communications and Advocacy Director (£65,000, closes 13 Jan), Health Data Research UK (closing about 1 Jan) and Amna are remote, so left out. Brilliant Club Policy and Public Affairs Lead (£37,638 to £40,532) and two comms manager roles under the floor left out. General searches for London director of communications and head of corporate affairs roles surfaced nothing new."
+   "note": "2 Jan 07:10 check: Totaljobs director of communications and head of corporate communications London searches (page 1 of each), Reed communications director London search (page 1 of 10), and CharityJob director and head of communications searches (copies from 21 Dec and 1 Jan). New: General Dental Council Senior Digital Communications Manager (confirmed, closes 17 Jan), Robert Half energy and sustainability comms director (unconfirmed), IWM Head of Integrated Marketing (unconfirmed, adjacent). Freshfields and Apple relisted under new Totaljobs numbers. Left out under the floor or not London: The Difference Head of Communications (£55,000 to £60,000), Doing Good Recruitment Head of Communications (remote), BBFC Head of Communications (closed March 2026), Apple Corporate PR Manager and WeWork Senior Manager (manager level, no salary). 1 Jan 12:55 recheck: searches for Head/Director of Communications, Corporate Affairs and Public Affairs in London. New: Cameron James trade union Head of Communications (added as unconfirmed). Ruled out: Third Solutions Head of Communications (advert removed), Environmental Law Foundation Director of Communications (home-based, £52,000 to £60,000, closed 1 Nov), The Difference careers page (would not load). CharityJob communication director search (copy from 31 Dec, 15 results): Sense and Imperial College Union still listed; nothing new at senior level in London. Lifescape Project Strategic Communications and Advocacy Director (£65,000, closes 13 Jan), Health Data Research UK (closing about 1 Jan) and Amna are remote, so left out. Brilliant Club Policy and Public Affairs Lead (£37,638 to £40,532) and two comms manager roles under the floor left out. General searches for London director of communications and head of corporate affairs roles surfaced nothing new."
   },
   {
    "label": "Could not open",
-   "note": "Forces Families Jobs and Colchester United jobs board copies of a London Head of Public Affairs advert would not open. motorsportjobs.com Global Fan Engagement Head (London) page fails to open, so it is still not listed. Rechecked 1 Jan and still open: Blue Marine Foundation (3 Jan), Depaul UK (3 Jan, copy from 31 Dec), Centre for British Progress (6pm 4 Jan), MOD (noon 8 Jan), DEFRA Press Secretary (now 11 Jan) and DHSC (29 Jan). Roles not re-read keep their status from the last check."
+   "note": "2 Jan: Indeed London search, Blue Marine, Depaul, the civiljobs pages for MOD, DWP and DHSC, The Difference careers page and a Reed.com corporate affairs listing would not open this run; MOD, DWP and DHSC remain listed on the civiljobs London page. Forces Families Jobs and Colchester United jobs board copies of a London Head of Public Affairs advert would not open. motorsportjobs.com Global Fan Engagement Head (London) page fails to open, so it is still not listed. Rechecked 1 Jan and still open: Blue Marine Foundation (3 Jan), Depaul UK (3 Jan, copy from 31 Dec), Centre for British Progress (6pm 4 Jan), MOD (noon 8 Jan), DEFRA Press Secretary (now 11 Jan) and DHSC (29 Jan). Roles not re-read keep their status from the last check."
   },
   {
    "label": "Caveat",
